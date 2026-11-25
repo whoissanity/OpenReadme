@@ -1,0 +1,24 @@
+HTTP/1.1 200 OK
+Date: Wed, 25 Nov 2026 11:18:49 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+CF-Cache-Status: BYPASS
+Cache-Control: no-store, must-revalidate
+Link: </logo-no-bg.png>; rel=preload; as="image"
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Interception-Id, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode, X-Vinext-Rsc-State-Fingerprint
+X-Vinext-Build-Id: b2bfb250ee1fb85aad0862581b7a55cf
+content-security-policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; img-src 'self' data: blob: https: https://www.gitskins.com https://avatars.githubusercontent.com https://github.com https://skillicons.dev https://readme-typing-svg.demolab.com https://img.shields.io https://komarev.com https://image.pollinations.ai https://images.unsplash.com https://picsum.photos https://lh3.googleusercontent.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://js.stripe.com https://datafa.st https://www.googletagmanager.com https://us-assets.i.posthog.com https://us.i.posthog.com https://challenges.cloudflare.com https://static.cloudflareinsights.com; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' https://api.github.com https://github.com https://api.stripe.com https://checkout.stripe.com https://*.sentry.io https://datafa.st https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://www.google.com https://us.i.posthog.com https://us-assets.i.posthog.com https://app.posthog.com https://challenges.cloudflare.com https://cloudflareinsights.com; frame-src 'self' https://js.stripe.com https://checkout.stripe.com https://challenges.cloudflare.com; upgrade-insecure-requests
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=imvo4FbhepqdlGYy5OVDL7yt17%2FtazKC3aviHkPrkUNnJxVW0ptlzMxrRabXAZAHvob2G3pXHQo7Vevw66gLepr3E%2FGpnmR5ivV7i%2BFK5qmXQVAK4Mj28I1A4OKiPuy2mMHDPgN5qJESDDJ%2FGDDG"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a600413fe9103e52-BOM
+alt-svc: h3=":443"; ma=86400
+

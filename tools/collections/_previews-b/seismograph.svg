@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Seismograph of activity for Anthony Fu">
+<rect width="1586" height="992" fill="#0c1226"/>
+<style>@keyframes bSeis { 0%,100% { transform: translateY(0) } 50% { transform: translateY(14px) } }</style>
+<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" fill="#e8ecff">SEISMOGRAPH — Anthony Fu</text>
+<text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#8f9bbf">3999 events / 12mo · instrument: drum recorder, damped</text>
+<rect x="56" y="102" width="120" height="3" fill="#8b5cf6"/>
+<rect x="56" y="360" width="1474" height="320" rx="10" fill="#141b33" stroke="#30364b"/><text x="68" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8f9bbf">CH. 1 — ACTIVITY ROLL</text>
+<g transform="translate(56,0)">
+<line x1="48" y1="640" x2="1426" y2="640" stroke="#30364b"/>
+<g style="transform-origin:86.27777777777777px 640px;animation:bSeis 1.6s ease-in-out 0s infinite"><rect x="84.77777777777777" y="544.0225" width="3" height="95.9775" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="86.27777777777777" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:162.83333333333334px 640px;animation:bSeis 1.6s ease-in-out 0.2s infinite"><rect x="161.33333333333334" y="521.528125" width="3" height="118.471875" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="162.83333333333334" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:239.38888888888889px 640px;animation:bSeis 1.6s ease-in-out 0.4s infinite"><rect x="237.88888888888889" y="499.03375" width="3" height="140.96625" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="239.38888888888889" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:315.94444444444446px 640px;animation:bSeis 1.6s ease-in-out 0.6000000000000001s infinite"><rect x="314.44444444444446" y="476.539375" width="3" height="163.460625" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="315.94444444444446" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:392.5px 640px;animation:bSeis 1.6s ease-in-out 0.8s infinite"><rect x="391" y="454.04499999999996" width="3" height="185.955" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="392.5" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:469.05555555555554px 640px;animation:bSeis 1.6s ease-in-out 0s infinite"><rect x="467.55555555555554" y="431.55062499999997" width="3" height="208.449375" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="469.05555555555554" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:545.6111111111112px 640px;animation:bSeis 1.6s ease-in-out 0.2s infinite"><rect x="544.1111111111112" y="536.524375" width="3" height="103.475625" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="545.6111111111112" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:622.1666666666667px 640px;animation:bSeis 1.6s ease-in-out 0.4s infinite"><rect x="620.6666666666667" y="514.03" width="3" height="125.97" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="622.1666666666667" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:698.7222222222223px 640px;animation:bSeis 1.6s ease-in-out 0.6000000000000001s infinite"><rect x="697.2222222222223" y="491.535625" width="3" height="148.464375" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="698.7222222222223" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:775.2777777777778px 640px;animation:bSeis 1.6s ease-in-out 0.8s infinite"><rect x="773.7777777777778" y="469.04125" width="3" height="170.95875" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="775.2777777777778" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:851.8333333333334px 640px;animation:bSeis 1.6s ease-in-out 0s infinite"><rect x="850.3333333333334" y="446.546875" width="3" height="193.453125" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="851.8333333333334" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:928.3888888888889px 640px;animation:bSeis 1.6s ease-in-out 0.2s infinite"><rect x="926.8888888888889" y="424.0525" width="3" height="215.9475" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="928.3888888888889" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1004.9444444444446px 640px;animation:bSeis 1.6s ease-in-out 0.4s infinite"><rect x="1003.4444444444446" y="529.02625" width="3" height="110.97375" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1004.9444444444446" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1081.5px 640px;animation:bSeis 1.6s ease-in-out 0.6000000000000001s infinite"><rect x="1080" y="506.531875" width="3" height="133.468125" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1081.5" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1158.0555555555557px 640px;animation:bSeis 1.6s ease-in-out 0.8s infinite"><rect x="1156.5555555555557" y="484.0375" width="3" height="155.9625" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1158.0555555555557" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1234.611111111111px 640px;animation:bSeis 1.6s ease-in-out 0s infinite"><rect x="1233.111111111111" y="461.54312500000003" width="3" height="178.456875" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1234.611111111111" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1311.1666666666667px 640px;animation:bSeis 1.6s ease-in-out 0.2s infinite"><rect x="1309.6666666666667" y="439.04875000000004" width="3" height="200.95125" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1311.1666666666667" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+<g style="transform-origin:1387.7222222222224px 640px;animation:bSeis 1.6s ease-in-out 0.4s infinite"><rect x="1386.2222222222224" y="544.0225" width="3" height="95.9775" fill="#8b5cf6" opacity="0.85"/></g>
+<text x="1387.7222222222224" y="662" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" text-anchor="middle" fill="#8f9bbf">222</text>
+</g>
+<circle cx="498.2" cy="250" r="16" fill="#141b33" stroke="#8b5cf6"/><text x="498.2" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" font-weight="600" fill="#8b5cf6">1</text><text x="378.2" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e8ecff">public track record</text>
+<circle cx="1058.3200000000002" cy="220" r="16" fill="#141b33" stroke="#8b5cf6"/><text x="1058.3200000000002" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" font-weight="600" fill="#8b5cf6">2</text><text x="968.3200000000002" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e8ecff">maintained inbox</text>
+<text x="56" y="724" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f9bbf">Σ 3999 contributions · peak density TypeScript · calibrated against public events</text>
+</svg>

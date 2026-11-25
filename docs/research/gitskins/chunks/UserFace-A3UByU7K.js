@@ -1,0 +1,1 @@
+import{r as e}from"./framework-qeFN-NPv.js";import{n as t,t as n}from"./user-face-BPyclK3U.js";var r=e();function i({src:e,login:i,name:a,size:o,className:s}){let c=e||t(n({login:i,name:a}),o);return(0,r.jsx)(`img`,{className:s,src:c,alt:``,"aria-hidden":`true`,width:o,height:o,loading:`lazy`,decoding:`async`})}export{i as t};

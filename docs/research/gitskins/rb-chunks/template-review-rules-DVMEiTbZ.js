@@ -1,0 +1,1 @@
+function e(e,t){let n=e=>e?.average==null?+!!e?.count:2;return n(t)-n(e)||(t?.average??0)-(e?.average??0)||(t?.count??0)-(e?.count??0)}function t(e){return e.average===null?`New`:`${e.average.toFixed(1)} (${e.count})`}export{t as n,e as t};

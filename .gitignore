@@ -1,0 +1,22 @@
+node_modules
+dist
+*.local
+
+# ADCode / MCP local connector config (may hold credentials) — never commit
+.agents/mcp.json
+.agents/mcp.env
+# Secrets & local env files — never commit
+.env
+.env.*
+!.env.example
+
+# Local tool state (runtime/generated, not source)
+.rea-probe/
+.freebuff/
+dev.log
+slugs.txt
+
+# Editor / OS junk
+.DS_Store
+.idea/
+*.log

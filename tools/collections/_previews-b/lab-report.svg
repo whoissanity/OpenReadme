@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Lab report for Anthony Fu">
+<rect width="1586" height="992" fill="#fdfcf9"/>
+<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" fill="#23211c">Anthony Fu — ACADEMIC RECORD, 2026</text>
+<text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#7d766b">@vercel | @nuxt · Gifu, Japan</text>
+<rect x="56" y="102" width="120" height="3" fill="#059669"/>
+<text x="56" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#059669">FIG. 1 — LANGUAGE SURFACE</text>
+<rect x="56" y="168" width="350.5" height="135.60000000000002" rx="6" fill="#f5f2ec" stroke="#d8d5d0"/><text x="68" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#7d766b">fig. 1</text>
+<text x="66" y="319.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#23211c">TypeScript</text>
+<text x="66" y="337.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7d766b">41% of repo language</text>
+<rect x="66" y="349.6" width="57.4" height="6" fill="#059669"/>
+<rect x="430.5" y="168" width="350.5" height="116.4" rx="6" fill="#f5f2ec" stroke="#d8d5d0"/>
+<text x="440.5" y="300.4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#23211c">JavaScript</text>
+<text x="440.5" y="318.4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7d766b">29% of repo language</text>
+<rect x="440.5" y="330.4" width="40.599999999999994" height="6" fill="#059669"/>
+<rect x="805" y="174" width="350.5" height="98.8" rx="6" fill="#f5f2ec" stroke="#d8d5d0"/>
+<text x="815" y="288.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#23211c">Vue</text>
+<text x="815" y="306.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7d766b">18% of repo language</text>
+<rect x="815" y="318.8" width="25.2" height="6" fill="#059669"/>
+<rect x="1179.5" y="186" width="350.5" height="79.6" rx="6" fill="#f5f2ec" stroke="#d8d5d0"/>
+<text x="1189.5" y="281.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#23211c">Markdown</text>
+<text x="1189.5" y="299.6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7d766b">6% of repo language</text>
+<rect x="1189.5" y="311.6" width="8.399999999999999" height="6" fill="#059669"/>
+<text x="1096" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#059669">TABLE 1 — METHODS</text>
+<rect x="1096" y="160" width="434" height="300" rx="8" fill="#f5f2ec" stroke="#d8d5d0"/>
+<rect x="1102" y="190" width="422" height="34" fill="transparent"/>
+<text x="1116" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#059669">n</text>
+<text x="1206" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">242</text>
+<text x="1316" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">public repositories examined</text>
+<rect x="1102" y="224" width="422" height="34" fill="#f5f2ec"/>
+<text x="1116" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#059669">Σstars</text>
+<text x="1206" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">62958</text>
+<text x="1316" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">aggregate acclaim across corpus</text>
+<rect x="1102" y="258" width="422" height="34" fill="transparent"/>
+<text x="1116" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#059669">contrib</text>
+<text x="1206" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">3999</text>
+<text x="1316" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">events captured 12mo</text>
+<rect x="1102" y="292" width="422" height="34" fill="#f5f2ec"/>
+<text x="1116" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" fill="#059669">observers</text>
+<text x="1206" y="314" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">40817</text>
+<text x="1316" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">independent readers</text>
+<text x="56" y="420" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#059669">REFERENCES</text>
+<text x="56" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">[1] vitest  ★ 17449  (TypeScript)</text>
+<text x="90" y="468" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">Next generation testing framework powered by Vite.</text>
+<text x="56" y="494" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">[2] slidev  ★ 49630  (TypeScript)</text>
+<text x="90" y="514" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">Presentation Slides for Developers</text>
+<text x="56" y="540" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#23211c">[3] unocss  ★ 18993  (TypeScript)</text>
+<text x="90" y="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#7d766b">The instant on-demand atomic CSS engine.</text>
+</svg>

@@ -1,0 +1,1 @@
+function e(e){if(!e.startsWith(`/`)||e.startsWith(`//`)||/[\u0000-\u001f\u007f\\]/.test(e))return!1;try{return new URL(e,`https://same-site.invalid`).origin===`https://same-site.invalid`}catch{return!1}}function t(t,n=`/dashboard`){if(!t)return n;try{let r=decodeURIComponent(t.trim());return e(r)?r:n}catch{return n}}export{t as n,e as t};

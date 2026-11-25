@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-11-25T15:20:51.726Z",
+  "page": "public/qa-harness.html",
+  "templates": 78,
+  "expectedPanes": 312,
+  "panes": 312,
+  "widths": [
+    "1280",
+    "375"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "panesWithOverflow": [],
+  "panesWithBrokenImages": [],
+  "consoleErrors": [],
+  "problems": []
+}

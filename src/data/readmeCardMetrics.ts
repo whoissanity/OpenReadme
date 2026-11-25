@@ -1,0 +1,96 @@
+/**
+ * Card metrics from the live builder (captured at 1440×1000).
+ *
+ * Every card's thumbnail height is a per-template value; the card height is
+ * that value plus a fixed metadata band (82px for GitSkins templates, 96px
+ * for community ones, which also carry an author line and like button).
+ */
+export const CARD_THUMBNAILS: Record<string, number> = {
+  showcase: 171,
+  wow: 171,
+  "pixel-studio": 141,
+  "contribution-city": 141,
+  "showcase-mdfarid01": 126,
+  "repo-galaxy": 156,
+  aura: 171,
+  "neon-circuit": 171,
+  "holo-card": 156,
+  "neon-skyline": 156,
+  "signal-run": 156,
+  "title-sequence": 156,
+  "code-pet": 156,
+  aquarium: 156,
+  mixtape: 156,
+  "solar-system": 156,
+  "commit-metro": 156,
+  "stock-ticker": 156,
+  "retro-tv": 156,
+  arcade: 156,
+  "year-in-slides": 156,
+  "bar-chart-race": 156,
+  "living-scene": 126,
+  "project-map": 126,
+  "character-sheet": 126,
+  neofetch: 141,
+  "space-shooter": 156,
+  "showcase-arcade-trail": 126,
+  "showcase-game-night": 141,
+  "showcase-aurora-signal": 126,
+  oss: 156,
+  "signature-cap-tip": 96,
+  "showcase-marcizhu": 141,
+  "showcase-kentcdodds": 126,
+  terminal: 156,
+  "showcase-gaearon": 126,
+  "showcase-sindresorhus": 126,
+  "showcase-torvalds": 126,
+  "data-story": 141,
+  "designed-page": 141,
+  magazine: 126,
+  recruiter: 156,
+  "everything-hub": 156,
+  "creative-portfolio": 141,
+  founder: 141,
+  "case-file": 126,
+  "front-page": 126,
+  "plain-terminal": 156,
+  devops: 171,
+  "indie-hacker": 156,
+  student: 171,
+  backend: 171,
+  "data-lab": 156,
+  frontend: 141,
+  "community-data-forge-fg9f": 96,
+  "community-quietly-technical-3w63": 96,
+  "community-creative-dev-rt3x": 96,
+  "community-night-shift-zckz": 96,
+  "community-recruiter-ready-danv": 156,
+  "community-cat-fullstack-read-me-4a6c": 96,
+  "community-student-remix-xzws": 171,
+  "community-recruiter-ready-remix-dl0a": 141,
+  "community-ashish-singh-chauhan-vfvk": 156,
+  "community-jose-guilherme-paes-rodrigues-9v2b": 156,
+  "community-light-one-vkwm": 96,
+  "community-sachit-9ki0": 96,
+  "community-not-your-average-readme-40hi": 96,
+  "community-mani-developer-portfolio-pz5g": 156,
+  "community-abhishek-s-a7r4": 156,
+  "community-sri-charan-machabhakthuni-eeip": 96,
+  "community-akshay-kumar-k-887g": 156,
+  "community-yashzz-tcfw": 96,
+  "community-devops-remix-s4kg": 171,
+  "community-recruiter-ready-remix-ck3z": 156,
+  "community-data-lab-remix-1yji": 156,
+  "community-marzzzsiam-hashtag-001-3slh": 96,
+  "community-mohit-bajiya-u3wt": 96,
+  "community-builder-s-workbench-city-edition-9udn": 96,
+};
+
+/** Grid row gap used by the source's masonry (`gap: 0 9px`). */
+export const CARD_GAP = 9;
+
+export function cardMetrics(id: string, isCommunity: boolean) {
+  const thumb = CARD_THUMBNAILS[id] ?? (isCommunity ? 96 : 171);
+  const height = thumb + (isCommunity ? 96 : 82);
+  return { thumb, height, span: height + CARD_GAP };
+}

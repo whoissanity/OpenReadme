@@ -1,0 +1,1 @@
+function e(e){let t=e??{};return(t.githubLogin??(t.githubId?t.username:null))?.trim()??``}export{e as t};

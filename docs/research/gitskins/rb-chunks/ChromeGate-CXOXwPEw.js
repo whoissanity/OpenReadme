@@ -1,0 +1,1 @@
+import{r as e}from"./framework-qeFN-NPv.js";import{Q as t}from"./vinext-CJyqlAHd.js";var n=e(),r=[`/p/`,`/portfolio/experience/`,`/render/`],i=[/^\/portfolio\/[^/]+\/build$/,/^\/checkout(?:\/|$)/];function a({children:e}){let a=t();return a&&r.some(e=>a.startsWith(e))||a&&i.some(e=>e.test(a))?null:(0,n.jsx)(n.Fragment,{children:e})}export{a as ChromeGate};

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Patent drawings for Anthony Fu">
+<rect width="1586" height="992" fill="#0d1117"/>
+<text x="56" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" fill="#e6edf3">PATENT — Anthony Fu</text>
+<text x="56" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8b949e">USPTO SERIAL 0000242 · FILED 2026 · Gifu, Japan</text>
+<rect x="56" y="98" width="120" height="3" fill="#58a6ff"/>
+<text x="1522" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8b949e" text-anchor="end">FIG. SHEET 1 OF 1</text>
+<text x="56" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#58a6ff">FIGURES (3 PEND.)</text>
+<rect x="56" y="150" width="725" height="300" rx="8" fill="#161b22" stroke="#32363d"/><text x="68" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">FIG. 1</text>
+<line x1="80" y1="270" x2="757" y2="270" stroke="#32363d"/>
+<circle cx="418.5" cy="270" r="40" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="80" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#e6edf3">vitest</text>
+<text x="80" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8b949e">Next generation testing framework powered by Vite.</text>
+<text x="757" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end" fill="#8b949e">★ 17449 · TypeScript</text>
+<circle cx="96" cy="410" r="13" fill="#161b22" stroke="#58a6ff"/><text x="96" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" font-weight="600" fill="#58a6ff">1</text><text x="116" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3">public track record</text>
+<rect x="805" y="150" width="725" height="300" rx="8" fill="#161b22" stroke="#32363d"/><text x="817" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">FIG. 2</text>
+<line x1="829" y1="270" x2="1506" y2="270" stroke="#32363d"/>
+<circle cx="1167.5" cy="270" r="40" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="829" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#e6edf3">slidev</text>
+<text x="829" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8b949e">Presentation Slides for Developers</text>
+<text x="1506" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end" fill="#8b949e">★ 49630 · TypeScript</text>
+<circle cx="845" cy="410" r="13" fill="#161b22" stroke="#58a6ff"/><text x="845" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" font-weight="600" fill="#58a6ff">2</text><text x="865" y="414" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3">maintained inbox</text>
+<rect x="56" y="474" width="725" height="300" rx="8" fill="#161b22" stroke="#32363d"/><text x="68" y="466" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">FIG. 3</text>
+<line x1="80" y1="594" x2="757" y2="594" stroke="#32363d"/>
+<circle cx="418.5" cy="594" r="40" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+<text x="80" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#e6edf3">unocss</text>
+<text x="80" y="538" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8b949e">The instant on-demand atomic CSS engine.</text>
+<text x="757" y="756" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end" fill="#8b949e">★ 18993 · TypeScript</text>
+<circle cx="96" cy="734" r="13" fill="#161b22" stroke="#58a6ff"/><text x="96" y="738" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" font-weight="600" fill="#58a6ff">3</text><text x="116" y="738" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3">language surface</text>
+<text x="56" y="644" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#58a6ff">CLAIMS</text>
+<text x="56" y="658" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3"><tspan dx="0">1. </tspan>A public profile comprising 242 repositories in aggregate.</text>
+<text x="56" y="688" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3"><tspan dx="0">2. </tspan>The repository set of claim 1, further comprising 6 languages.</text>
+<text x="56" y="718" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3"><tspan dx="0">3. </tspan>A method of shipping, evidenced by 3999 contributions over the last year.</text>
+<text x="56" y="748" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3"><tspan dx="0">4. </tspan>The profile of claim 1, wherein observers number 40817.</text>
+<text x="56" y="778" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e6edf3"><tspan dx="0">5. </tspan>A corpus aggregating 62958 stars across the claimed repositories.</text>
+</svg>

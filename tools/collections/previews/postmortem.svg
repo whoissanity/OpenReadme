@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img">
+<rect width="1586" height="992" fill="#0c1226"/>
+<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e8ecff">POSTMORTEM — Anthony Fu</text>
+<text x="56" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8f9bbf">severity: household-name FOSS · witness: 40817 stargazers</text>
+<rect x="56" y="104" width="120" height="3" fill="#8b5cf6"/>
+<circle cx="68" cy="230" r="5" fill="#8b5cf6"/>
+<line x1="68" y1="236" x2="68" y2="270" stroke="#30364b"/>
+<text x="86" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e8ecff">vitest — first line committed</text>
+<circle cx="68" cy="276" r="5" fill="#8b5cf6"/>
+<line x1="68" y1="282" x2="68" y2="316" stroke="#30364b"/>
+<text x="86" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e8ecff">maintainers joined the repo</text>
+<circle cx="68" cy="322" r="5" fill="#8b5cf6"/>
+<line x1="68" y1="328" x2="68" y2="362" stroke="#30364b"/>
+<text x="86" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e8ecff">242 repos shipped in public</text>
+<circle cx="68" cy="368" r="5" fill="#8b5cf6"/>
+<text x="86" y="372" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e8ecff">3999 contributions — no rollback</text>
+<rect x="56" y="424" width="1474" height="448" rx="10" fill="#141b33" stroke="#30364b"/>
+<text x="76" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#8b5cf6">ROOT CAUSE</text>
+<text x="76" y="474" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e8ecff">Consistent public shipping. No action needed; steady state reproduced.</text>
+<text x="76" y="506" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#8b5cf6">ACTION ITEMS</text>
+<text x="76" y="530" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#8f9bbf">keep shipping · add docs · on-call: you</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Spectrogram of languages for Anthony Fu">
+<rect width="1586" height="992" fill="#0d1117"/>
+<style>@keyframes bFreq { 0%,100% { transform: scaleY(0.55) } 50% { transform: scaleY(1) } }@keyframes bFreqL { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(0.5) } }</style>
+<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700" fill="#e6edf3">SPECTROGRAM — Anthony Fu</text>
+<text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#8b949e">frequency domain of 6 signals · span = language mix</text>
+<rect x="56" y="102" width="120" height="3" fill="#a5f3fc"/>
+<text x="96" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3178c6">TypeScript</text>
+<text x="96" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">41%</text>
+<g style="transform-origin:101px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="96" y="680" width="10" height="20" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:117px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="112" y="605.9177777777778" width="10" height="94.08222222222221" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:133px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="128" y="651.9688888888888" width="10" height="48.03111111111111" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:149px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="144" y="577.8866666666667" width="10" height="122.11333333333333" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:165px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="160" y="623.9377777777778" width="10" height="76.06222222222222" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:181px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="176" y="669.9888888888889" width="10" height="30.011111111111113" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:197px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="192" y="595.9066666666666" width="10" height="104.09333333333333" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:213px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="208" y="641.9577777777778" width="10" height="58.04222222222222" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:229px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="224" y="567.8755555555556" width="10" height="132.12444444444444" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:245px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="240" y="613.9266666666667" width="10" height="86.07333333333332" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:261px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="256" y="659.9777777777778" width="10" height="40.022222222222226" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:277px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="272" y="585.8955555555556" width="10" height="114.10444444444444" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:293px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="288" y="631.9466666666667" width="10" height="68.05333333333333" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<g style="transform-origin:309px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="304" y="677.9977777777777" width="10" height="22.002222222222223" rx="2" fill="#3178c6" opacity="0.9"/></g>
+<text x="328.33333333333337" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#f1e05a">JavaScript</text>
+<text x="328.33333333333337" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">29%</text>
+<g style="transform-origin:333.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="328.33333333333337" y="680" width="10" height="20" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:349.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="344.33333333333337" y="616.7711111111112" width="10" height="83.22888888888889" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:365.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="360.33333333333337" y="656.0755555555555" width="10" height="43.92444444444445" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:381.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="376.33333333333337" y="592.8466666666667" width="10" height="107.15333333333335" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:397.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="392.33333333333337" y="632.151111111111" width="10" height="67.8488888888889" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:413.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="408.33333333333337" y="671.4555555555555" width="10" height="28.544444444444444" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:429.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="424.33333333333337" y="608.2266666666667" width="10" height="91.77333333333334" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:445.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="440.33333333333337" y="647.5311111111112" width="10" height="52.46888888888889" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:461.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="456.33333333333337" y="584.3022222222222" width="10" height="115.69777777777779" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:477.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="472.33333333333337" y="623.6066666666667" width="10" height="76.39333333333335" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:493.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="488.33333333333337" y="662.9111111111112" width="10" height="37.08888888888889" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:509.33333333333337px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="504.33333333333337" y="599.6822222222222" width="10" height="100.31777777777779" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:525.3333333333334px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="520.3333333333334" y="638.9866666666667" width="10" height="61.013333333333335" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<g style="transform-origin:541.3333333333334px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="536.3333333333334" y="678.2911111111111" width="10" height="21.70888888888889" rx="2" fill="#f1e05a" opacity="0.9"/></g>
+<text x="560.6666666666667" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#41b883">Vue</text>
+<text x="560.6666666666667" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">18%</text>
+<g style="transform-origin:565.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="560.6666666666667" y="680" width="10" height="20" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:581.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="576.6666666666667" y="626.72" width="10" height="73.28" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:597.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="592.6666666666667" y="659.84" width="10" height="40.16" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:613.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="608.6666666666667" y="606.56" width="10" height="93.44" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:629.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="624.6666666666667" y="639.68" width="10" height="60.32" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:645.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="640.6666666666667" y="672.8" width="10" height="27.2" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:661.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="656.6666666666667" y="619.52" width="10" height="80.47999999999999" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:677.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="672.6666666666667" y="652.64" width="10" height="47.36" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:693.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="688.6666666666667" y="599.36" width="10" height="100.64" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:709.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="704.6666666666667" y="632.48" width="10" height="67.52" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:725.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="720.6666666666667" y="665.6" width="10" height="34.4" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:741.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="736.6666666666667" y="612.32" width="10" height="87.67999999999999" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:757.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="752.6666666666667" y="645.44" width="10" height="54.56" rx="2" fill="#41b883" opacity="0.9"/></g>
+<g style="transform-origin:773.6666666666667px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="768.6666666666667" y="678.56" width="10" height="21.44" rx="2" fill="#41b883" opacity="0.9"/></g>
+<text x="793" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#083fa1">Markdown</text>
+<text x="793" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">6%</text>
+<g style="transform-origin:798px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="793" y="680" width="10" height="20" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:814px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="809" y="637.5733333333334" width="10" height="62.42666666666667" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:830px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="825" y="663.9466666666667" width="10" height="36.053333333333335" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:846px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="841" y="621.52" width="10" height="78.48" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:862px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="857" y="647.8933333333333" width="10" height="52.10666666666667" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:878px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="873" y="674.2666666666667" width="10" height="25.733333333333334" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:894px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="889" y="631.84" width="10" height="68.16" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:910px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="905" y="658.2133333333334" width="10" height="41.78666666666667" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:926px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="921" y="615.7866666666666" width="10" height="84.21333333333334" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:942px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="937" y="642.16" width="10" height="57.84" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:958px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="953" y="668.5333333333333" width="10" height="31.46666666666667" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:974px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="969" y="626.1066666666667" width="10" height="73.89333333333335" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:990px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="985" y="652.48" width="10" height="47.52" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<g style="transform-origin:1006px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="1001" y="678.8533333333334" width="10" height="21.14666666666667" rx="2" fill="#083fa1" opacity="0.9"/></g>
+<text x="1025.3333333333335" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#563d7c">CSS</text>
+<text x="1025.3333333333335" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">4%</text>
+<g style="transform-origin:1030.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="1025.3333333333335" y="680" width="10" height="20" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1046.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="1041.3333333333335" y="639.3822222222223" width="10" height="60.617777777777775" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1062.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="1057.3333333333335" y="664.6311111111111" width="10" height="35.36888888888889" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1078.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="1073.3333333333335" y="624.0133333333333" width="10" height="75.98666666666666" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1094.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="1089.3333333333335" y="649.2622222222222" width="10" height="50.73777777777778" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1110.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="1105.3333333333335" y="674.5111111111111" width="10" height="25.488888888888887" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1126.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="1121.3333333333335" y="633.8933333333333" width="10" height="66.10666666666665" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1142.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="1137.3333333333335" y="659.1422222222222" width="10" height="40.85777777777778" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1158.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.3s infinite"><rect x="1153.3333333333335" y="618.5244444444445" width="10" height="81.47555555555556" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1174.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="1169.3333333333335" y="643.7733333333333" width="10" height="56.22666666666667" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1190.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.6s infinite"><rect x="1185.3333333333335" y="669.0222222222222" width="10" height="30.977777777777778" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1206.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.75s infinite"><rect x="1201.3333333333335" y="628.4044444444444" width="10" height="71.59555555555556" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1222.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0s infinite"><rect x="1217.3333333333335" y="653.6533333333333" width="10" height="46.346666666666664" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<g style="transform-origin:1238.3333333333335px 700px;animation:bFreq 1.4s ease-in-out 0.15s infinite"><rect x="1233.3333333333335" y="678.9022222222222" width="10" height="21.09777777777778" rx="2" fill="#563d7c" opacity="0.9"/></g>
+<text x="1257.6666666666667" y="760" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e34c26">HTML</text>
+<text x="1257.6666666666667" y="782" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">2%</text>
+<g style="transform-origin:1262.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="1257.6666666666667" y="680" width="10" height="20" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1278.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="1273.6666666666667" y="641.1911111111111" width="10" height="58.808888888888895" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1294.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="1289.6666666666667" y="665.3155555555555" width="10" height="34.684444444444445" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1310.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="1305.6666666666667" y="626.5066666666667" width="10" height="73.49333333333334" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1326.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="1321.6666666666667" y="650.6311111111111" width="10" height="49.36888888888889" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1342.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="1337.6666666666667" y="674.7555555555556" width="10" height="25.244444444444447" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1358.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="1353.6666666666667" y="635.9466666666667" width="10" height="64.05333333333334" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1374.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="1369.6666666666667" y="660.0711111111111" width="10" height="39.92888888888889" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1390.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.3s infinite"><rect x="1385.6666666666667" y="621.2622222222222" width="10" height="78.73777777777778" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1406.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.44999999999999996s infinite"><rect x="1401.6666666666667" y="645.3866666666667" width="10" height="54.61333333333334" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1422.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.6s infinite"><rect x="1417.6666666666667" y="669.5111111111111" width="10" height="30.48888888888889" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1438.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.75s infinite"><rect x="1433.6666666666667" y="630.7022222222222" width="10" height="69.29777777777778" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1454.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0s infinite"><rect x="1449.6666666666667" y="654.8266666666667" width="10" height="45.17333333333333" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<g style="transform-origin:1470.6666666666667px 700px;animation:bFreqL 1.4s ease-in-out 0.15s infinite"><rect x="1465.6666666666667" y="678.9511111111111" width="10" height="21.04888888888889" rx="2" fill="#e34c26" opacity="0.9"/></g>
+<line x1="56" y1="700" x2="1530" y2="700" stroke="#32363d"/>
+<text x="56" y="902" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">0 Hz ......... 62958 ★ total energy 3999 events</text>
+</svg>

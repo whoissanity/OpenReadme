@@ -1,0 +1,1 @@
+var e=e=>`portfolio-template-${e}`;function t(e){return e.startsWith(`marketplace-`)?`marketplace`:e.startsWith(`portfolio-template-`)?`portfolio`:`readme`}var n=e=>t(e)===`readme`;export{e as n,n as t};

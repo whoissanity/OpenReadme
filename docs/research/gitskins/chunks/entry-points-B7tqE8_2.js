@@ -1,0 +1,1 @@
+function e(e){let t=JSON.stringify({entry:e});try{if(navigator.sendBeacon?.(`/api/entry-clicks`,new Blob([t],{type:`application/json`})))return}catch{}fetch(`/api/entry-clicks`,{method:`POST`,headers:{"Content-Type":`application/json`},body:t,keepalive:!0}).catch(()=>{})}export{e as t};

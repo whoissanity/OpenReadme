@@ -1,0 +1,62 @@
+[
+  {
+    "shot": "github-1280-light",
+    "viewport": "1280x900",
+    "schemeMatches": {
+      "light": true,
+      "dark": false
+    },
+    "renderedBox": "838x279",
+    "natural": "1200x400",
+    "currentSrc": "hero-light.svg?v=1",
+    "complete": true,
+    "parentTag": "PICTURE",
+    "sourceMedia": "(prefers-color-scheme: dark)",
+    "sourceSrcset": "hero-dark.svg?v=1"
+  },
+  {
+    "shot": "github-1280-dark",
+    "viewport": "1280x900",
+    "schemeMatches": {
+      "light": false,
+      "dark": true
+    },
+    "renderedBox": "838x279",
+    "natural": "1200x400",
+    "currentSrc": "hero-dark.svg?v=1",
+    "complete": true,
+    "parentTag": "PICTURE",
+    "sourceMedia": "(prefers-color-scheme: dark)",
+    "sourceSrcset": "hero-dark.svg?v=1"
+  },
+  {
+    "shot": "github-375-light",
+    "viewport": "375x760",
+    "schemeMatches": {
+      "light": true,
+      "dark": false
+    },
+    "renderedBox": "309x103",
+    "natural": "1200x400",
+    "currentSrc": "hero-light.svg?v=1",
+    "complete": true,
+    "parentTag": "PICTURE",
+    "sourceMedia": "(prefers-color-scheme: dark)",
+    "sourceSrcset": "hero-dark.svg?v=1"
+  },
+  {
+    "shot": "github-375-dark",
+    "viewport": "375x760",
+    "schemeMatches": {
+      "light": false,
+      "dark": true
+    },
+    "renderedBox": "309x103",
+    "natural": "1200x400",
+    "currentSrc": "hero-dark.svg?v=1",
+    "complete": true,
+    "parentTag": "PICTURE",
+    "sourceMedia": "(prefers-color-scheme: dark)",
+    "sourceSrcset": "hero-dark.svg?v=1"
+  }
+]

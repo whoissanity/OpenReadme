@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Anthony Fu sprint board">
+<rect width="1586" height="992" fill="#0c1226"/>
+<text x="56" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" fill="#e8ecff">Anthony Fu sprint</text>
+<text x="56" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8f9bbf">SPRINT 3999 · TS</text>
+<rect x="56" y="120" width="478" height="792" fill="#141b33" stroke="#30364b" rx="10"/>
+<text x="72" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#22d3a3">BACKLOG</text>
+<rect x="70" y="176" width="450" height="58" rx="8" fill="#0c1226" stroke="#30364b"/>
+<text x="82" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#e8ecff">vitest</text>
+<text x="82" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8f9bbf">17449★ · TS</text>
+<rect x="70" y="246" width="450" height="58" rx="8" fill="#0c1226" stroke="#30364b"/>
+<text x="82" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#e8ecff">slidev</text>
+<text x="82" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8f9bbf">49630★ · TS</text>
+<rect x="554" y="120" width="478" height="792" fill="#141b33" stroke="#30364b" rx="10"/>
+<text x="570" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#22d3a3">IN PROGRESS</text>
+<rect x="1052" y="120" width="478" height="792" fill="#141b33" stroke="#30364b" rx="10"/>
+<text x="1068" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#22d3a3">SHIPPED</text>
+</svg>

@@ -1,0 +1,1 @@
+import{r as e}from"./framework-qeFN-NPv.js";import{t}from"./react-YcSZgzyz.js";var n=e();function r({children:e}){return(0,n.jsx)(t,{children:e})}export{r as SessionProvider};

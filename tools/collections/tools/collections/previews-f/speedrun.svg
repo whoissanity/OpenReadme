@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img">
+<rect width="1586" height="992" fill="#150f0a"/>
+<text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="#f3e9dc">SPEEDRUN // Anthony Fu</text>
+<text x="64" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a8937c">3999 commits logged · 242 worlds beaten</text>
+<rect x="64" y="100" width="140" height="3" fill="#f87171"/>
+<rect x="64" y="130" width="1458" height="150" rx="12" fill="#1f1610" stroke="#3a322d"/>
+<text x="90" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3" fill="#a8937c">CURRENT SPLIT — ALL-TIME</text>
+<text x="90" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="72" font-weight="700" fill="#f87171">03999</text>
+<text x="90" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#a8937c">real contributions — no skips</text>
+<text x="64" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#f87171">BOOKMARKED SEGMENTS</text>
+<rect x="64" y="342" width="1458" height="172" rx="10" fill="#1f1610" stroke="#3a322d"/>
+<text x="86" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1" fill="#a8937c">#</text>
+<text x="156" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1" fill="#a8937c">SEGMENT</text>
+<text x="885" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1" fill="#a8937c">TIME</text>
+<text x="1025" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1" fill="#a8937c"></text>
+<text x="86" y="409" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a8937c">01</text>
+<text x="156" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f3e9dc">vitest</text>
+<text x="885" y="409" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f87171">★ 17449</text>
+<text x="1025" y="409" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#fb923c">PB</text>
+<line x1="86" y1="426" x2="1500" y2="426" stroke="#3a322d"/>
+<text x="86" y="453" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a8937c">02</text>
+<text x="156" y="453" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f3e9dc">slidev</text>
+<text x="885" y="453" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f87171">★ 49630</text>
+<line x1="86" y1="470" x2="1500" y2="470" stroke="#3a322d"/>
+<text x="86" y="497" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a8937c">03</text>
+<text x="156" y="497" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#f3e9dc">unocss</text>
+<text x="885" y="497" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f87171">★ 18993</text>
+</svg>

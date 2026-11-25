@@ -1,0 +1,46 @@
+<!-- hero -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="92" viewBox="0 0 800 92" role="img">
+  <rect width="800" height="92" fill="#0c1226"/>
+  <text x="40" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36" font-weight="700" fill="#e8ecff">Anthony Fu</text>
+  <text x="40" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#8f9bbf">Frontend or full-stack engineer — A ship in harbor is safe</text>
+  <defs><clipPath id="hero-avatar"><rect x="688" y="10" width="72" height="72" rx="18"/></clipPath></defs>
+  <image x="688" y="10" width="72" height="72" href="https://avatars.githubusercontent.com/u/11247099?v=4" clip-path="url(#hero-avatar)" preserveAspectRatio="xMidYMid slice"/>
+</svg>
+
+<!-- rule -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="22" viewBox="0 0 800 22" role="img">
+  <text x="40" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#4ade80" font-weight="600">at a glance</text>
+<rect x="129" y="9" width="631" height="2" fill="#30364b"/>
+<rect x="129" y="9" width="48" height="2" fill="#4ade80"/>
+</svg>
+
+<!-- stats -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="84" viewBox="0 0 800 84" role="img">
+<rect width="800" height="84" rx="14" fill="#141b33" stroke="#30364b"/>
+<text x="118" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#4ade80" text-anchor="middle">242</text>
+<text x="118" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f9bbf" text-anchor="middle">repos</text>
+<text x="306" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#4ade80" text-anchor="middle">63K</text>
+<text x="306" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f9bbf" text-anchor="middle">stars</text>
+<text x="494" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#4ade80" text-anchor="middle">4K</text>
+<text x="494" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f9bbf" text-anchor="middle">contributions</text>
+<text x="682" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#4ade80" text-anchor="middle">40.8K</text>
+<text x="682" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f9bbf" text-anchor="middle">followers</text>
+</svg>
+
+<!-- panel -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="116" viewBox="0 0 800 116" role="img">
+<rect x="0.5" y="0.5" width="799" height="115" rx="14" fill="#141b33" stroke="#30364b"/>
+<rect x="0" y="16" width="4" height="44" rx="2" fill="#4ade80"/>
+<text x="34" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#e8ecff">vitest</text>
+<text x="34" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4ade80">TypeScript</text>
+<text x="34" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#8f9bbf">Next generation testing framework powered by Vite.</text>
+</svg>
+
+<!-- close -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72" role="img">
+<rect width="800" height="72" fill="#0c1226"/>
+<rect x="24" y="71" width="752" height="1" fill="#30364b"/>
+<text x="24" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#8f9bbf">Open to thoughtful teams, ambitious products, and</text>
+<text x="24" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#8f9bbf">useful engineering work.</text>
+<text x="776" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#4ade80" text-anchor="end">https://antfu.me</text>
+</svg>

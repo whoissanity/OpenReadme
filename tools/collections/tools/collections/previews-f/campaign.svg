@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img">
+<rect width="1586" height="992" fill="#0c1226"/>
+<text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e8ecff">CAMPAIGN MAP</text>
+<text x="64" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#8f9bbf">Anthony Fu — 242 territories explored</text>
+<rect x="64" y="100" width="140" height="3" fill="#22d3a3"/>
+<path d="M 172.5,222.0 L 172.5,278.0 L 124.0,306.0 L 75.5,278.0 L 75.5,222.0 L 124.0,194.0 Z" fill="none" stroke="#22d3a3" stroke-width="2"/><path d="M 163.8,227.0 L 163.8,273.0 L 124.0,295.9 L 84.2,273.0 L 84.2,227.0 L 124.0,204.1 Z" fill="#22d3a3" fill-opacity="0.22"/>
+<text x="124" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" text-anchor="middle" fill="#e8ecff">TypeScript</text>
+<text x="124" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" fill="#8f9bbf">41%</text>
+<path d="M 172.5,334.0 L 172.5,390.0 L 124.0,418.0 L 75.5,390.0 L 75.5,334.0 L 124.0,306.0 Z" fill="none" stroke="#22d3a3" stroke-width="2"/><path d="M 163.8,339.0 L 163.8,385.0 L 124.0,407.9 L 84.2,385.0 L 84.2,339.0 L 124.0,316.1 Z" fill="#22d3a3" fill-opacity="0.22"/>
+<text x="124" y="358" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" text-anchor="middle" fill="#e8ecff">JavaScript</text>
+<text x="124" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" fill="#8f9bbf">29%</text>
+<path d="M 172.5,446.0 L 172.5,502.0 L 124.0,530.0 L 75.5,502.0 L 75.5,446.0 L 124.0,418.0 Z" fill="none" stroke="#22d3a3" stroke-width="2"/><path d="M 163.8,451.0 L 163.8,497.0 L 124.0,519.9 L 84.2,497.0 L 84.2,451.0 L 124.0,428.1 Z" fill="#22d3a3" fill-opacity="0.22"/>
+<text x="124" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" text-anchor="middle" fill="#e8ecff">Vue</text>
+<text x="124" y="492" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" fill="#8f9bbf">18%</text>
+<path d="M 245.2,278.0 L 245.2,334.0 L 196.7,362.0 L 148.2,334.0 L 148.2,278.0 L 196.7,250.0 Z" fill="none" stroke="#22d3a3" stroke-width="2"/><path d="M 236.5,283.0 L 236.5,329.0 L 196.7,351.9 L 157.0,329.0 L 157.0,283.0 L 196.7,260.1 Z" fill="#22d3a3" fill-opacity="0.22"/>
+<text x="196.74613391789285" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" text-anchor="middle" fill="#e8ecff">Markdown</text>
+<text x="196.74613391789285" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle" fill="#8f9bbf">6%</text>
+<path d="M 245.2,390.0 L 245.2,446.0 L 196.7,474.0 L 148.2,446.0 L 148.2,390.0 L 196.7,362.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 236.5,395.0 L 236.5,441.0 L 196.7,463.9 L 157.0,441.0 L 157.0,395.0 L 196.7,372.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="196.74613391789285" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 245.2,502.0 L 245.2,558.0 L 196.7,586.0 L 148.2,558.0 L 148.2,502.0 L 196.7,474.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 236.5,507.0 L 236.5,553.0 L 196.7,575.9 L 157.0,553.0 L 157.0,507.0 L 196.7,484.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="196.74613391789285" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 318.0,222.0 L 318.0,278.0 L 269.5,306.0 L 221.0,278.0 L 221.0,222.0 L 269.5,194.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 309.3,227.0 L 309.3,273.0 L 269.5,295.9 L 229.7,273.0 L 229.7,227.0 L 269.5,204.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="269.4922678357857" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 318.0,334.0 L 318.0,390.0 L 269.5,418.0 L 221.0,390.0 L 221.0,334.0 L 269.5,306.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 309.3,339.0 L 309.3,385.0 L 269.5,407.9 L 229.7,385.0 L 229.7,339.0 L 269.5,316.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="269.4922678357857" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 318.0,446.0 L 318.0,502.0 L 269.5,530.0 L 221.0,502.0 L 221.0,446.0 L 269.5,418.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 309.3,451.0 L 309.3,497.0 L 269.5,519.9 L 229.7,497.0 L 229.7,451.0 L 269.5,428.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="269.4922678357857" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 390.7,278.0 L 390.7,334.0 L 342.2,362.0 L 293.7,334.0 L 293.7,278.0 L 342.2,250.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 382.0,283.0 L 382.0,329.0 L 342.2,351.9 L 302.5,329.0 L 302.5,283.0 L 342.2,260.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="342.23840175367854" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 390.7,390.0 L 390.7,446.0 L 342.2,474.0 L 293.7,446.0 L 293.7,390.0 L 342.2,362.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 382.0,395.0 L 382.0,441.0 L 342.2,463.9 L 302.5,441.0 L 302.5,395.0 L 342.2,372.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="342.23840175367854" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 390.7,502.0 L 390.7,558.0 L 342.2,586.0 L 293.7,558.0 L 293.7,502.0 L 342.2,474.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 382.0,507.0 L 382.0,553.0 L 342.2,575.9 L 302.5,553.0 L 302.5,507.0 L 342.2,484.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="342.23840175367854" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 463.5,222.0 L 463.5,278.0 L 415.0,306.0 L 366.5,278.0 L 366.5,222.0 L 415.0,194.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 454.8,227.0 L 454.8,273.0 L 415.0,295.9 L 375.2,273.0 L 375.2,227.0 L 415.0,204.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="414.9845356715714" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 463.5,334.0 L 463.5,390.0 L 415.0,418.0 L 366.5,390.0 L 366.5,334.0 L 415.0,306.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 454.8,339.0 L 454.8,385.0 L 415.0,407.9 L 375.2,385.0 L 375.2,339.0 L 415.0,316.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="414.9845356715714" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 463.5,446.0 L 463.5,502.0 L 415.0,530.0 L 366.5,502.0 L 366.5,446.0 L 415.0,418.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 454.8,451.0 L 454.8,497.0 L 415.0,519.9 L 375.2,497.0 L 375.2,451.0 L 415.0,428.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="414.9845356715714" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 536.2,278.0 L 536.2,334.0 L 487.7,362.0 L 439.2,334.0 L 439.2,278.0 L 487.7,250.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 527.5,283.0 L 527.5,329.0 L 487.7,351.9 L 448.0,329.0 L 448.0,283.0 L 487.7,260.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="487.73066958946424" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 536.2,390.0 L 536.2,446.0 L 487.7,474.0 L 439.2,446.0 L 439.2,390.0 L 487.7,362.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 527.5,395.0 L 527.5,441.0 L 487.7,463.9 L 448.0,441.0 L 448.0,395.0 L 487.7,372.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="487.73066958946424" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 536.2,502.0 L 536.2,558.0 L 487.7,586.0 L 439.2,558.0 L 439.2,502.0 L 487.7,474.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 527.5,507.0 L 527.5,553.0 L 487.7,575.9 L 448.0,553.0 L 448.0,507.0 L 487.7,484.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="487.73066958946424" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 609.0,222.0 L 609.0,278.0 L 560.5,306.0 L 512.0,278.0 L 512.0,222.0 L 560.5,194.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 600.2,227.0 L 600.2,273.0 L 560.5,295.9 L 520.7,273.0 L 520.7,227.0 L 560.5,204.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="560.4768035073571" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 609.0,334.0 L 609.0,390.0 L 560.5,418.0 L 512.0,390.0 L 512.0,334.0 L 560.5,306.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 600.2,339.0 L 600.2,385.0 L 560.5,407.9 L 520.7,385.0 L 520.7,339.0 L 560.5,316.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="560.4768035073571" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 609.0,446.0 L 609.0,502.0 L 560.5,530.0 L 512.0,502.0 L 512.0,446.0 L 560.5,418.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 600.2,451.0 L 600.2,497.0 L 560.5,519.9 L 520.7,497.0 L 520.7,451.0 L 560.5,428.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="560.4768035073571" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 681.7,278.0 L 681.7,334.0 L 633.2,362.0 L 584.7,334.0 L 584.7,278.0 L 633.2,250.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 673.0,283.0 L 673.0,329.0 L 633.2,351.9 L 593.5,329.0 L 593.5,283.0 L 633.2,260.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="633.2229374252499" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 681.7,390.0 L 681.7,446.0 L 633.2,474.0 L 584.7,446.0 L 584.7,390.0 L 633.2,362.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 673.0,395.0 L 673.0,441.0 L 633.2,463.9 L 593.5,441.0 L 593.5,395.0 L 633.2,372.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="633.2229374252499" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<path d="M 681.7,502.0 L 681.7,558.0 L 633.2,586.0 L 584.7,558.0 L 584.7,502.0 L 633.2,474.0 Z" fill="none" stroke="#30364b" stroke-width="2"/><path d="M 673.0,507.0 L 673.0,553.0 L 633.2,575.9 L 593.5,553.0 L 593.5,507.0 L 633.2,484.1 Z" fill="#141b33" fill-opacity="1"/>
+<text x="633.2229374252499" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle" fill="#8f9bbf">?</text>
+<text x="900" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#22d3a3">QUEST LOG</text>
+<circle cx="909" cy="240" r="4" fill="#a78bfa"/>
+<text x="924" y="244" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="600" fill="#e8ecff">vitest</text>
+<text x="924" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8f9bbf">Next generation testing framework powered by Vite.</text>
+<text x="924" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#22d3a3">★ 17449 · TypeScript</text>
+<circle cx="909" cy="328" r="4" fill="#a78bfa"/>
+<text x="924" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="600" fill="#e8ecff">slidev</text>
+<text x="924" y="354" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8f9bbf">Presentation Slides for Developers</text>
+<text x="924" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#22d3a3">★ 49630 · TypeScript</text>
+<circle cx="909" cy="416" r="4" fill="#a78bfa"/>
+<text x="924" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="600" fill="#e8ecff">unocss</text>
+<text x="924" y="442" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8f9bbf">The instant on-demand atomic CSS engine.</text>
+<text x="924" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#22d3a3">★ 18993 · TypeScript</text>
+</svg>

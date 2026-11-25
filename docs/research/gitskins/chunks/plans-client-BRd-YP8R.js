@@ -1,0 +1,1 @@
+var e=null,t=null;function n(){return e&&Date.now()-e.at<3e4?Promise.resolve(e.data):(t||=fetch(`/api/stripe/plans`,{cache:`no-store`}).then(e=>e.ok?e.json():null).then(t=>(t&&(e={data:t,at:Date.now()}),t)).catch(()=>null).finally(()=>{t=null}),t)}export{n as t};
