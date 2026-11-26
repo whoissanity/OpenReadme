@@ -1,0 +1,306 @@
+{
+  "generatedAt": "2026-11-26T08:44:52.961Z",
+  "worlds": [
+    {
+      "col": "A",
+      "slug": "draft-table",
+      "theme": "midnight",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 176,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "A",
+      "slug": "spec-sheet",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 88,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "A",
+      "slug": "open-ledger",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 100,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "A",
+      "slug": "sprint-board",
+      "theme": "aurora",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 59,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "A",
+      "slug": "thermal",
+      "theme": "satan",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 104,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "B",
+      "slug": "lab-report",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 339,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "B",
+      "slug": "seismograph",
+      "theme": "midnight",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 289,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "B",
+      "slug": "patent-drawing",
+      "theme": "github-dark",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 536,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "B",
+      "slug": "radiograph",
+      "theme": "matrix",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 218,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "B",
+      "slug": "spectrogram",
+      "theme": "neon",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 140,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "C",
+      "slug": "chart-room",
+      "theme": "midnight",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 155,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "C",
+      "slug": "passport",
+      "theme": "aurora",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 102,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "C",
+      "slug": "expedition-log",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 86,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "C",
+      "slug": "trail",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 90,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "C",
+      "slug": "departures",
+      "theme": "github-dark",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 112,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "D",
+      "slug": "pull-request",
+      "theme": "github-dark",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 226,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "D",
+      "slug": "runbook",
+      "theme": "satan",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 265,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "D",
+      "slug": "schema",
+      "theme": "neon",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 170,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "D",
+      "slug": "branching",
+      "theme": "matrix",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 67,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "D",
+      "slug": "postmortem",
+      "theme": "midnight",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 334,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "E",
+      "slug": "wall-label",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 316,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "E",
+      "slug": "specimen-sheet",
+      "theme": "satan",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 224,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "E",
+      "slug": "seed-catalog",
+      "theme": "aurora",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 209,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "E",
+      "slug": "arcana",
+      "theme": "midnight",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 110,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "E",
+      "slug": "card-catalog",
+      "theme": "zen",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 243,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "F",
+      "slug": "scoreboard",
+      "theme": "neon",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 151,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "F",
+      "slug": "campaign",
+      "theme": "aurora",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 147,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "F",
+      "slug": "speedrun",
+      "theme": "satan",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 201,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "F",
+      "slug": "viewport",
+      "theme": "matrix",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 90,
+      "overflow": null,
+      "clippedText": 0
+    },
+    {
+      "col": "F",
+      "slug": "tasting-menu",
+      "theme": "satan",
+      "ok": true,
+      "copyIssues": [],
+      "textLen": 177,
+      "overflow": null,
+      "clippedText": 0
+    }
+  ],
+  "failed": 0
+}

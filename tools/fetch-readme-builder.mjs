@@ -18,6 +18,16 @@ const response = await fetch(endpoint);
 if (!response.ok) throw new Error(`${endpoint} -> ${response.status} ${response.statusText}`);
 const payload = await response.json();
 
+// Upstream sometimes ships a light <source> whose URL is the dark one (`mode=dark`),
+// so light-mode readers get the dark artwork. The same endpoint serves a distinct
+// light SVG for `mode=light`, so normalise every light source here rather than
+// hand-patching the generated catalog.
+for (const template of payload.templates) {
+  template.markdown = template.markdown.replace(/<source\b[^>]*>/gi, (tag) =>
+    /prefers-color-scheme:\s*light/i.test(tag) ? tag.replace(/mode=dark\b/, "mode=light") : tag,
+  );
+}
+
 writeFileSync("src/data/readme-templates.json", `${JSON.stringify(payload)}\n`);
 
 const assets = [

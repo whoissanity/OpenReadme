@@ -56,6 +56,17 @@ function sounding(x, y, value, c) {
   return `<text x="${x}" y="${y}" font-family="${MONO}" font-size="10" fill="${c.muted}" text-anchor="middle">${escapeXml(String(value))}</text>`;
 }
 
+/** An SVG anchor glyph — the "home port" marker for the first repo. */
+function anchorGlyph(x, y, scale, color) {
+  const s = scale || 1;
+  return (
+    `<circle cx="${x + 4 * s}" cy="${y - 12 * s}" r="${2.2 * s}" fill="none" stroke="${color}" stroke-width="1.2"/>` +
+    `<line x1="${x + 4 * s}" y1="${y - 10 * s}" x2="${x + 4 * s}" y2="${y + 2 * s}" stroke="${color}" stroke-width="1.2"/>` +
+    `<line x1="${x}" y1="${y - 7 * s}" x2="${x + 8 * s}" y2="${y - 7 * s}" stroke="${color}" stroke-width="1.2"/>` +
+    `<path d="M ${x - 1 * s} ${y + 2 * s} q ${5 * s} ${6 * s} ${5 * s} ${6 * s} q ${0} ${-6 * s} ${5 * s} ${-6 * s} M ${x + 4 * s} ${y - 1 * s} l ${3 * s} ${5 * s} M ${x + 4 * s} ${y - 1 * s} l ${-3 * s} ${5 * s}" fill="none" stroke="${color}" stroke-width="1.2"/>`
+  );
+}
+
 /**
  * A single reference-country identity key (the top 2 chars of each word) — used
  * to make small "visa" markers without pulling in external flag imagery.
@@ -95,7 +106,8 @@ export function renderChartRoom(profile, theme = "midnight") {
   // legend
   rows.push(`<text x="${PAD + 760}" y="160" font-family="${MONO}" font-size="12" font-weight="600" fill="${c.accent}">CAREER WATERS</text>`);
   (profile?.pinnedRepos ?? []).slice(0, 4).forEach((r, i) => {
-    rows.push(`<text x="${PAD + 760}" y="${200 + i * 40}" font-family="${SANS}" font-size="17" fill="${c.ink}">${escapeXml((r?.name ?? "") + (i === 0 ? " ⚓" : ""))}</text>`);
+    const home = i === 0 ? anchorGlyph(PAD + 760, 213 + i * 40, 1, c.accent) : "";
+    rows.push(home + `<text x="${PAD + 760 + (i === 0 ? 12 : 0)}" y="${200 + i * 40}" font-family="${SANS}" font-size="17" fill="${c.ink}">${escapeXml(r?.name ?? "")}</text>`);
     rows.push(`<text x="${PAD + 760}" y="${216 + i * 40}" font-family="${MONO}" font-size="11" fill="${c.muted}">${escapeXml(`${r?.stars ?? 0}★ at ${(r?.homepage ?? r?.url ?? "open water").slice(0, 30)}`)}</text>`);
   });
   rows.push(`</svg>`);

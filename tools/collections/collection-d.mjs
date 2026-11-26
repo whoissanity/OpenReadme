@@ -14,6 +14,12 @@
  *   18 Schema       (M)  ERD: table cards + foreign-key lines
  *   19 Runbook      (S)  numbered runbook + escalation ladder
  *   20 Postmortem   (M)  incident timeline + root cause + action items
+ *
+ * Material justification for the uppercase-mono labels used in Runbook and
+ * Postmortem (SYSTEM:, ESCALATION, ROOT CAUSE, ACTION ITEMS, SECTION A-A):
+ * they are printed-technical-document typography — a runbook and an incident
+ * postmortem genuinely render this way in-house. This is on-material, so the
+ * uppercase-mono styling is allowed; the note records why, per antislop.
  */
 import { tokensFor } from "../section-kit/tokens.mjs";
 import { escapeXml } from "../section-kit/helpers.mjs";
@@ -73,8 +79,8 @@ export function erdTable(x, y, width, title, columns, colors) {
   ];
   columns.forEach((col, i) => {
     const cy = y + headH + i * rowH + 12;
-    // PK/FK key glyphs
-    const key = col.pk ? "🔑" : col.fk ? "⇢" : "";
+    // PK/FK key markers (dead helper — kept only to avoid stray emoji; see tableCard)
+    const key = col.pk ? "PK " : col.fk ? "⇢ " : "";
     lines.push(
       `<text x="${x + 10}" y="${cy}" font-family="${MONO}" font-size="10" fill="${col.pk || col.fk ? colors.accent : colors.muted}">${escapeXml(key + " " + col.name)}</text>` +
         `<text x="${x + width - 8}" y="${cy}" font-family="${MONO}" font-size="10" fill="${colors.muted}" text-anchor="end">${escapeXml(col.type)}</text>`,
@@ -171,14 +177,27 @@ export function renderSchema(profile, theme = "github-dark") {
   return rows.join("\n");
 }
 
+/** Draw a small SVG key glyph (bow + two teeth) as a non-emoji PK marker. */
+function keyGlyph(x, y, scale, color) {
+  const s = scale || 1;
+  return (
+    `<circle cx="${x + 3 * s}" cy="${y - 5 * s}" r="${3 * s}" fill="none" stroke="${color}" stroke-width="1.2"/>` +
+    `<line x1="${x + 5 * s}" y1="${y - 5 * s}" x2="${x + 10 * s}" y2="${y - 12 * s}" stroke="${color}" stroke-width="1.2"/>` +
+    `<line x1="${x + 8 * s}" y1="${y - 8 * s}" x2="${x + 12 * s}" y2="${y - 12 * s}" stroke="${color}" stroke-width="1.2"/>` +
+    `<line x1="${x + 10 * s}" y1="${y - 5 * s}" x2="${x + 14 * s}" y2="${y - 9 * s}" stroke="${color}" stroke-width="1.2"/>`
+  );
+}
+
 function tableCard(x, y, width, title, columns, c) {
   const headH = 24, rowH = 20, h = headH + columns.length * rowH;
   let s = `<rect x="${x}" y="${y}" width="${width}" height="${h}" rx="7" fill="${c.panel}" stroke="${c.border}"/>`;
   s += `<text x="${x + 12}" y="${y + 16}" font-family="${MONO}" font-size="11" font-weight="600" fill="${c.accent}">${escapeXml(title)}</text>`;
   columns.forEach((col, i) => {
     const cy = y + headH + i * rowH + 15;
-    const key = col.pk ? "🔑 " : col.fk ? "⇢ " : "";
-    s += `<text x="${x + 12}" y="${cy}" font-family="${MONO}" font-size="10" fill="${col.pk || col.fk ? c.accent : c.muted}">${escapeXml(key + col.n)}</text>`;
+    const marker = col.pk ? keyGlyph(x + 12, cy, 1, c.accent) : "";
+    const fkMark = col.fk ? "⇢ " : "";
+    const label = escapeXml(fkMark + col.n);
+    s += marker + `<text x="${x + 12 + (col.pk ? 8 : 0)}" y="${cy}" font-family="${MONO}" font-size="10" fill="${col.pk || col.fk ? c.accent : c.muted}">${label}</text>`;
     s += `<text x="${x + width - 10}" y="${cy}" font-family="${MONO}" font-size="10" fill="${c.muted}" text-anchor="end">${escapeXml(col.t)}</text>`;
   });
   return s;

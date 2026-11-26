@@ -55,11 +55,13 @@ const CATALOG = [
 ];
 
 async function main() {
+  const only = process.argv.slice(2); // optional: render only matching slugs
   mkdirSync(OUT_DIR, { recursive: true });
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1586, height: 992 }, deviceScaleFactor: 1 });
   let ok = 0;
   for (const [col, mod, slug, theme] of CATALOG) {
+    if (only.length && !only.includes(slug)) continue;
     try {
       const svg = mod.renderTemplate(col, slug, profile, theme);
       const html = `<!doctype html><html><body style="margin:0">${svg}</body></html>`;

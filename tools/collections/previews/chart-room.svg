@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="A chart room">
+<rect width="1586" height="992" fill="#0c1226"/>
+<text x="56" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="700" fill="#e8ecff">A voyage chart</text>
+<text x="56" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8f9bbf">CHART NO. 242 · TS</text>
+<rect x="56" y="120" width="700" height="600" fill="#141b33" stroke="#30364b"/>
+<text x="156" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">22</text>
+<text x="156" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">7</text>
+<text x="156" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">20</text>
+<text x="156" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">5</text>
+<text x="156" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">18</text>
+<text x="256" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">29</text>
+<text x="256" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">14</text>
+<text x="256" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">27</text>
+<text x="256" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">12</text>
+<text x="256" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">25</text>
+<text x="356" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">8</text>
+<text x="356" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">21</text>
+<text x="356" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">6</text>
+<text x="356" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">19</text>
+<text x="356" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">4</text>
+<text x="456" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">15</text>
+<text x="456" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">28</text>
+<text x="456" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">13</text>
+<text x="456" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">26</text>
+<text x="456" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">11</text>
+<text x="556" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">22</text>
+<text x="556" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">7</text>
+<text x="556" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">20</text>
+<text x="556" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">5</text>
+<text x="556" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">18</text>
+<text x="656" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">29</text>
+<text x="656" y="360" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">14</text>
+<text x="656" y="470" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">27</text>
+<text x="656" y="580" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">12</text>
+<text x="656" y="690" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f9bbf" text-anchor="middle">25</text>
+<path d="M 96 600 C 256 520, 356 420, 576 300 L 1230 220" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+<circle cx="96" cy="600" r="5" fill="#8b5cf6"/>
+<circle cx="1230" cy="220" r="7" fill="#8b5cf6"/>
+<text x="1230" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b5cf6" text-anchor="middle">A</text>
+<circle cx="956" cy="832" r="72" fill="none" stroke="#30364b"/><line x1="956" y1="832" x2="956" y2="767.2" stroke="#30364b" stroke-width="1"/><text x="956" y="748" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#8b5cf6" text-anchor="middle">N</text><line x1="956" y1="832" x2="1020.8" y2="767.2" stroke="#30364b" stroke-width="1"/><line x1="956" y1="832" x2="1020.8" y2="832" stroke="#30364b" stroke-width="1"/><text x="1044" y="836" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#8b5cf6" text-anchor="middle">E</text><line x1="956" y1="832" x2="1020.8" y2="896.8" stroke="#30364b" stroke-width="1"/><line x1="956" y1="832" x2="956" y2="896.8" stroke="#30364b" stroke-width="1"/><text x="956" y="924" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#8b5cf6" text-anchor="middle">S</text><line x1="956" y1="832" x2="891.2" y2="896.8" stroke="#30364b" stroke-width="1"/><line x1="956" y1="832" x2="891.2" y2="832" stroke="#30364b" stroke-width="1"/><text x="868" y="836" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#8b5cf6" text-anchor="middle">W</text><line x1="956" y1="832" x2="891.2" y2="767.2" stroke="#30364b" stroke-width="1"/><circle cx="956" cy="832" r="4" fill="#8b5cf6"/>
+<text x="816" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#8b5cf6">CAREER WATERS</text>
+<circle cx="820" cy="201" r="2.2" fill="none" stroke="#8b5cf6" stroke-width="1.2"/><line x1="820" y1="203" x2="820" y2="215" stroke="#8b5cf6" stroke-width="1.2"/><line x1="816" y1="206" x2="824" y2="206" stroke="#8b5cf6" stroke-width="1.2"/><path d="M 815 215 q 5 6 5 6 q 0 -6 5 -6 M 820 212 l 3 5 M 820 212 l -3 5" fill="none" stroke="#8b5cf6" stroke-width="1.2"/><text x="828" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#e8ecff">vitest</text>
+<text x="816" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8f9bbf">5★ at open water</text>
+</svg>

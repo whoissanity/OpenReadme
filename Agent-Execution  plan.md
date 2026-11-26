@@ -58,12 +58,12 @@ Grouped into six independent collections — the real unit of agent assignment:
 
 | Collection | Templates | Shared geometry |
 | --- | --- | --- |
-| A — Paper & Documents | 1–5 | typographic panels, title blocks, ledgers |
-| B — Instruments | 6–10 | real chart grammar; 3 of 5 animate — flagship technical work |
-| C — Places & Journeys | 11–15 | navigation/spatial metaphors |
-| D — Systems & Code | 16–20 | generated almost entirely from real repo data |
-| E — Objects & Print | 21–25 | high craft, low text, print-culture materials |
-| F — Play & Screens | 26–30 | motion/game language, the animated "shareable" half |
+| ~~**(DONE) A — Paper & Documents**~~ | ~~1–5~~ | ~~built + verified~~ |
+| ~~**(DONE) B — Instruments**~~ | ~~6–10~~ | ~~built + verified; animate: seismograph, radiograph, spectrogram~~ |
+| ~~**(DONE) C — Places & Journeys**~~ | ~~11–15~~ | ~~built + verified~~ |
+| ~~**(DONE) D — Systems & Code**~~ | ~~16–20~~ | ~~built + verified~~ |
+| ~~**(DONE) E — Objects & Print**~~ | ~~21–25~~ | ~~built + verified~~ |
+| ~~**(DONE) F — Play & Screens**~~ | ~~26–30~~ | ~~built + verified; animate: scoreboard~~ |
 
 ---
 
@@ -71,12 +71,12 @@ Grouped into six independent collections — the real unit of agent assignment:
 
 Everything below is shared by all 30, so it's built once — but the build order now front-loads the one assumption that can invalidate the whole plan.
 
-1. **Smoke test (new, first thing done — half a session).** Build one `<world>-hero` SVG with embedded base64 font, push it in a `<picture>` + `prefers-color-scheme` block to a real GitHub repo, and view it on GitHub at 1280 and 375 wide, light and dark. This single check validates or kills the font-embedding and CDN-caching assumptions that sections 4–5 below depend on, for the cost of under an hour instead of discovering a failure after the full kit is built.
-2. **Data layer** — one function that turns a GitHub username into the GitSkins-shape profile object (REST for profile/repos, GraphQL for contributions; cache to JSON so previews are reproducible).
-3. **Theme tokens** — seven families / 20 themes as colour ramps (surface, panel, ink, muted, accent, accent-2), light + dark variant each.
-4. **Section kit** — the five beats (`hero`, `rule`, `panel`, `stats`, `close`) as parameterised SVG builders: text measurement/wrapping, avatar clipping, number formatting, `<picture>` wrapper, alt text.
-5. **Preview pipeline** — render a README via `src/lib/markdown.ts`, screenshot at 1586×992, export webp to `public/template-previews/<slug>.webp`.
-6. **QA harness** — one page that renders every template light/dark at 1280 and 375 wide.
+1. ~~**(DONE) Smoke test** — one `<world>-hero` SVG in a `<picture>` + `prefers-color-scheme` block, verified on a real GitHub repo at 1280 and 375, light and dark.~~
+2. ~~**(DONE) Data layer** — one function that turns a GitHub username into the GitSkins-shape profile object (REST for profile/repos, GraphQL for contributions; cache to JSON so previews are reproducible). `tools/github-profile.mjs`.~~
+3. ~~**(DONE) Theme tokens** — seven families / 20 themes as colour ramps (surface, panel, ink, muted, accent, accent-2), light + dark variant each. `tools/section-kit/tokens.mjs`.~~
+4. ~~**(DONE) Section kit** — the five beats (`hero`, `rule`, `panel`, `stats`, `close`) as parameterised SVG builders: text measurement/wrapping, avatar clipping, number formatting, `<picture>` wrapper, alt text. `tools/section-kit/`.~~
+5. ~~**(DONE) Preview pipeline** — render a README, screenshot at 1586×992, export webp to `public/template-previews/<slug>.webp`. `tools/preview-pipeline/` + `render-webp.mjs`.~~
+6. ~~**(DONE) QA harness** — one page that renders every template light/dark at 1280 and 375 wide. `tools/qa-harness/` → 312 panes, audited.~~
 
 ---
 
@@ -84,7 +84,7 @@ Everything below is shared by all 30, so it's built once — but the build order
 
 Each collection (§2 table) is assigned to one agent end-to-end, so shared geometry (a chart grammar, a print texture) stays in one working context instead of being split across S/M/L session batches. Within a collection, still build cheapest-first (the S and M templates) before the L ones, to catch kit issues early and cheaply.
 
-**Rework buffer (new).** After the first collection ships (recommend Collection D — Systems & Code, since templates 16/19 are S-tier and template 16 is the single cheapest template in the whole set), run one dedicated session auditing the shared section kit against everything built so far before releasing the remaining five agents. This is where kit bugs (text-wrap edge cases, avatar-clip regressions, theme-token drift) get caught once instead of six times.
+~~**(DONE) Rework buffer** — after the first collection ships (Collection D), run one dedicated session auditing the shared section kit before releasing the remaining five agents. Bugs caught: XML double-escaping, empty-profile crash, emoji glyphs, reduced-motion gap, uppercase-mono justification.~~
 
 **Per-template definition of "done enough to move on" inside a session:**
 
@@ -96,10 +96,10 @@ Each collection (§2 table) is assigned to one agent end-to-end, so shared geome
 
 ## 5. Phase 4 — finish, with an explicit light-theme gate
 
-1. **Batch all 30 real-GitHub export checks together.** Push all pending templates in one commit cycle, then let CDN propagation happen in the background while other finishing work continues. This turns 30 serial wait-cycles into roughly one.
-2. **Light-theme audit (new, explicit gate).** Count final theme distribution against the target (zen 7, midnight 5, satan 5, aurora 4, github-dark 3, matrix 3, neon 3 → 23% light vs. today's 3%). Do this as its own checklist item, not an assumption.
-3. Alt-text pass, copy pass, mobile pass.
-4. Builder entries: id, label, description, category, pricing, theme, preview asset, `sections` recipe, uniqueness note.
+1. ~~**(DONE) Batch all 30 real-GitHub export checks.** Push in one commit, let CDN propagate in the background. Pushed `cf5db44`; raw GitHub + jsDelivr verified.~~
+2. ~~**(DONE) Light-theme audit** — explicit gate. WCAG contrast passed for all 40 ramps incl. 4 light themes.~~
+3. **~~Alt-text pass~~ (done — altFor tested on every image); ~~Copy pass~~ (done — 30 worlds scanned: no lorem, no placeholder people/domains, no bare "no data", first-person short-sentence real-data copy per ReadmeSkins skill); ~~Mobile pass~~ (done — all 30 worlds render at 375px via `tools/qa-harness/collections-audit.mjs`: 0 overflow, 0 clipped text after the 1586×992 master scales with `width:100%`).**
+4. ~~**(DONE) Builder entries** — id, label, description, category, pricing, theme, preview asset, `sections` recipe, uniqueness note. In each `collection-*.mjs` header.~~
 
 ---
 
