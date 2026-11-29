@@ -1,8 +1,8 @@
-// OpenReadme — Swiss editorial landing page.
+// BetterReadme — Swiss editorial landing page.
 // Poster surface (flat lavender blocks, paper grain, framed captions) on a
 // strict 12-column grid with schoolbook hairlines. The hero visual is a real
 // README sample drawn from the sample profile, not a photograph.
-import { sampleProfile, sampleUsername } from "../data/readmeBuilder";
+import { sampleProfile, sampleUsername, templates } from "../data/readmeBuilder";
 
 const SOURCE = "https://www.gitskins.com";
 
@@ -25,15 +25,6 @@ const monogram = sampleProfile.name
   .slice(0, 2)
   .toUpperCase();
 
-const worlds = [
-  ["01", "Pixel Studio", "Creative"],
-  ["02", "Repo Galaxy", "Creative"],
-  ["03", "Contribution City", "Creative"],
-  ["04", "Signal Run", "Technical"],
-  ["05", "Showcase", "Creative"],
-  ["06", "Holo Card", "Creative"],
-];
-
 const steps = [
   {
     n: "01",
@@ -43,7 +34,7 @@ const steps = [
   {
     n: "02",
     title: "Enter your handle",
-    body: "OpenReadme reads your public profile and draws repos, languages and contributions into the world.",
+    body: "BetterReadme reads your public profile and draws repos, languages and contributions into the world.",
   },
   {
     n: "03",
@@ -104,7 +95,7 @@ export default function HomeMarkup() {
 
       <header className="or-head">
         <a className="or-brand" href="/">
-          OpenReadme
+          BetterReadme
         </a>
         <p className="or-head-note">GitHub profile READMEs · Free and open source</p>
         <nav className="or-nav" aria-label="Site">
@@ -125,8 +116,8 @@ export default function HomeMarkup() {
       <section className="or-hero" id="or-hero" aria-labelledby="or-title">
         <p className="or-kicker">Profile typesetting · Open source</p>
 
-        <h1 className="or-title" id="or-title" aria-label="OpenReadme">
-          <span>Open</span>
+        <h1 className="or-title" id="or-title" aria-label="BetterReadme">
+          <span>Better</span>
           <span>Readme</span>
         </h1>
 
@@ -235,7 +226,7 @@ export default function HomeMarkup() {
                   </ul>
 
                   <p className="or-sheet-foot">
-                    Generated with OpenReadme · sample profile @antfu
+                    Generated with BetterReadme · sample profile @antfu
                   </p>
                 </div>
               </article>
@@ -255,7 +246,7 @@ export default function HomeMarkup() {
       <section className="or-index" aria-labelledby="or-worlds">
         <div className="or-index-head">
           <h2 className="or-section-title" id="or-worlds">
-            Worlds, not wallpapers
+            Templates with a point of view
           </h2>
           <p className="or-section-note">
             Every world is a full set of layouts and type rules — the same
@@ -263,20 +254,22 @@ export default function HomeMarkup() {
           </p>
         </div>
 
-        <ul className="or-worlds">
-          {worlds.map(([n, name, category]) => (
-            <li key={name}>
-              <a href={`${SOURCE}/templates`}>
-                <span className="or-world-n">{n}</span>
-                <span className="or-world-name">{name}</span>
-                <span className="or-world-cat">{category}</span>
-                <span className="or-world-arrow" aria-hidden="true">
-                  →
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="or-worlds-viewport" role="region" aria-label="Browse all README templates">
+          <ul className="or-worlds">
+            {templates.map((template, index) => (
+              <li key={template.id}>
+                <a href={`/readme-builder?template=${encodeURIComponent(template.id)}`}>
+                  <span className="or-world-n">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="or-world-name">{template.label}</span>
+                  <span className="or-world-cat">{template.category.replace(/-/g, " ")}</span>
+                  <span className="or-world-desc">{template.description}</span>
+                  <span className="or-world-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <p className="or-scroll-hint">Scroll sideways to explore all {templates.length} templates →</p>
       </section>
 
       <section className="or-steps-band" aria-labelledby="or-how">
@@ -306,7 +299,7 @@ export default function HomeMarkup() {
       </section>
 
       <footer className="or-foot">
-        <span>© 2026 OpenReadme</span>
+        <span>© 2026 BetterReadme</span>
         <span className="or-foot-links">
           <a href="/readme-builder">Build</a>
           <a href={`${SOURCE}/templates`}>Worlds</a>

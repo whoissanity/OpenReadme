@@ -755,6 +755,183 @@
   }
 }
 
+/* ---- BetterReadme template gallery and legible sample preview ---- */
+.or-sheet-fig {
+  width: 100%;
+}
+.or-stage {
+  padding-right: 0;
+}
+.or-cap {
+  position: static;
+  display: inline-block;
+  width: auto;
+  max-width: 220px;
+  margin: 12px 10px 0 0;
+  vertical-align: top;
+}
+.or-cap--a,
+.or-cap--b {
+  transform: none;
+}
+.or-cap--b {
+  width: auto;
+}
+.or-index-head {
+  margin-bottom: 20px;
+}
+.or-worlds-viewport {
+  grid-column: 1 / 13;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: var(--lav) transparent;
+  scrollbar-width: thin;
+  scroll-snap-type: x mandatory;
+}
+.or-worlds {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  max-width: none;
+  margin: 0 0 8px;
+  padding: 4px 4px 14px;
+  border: 0;
+}
+.or-worlds li {
+  width: clamp(250px, 27vw, 360px);
+  border: 1px solid var(--frame);
+  background: color-mix(in srgb, var(--paper) 85%, white);
+  scroll-snap-align: start;
+}
+.or-worlds a {
+  min-height: 178px;
+  height: 100%;
+  grid-template-columns: 36px minmax(0, 1fr) 28px;
+  grid-template-rows: auto auto 1fr;
+  align-content: start;
+  gap: 10px 8px;
+  padding: 18px;
+}
+.or-world-name {
+  font-size: clamp(1rem, 1.45vw, 1.25rem);
+  overflow-wrap: anywhere;
+}
+.or-world-cat {
+  grid-column: 2;
+  grid-row: 2;
+  text-transform: capitalize;
+}
+.or-world-desc {
+  grid-column: 2 / 4;
+  grid-row: 3;
+  max-width: 34ch;
+  color: #39333f;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.or-world-arrow {
+  grid-column: 3;
+  grid-row: 1;
+}
+.or-scroll-hint {
+  grid-column: 1 / 13;
+  margin: -32px 0 38px;
+  color: #39333f;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.or-page .or-brand::first-letter {
+  color: var(--lav);
+}
+
+/* The builder keeps its original controls, with stronger contrast and a
+   consistent paper-and-lavender frame instead of a cramped default grid. */
+.animate-fade-in {
+  min-height: 100vh;
+  background: #eeece8;
+  color: #17141c;
+}
+.animate-fade-in > [class^="_page_"] {
+  min-height: 100vh;
+  background: #eeece8;
+}
+.animate-fade-in > [class^="_page_"] > [class^="_main_"] {
+  width: 100%;
+}
+.animate-fade-in [class*="_main_"] {
+  max-width: 1540px;
+  margin: 0 auto;
+  padding: 30px clamp(16px, 4vw, 56px) 64px;
+}
+.animate-fade-in [class^="_hero_"] {
+  gap: clamp(24px, 5vw, 72px);
+  align-items: center;
+  padding: clamp(26px, 4vw, 54px);
+  border: 1px solid #30273a;
+  background: #e3d9f1;
+}
+.animate-fade-in [class^="_hero_"] h1 {
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 5.2vw, 5rem);
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+}
+.animate-fade-in [class^="_heroCopy_"] {
+  color: #39333f;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.animate-fade-in [class^="_usernameForm_"] {
+  padding: clamp(18px, 2.5vw, 32px);
+  border: 1px solid #30273a;
+  background: #f7f5f1;
+  box-shadow: 8px 8px 0 #8b71c7;
+}
+.animate-fade-in [class^="_profileBar_"] {
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin: 22px 0;
+  padding: 18px 22px;
+  border: 1px solid #30273a;
+  background: #f7f5f1;
+}
+.animate-fade-in [class^="_workspace_"] {
+  align-items: start;
+  gap: 20px;
+}
+.animate-fade-in [class^="_templatePanel_"],
+.animate-fade-in [class^="_previewPanel_"] {
+  min-width: 0;
+  border: 1px solid #30273a;
+  background: #f7f5f1;
+}
+.animate-fade-in [class^="_templateGrid_"] {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 14px;
+}
+.animate-fade-in [class^="_filters_"],
+.animate-fade-in [class^="_discoveryRow_"] {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.animate-fade-in :is(input, select, button, a) {
+  font: inherit;
+}
+.animate-fade-in :is(input, select):focus-visible,
+.animate-fade-in button:focus-visible,
+.animate-fade-in a:focus-visible {
+  outline: 3px solid #7555ae;
+  outline-offset: 3px;
+}
+.animate-fade-in ._block_1ma6o_24 {
+  padding: 24px;
+  border: 1px solid #30273a;
+  background: #f7f5f1;
+}
+
 /* ============================================================
    Responsive
    ============================================================ */
@@ -932,6 +1109,46 @@
   }
 }
 
+@media (max-width: 900px) {
+  .or-sheet-fig {
+    width: 100%;
+  }
+  .or-cap--a {
+    position: static;
+    transform: none;
+    width: auto;
+    margin-top: 10px;
+  }
+  .or-cap--b {
+    margin-top: 8px;
+  }
+  .animate-fade-in [class^="_workspace_"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .animate-fade-in [class^="_hero_"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .or-worlds li {
+    width: min(82vw, 320px);
+  }
+  .or-worlds a {
+    min-height: 166px;
+    grid-template-columns: 34px minmax(0, 1fr) 24px;
+    grid-template-rows: auto auto 1fr;
+    padding: 16px;
+  }
+  .animate-fade-in [class*="_main_"] {
+    padding: 18px 14px 44px;
+  }
+  .animate-fade-in [class^="_hero_"] {
+    padding: 22px 18px;
+  }
+  .animate-fade-in [class^="_profileBar_"] {
+    align-items: flex-start;
+  }
+}
 @media (max-width: 430px) {
   .or-nav .or-nav-builder {
     display: none;

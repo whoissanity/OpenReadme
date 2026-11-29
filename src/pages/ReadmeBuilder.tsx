@@ -44,8 +44,13 @@ export default function ReadmeBuilder() {
   const [saved, setSaved] = useState<Set<string>>(loadSaved);
   const [liked, setLiked] = useState<Set<string>>(new Set());
   const [likes, setLikes] = useState<Record<string, number>>({});
-  // The page opens on the first card in the grid, so the preview matches what you see.
-  const [selectedId, setSelectedId] = useState<string>("foil-pass");
+  // Keep gallery links focused on their chosen template; fall back to the first featured card.
+  const [selectedId, setSelectedId] = useState<string>(() => {
+    const requested = new URLSearchParams(window.location.search).get("template");
+    return requested && templates.some((template) => template.id === requested)
+      ? requested
+      : "foil-pass";
+  });
 
   useEffect(() => {
     try {
