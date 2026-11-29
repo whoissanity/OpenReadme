@@ -1,0 +1,157 @@
+{
+  "slug": "data-story",
+  "label": "Data Story",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:31:55.729Z",
+  "markdownSource": "template-payload:data-story",
+  "markdownBytes": 2567,
+  "codeTabBytes": 750,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "data-story",
+    "label": "Data Story",
+    "description": "Your year as animated charts",
+    "pricing": "paid",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/data-story.webp?v=3",
+    "sections": [
+      {
+        "id": "story-mast",
+        "type": "header"
+      },
+      {
+        "id": "story-life",
+        "type": "heatmap"
+      },
+      {
+        "id": "story-timeline",
+        "type": "stats"
+      },
+      {
+        "id": "story-languages",
+        "type": "skills"
+      },
+      {
+        "id": "story-radar",
+        "type": "highlights"
+      },
+      {
+        "id": "story-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 6,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-story-mast-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-mast?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2396,
+      "alt": "sanity.: the year in data",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-story-mast-base-light.svg",
+      "lightBytes": 2396
+    },
+    {
+      "index": 1,
+      "name": "02-story-life-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-life?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10150,
+      "alt": "My contribution calendar as the first generation of the Game of Life",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-story-life-base-light.svg",
+      "lightBytes": 10152
+    },
+    {
+      "index": 2,
+      "name": "03-story-timeline-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-timeline?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 4502,
+      "alt": "Contributions week by week, with my longest streak",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-story-timeline-base-light.svg",
+      "lightBytes": 4502
+    },
+    {
+      "index": 3,
+      "name": "04-story-rhythm-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-rhythm?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 4630,
+      "alt": "Contributions by weekday",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-story-rhythm-base-light.svg",
+      "lightBytes": 4630
+    },
+    {
+      "index": 4,
+      "name": "05-story-bubbles-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-bubbles?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 3193,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-story-bubbles-base-light.svg",
+      "lightBytes": 3193
+    },
+    {
+      "index": 5,
+      "name": "06-story-radar-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/story-radar?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 4973,
+      "alt": "How I work: commits, pull requests, reviews, issues and new repositories",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-story-radar-base-light.svg",
+      "lightBytes": 4973
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:18.707Z"
+}

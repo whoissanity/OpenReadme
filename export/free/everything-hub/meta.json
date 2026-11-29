@@ -1,0 +1,141 @@
+{
+  "slug": "everything-hub",
+  "label": "Everything Hub",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:04:38.361Z",
+  "markdownSource": "template-payload:everything-hub",
+  "markdownBytes": 2674,
+  "codeTabBytes": 2674,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "everything-hub",
+    "label": "Everything Hub",
+    "description": "Every section folds away, so nothing is too long",
+    "pricing": "free",
+    "category": "recruiter",
+    "theme": "neon",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/everything-hub.webp?v=3",
+    "sections": [
+      {
+        "id": "hub-header",
+        "type": "header"
+      },
+      {
+        "id": "hub-projects",
+        "type": "projects"
+      },
+      {
+        "id": "hub-stack",
+        "type": "skills"
+      },
+      {
+        "id": "hub-stats",
+        "type": "stats"
+      },
+      {
+        "id": "hub-activity",
+        "type": "heatmap"
+      },
+      {
+        "id": "hub-connect",
+        "type": "connect"
+      },
+      {
+        "id": "hub-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 25,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14452,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9145,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10633,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10610,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=neon",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 210756,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7633,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

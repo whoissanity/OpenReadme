@@ -1,0 +1,227 @@
+{
+  "slug": "wow-profile",
+  "label": "Wow profile",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:23:14.008Z",
+  "markdownSource": "template-payload:wow",
+  "markdownBytes": 7600,
+  "codeTabBytes": 891,
+  "notes": [
+    "no download event"
+  ],
+  "template": {
+    "id": "wow",
+    "label": "Wow profile",
+    "description": "3D wordmark + ASCII portrait",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "aurora",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/wow-profile.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "highlights",
+        "type": "highlights"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 45,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-living-identity-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=living-identity&label=sanity.&v=wow-living-identity-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 169549,
+      "alt": "sanity. animated Living Identity portrait and ASCII name",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "living-identity",
+        "label": "sanity.",
+        "v": "wow-living-identity-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-living-identity-light.svg",
+      "lightBytes": 169549
+    },
+    {
+      "index": 1,
+      "name": "02-highlights-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/highlights?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&items=Python%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20build%20queue%7CTypeScript%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2542,
+      "alt": "sanity. animated profile highlights",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "items": "Python::Current focus|HTML::In the build queue|TypeScript::In the build queue",
+        "variant": "wow",
+        "v": "wow-highlights-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-highlights-wow-light.svg",
+      "lightBytes": 2542
+    },
+    {
+      "index": 2,
+      "name": "03-stack-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=wow&v=wow-stack-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 8951,
+      "alt": "sanity. animated technology stack",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "wow",
+        "v": "wow-stack-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-stack-wow-light.svg",
+      "lightBytes": 8951
+    },
+    {
+      "index": 3,
+      "name": "04-projects-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&variant=wow&v=wow-projects-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2336,
+      "alt": "sanity. animated project constellation",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "variant": "wow",
+        "v": "wow-projects-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-projects-wow-light.svg",
+      "lightBytes": 2336
+    },
+    {
+      "index": 4,
+      "name": "05-projects-wow-timeline-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&variant=wow-timeline&v=wow-timeline-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2376,
+      "alt": "sanity. animated project launch timeline",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "variant": "wow-timeline",
+        "v": "wow-timeline-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-projects-wow-timeline-light.svg",
+      "lightBytes": 2376
+    },
+    {
+      "index": 5,
+      "name": "06-stats-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=wow&v=wow-stats-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2901,
+      "alt": "sanity. animated GitHub signal",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "wow",
+        "v": "wow-stats-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-stats-wow-light.svg",
+      "lightBytes": 2901
+    },
+    {
+      "index": 6,
+      "name": "07-heatmap-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=wow&v=wow-heatmap-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 58692,
+      "alt": "sanity. contribution energy field",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "wow",
+        "v": "wow-heatmap-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "07-heatmap-wow-light.svg",
+      "lightBytes": 58692
+    },
+    {
+      "index": 7,
+      "name": "08-social-wow-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=wow&v=wow-social-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2871,
+      "alt": "sanity. contact links",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "wow",
+        "v": "wow-social-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "08-social-wow-light.svg",
+      "lightBytes": 2871
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:58.191Z"
+}

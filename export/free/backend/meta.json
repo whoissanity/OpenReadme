@@ -1,0 +1,118 @@
+{
+  "slug": "backend",
+  "label": "Backend",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:06:21.975Z",
+  "markdownSource": "template-payload:backend",
+  "markdownBytes": 1775,
+  "codeTabBytes": 1775,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "backend",
+    "label": "Backend",
+    "description": "Systems thinking, made clear",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "satan",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/role-backend.webp?v=3",
+    "sections": [
+      {
+        "id": "backend-header",
+        "type": "header"
+      },
+      {
+        "id": "backend-about",
+        "type": "about"
+      },
+      {
+        "id": "backend-skills",
+        "type": "skills"
+      },
+      {
+        "id": "backend-stats",
+        "type": "stats"
+      },
+      {
+        "id": "backend-projects",
+        "type": "projects"
+      },
+      {
+        "id": "heatmap-widget",
+        "type": "heatmap"
+      },
+      {
+        "id": "backend-connect",
+        "type": "connect"
+      },
+      {
+        "id": "backend-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 12,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14497,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10675,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 210798,
+      "alt": "whoissanity heatmap visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7676,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

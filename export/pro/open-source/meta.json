@@ -1,0 +1,174 @@
+{
+  "slug": "open-source",
+  "label": "Open-source",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:30:14.721Z",
+  "markdownSource": "template-payload:oss",
+  "markdownBytes": 5118,
+  "codeTabBytes": 670,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "oss",
+    "label": "Open-source",
+    "description": "Maintainer credibility",
+    "pricing": "paid",
+    "category": "open-source",
+    "theme": "neon",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/open-source-v3.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 22,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-system-scan-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/system-scan?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&v=oss-system-scan-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 27759,
+      "alt": "sanity. animated maintainer system scan",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "v": "oss-system-scan-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-system-scan-base-light.svg",
+      "lightBytes": 27855
+    },
+    {
+      "index": 1,
+      "name": "02-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&v=oss-stack-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 3617,
+      "alt": "sanity. open-source technology toolbox",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "v": "oss-stack-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-stack-base-light.svg",
+      "lightBytes": 3617
+    },
+    {
+      "index": 2,
+      "name": "03-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&v=oss-projects-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9157,
+      "alt": "sanity. maintainer repositories",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "v": "oss-projects-1",
+        "mode": "dark"
+      },
+      "lightName": "03-projects-base-light.svg",
+      "lightBytes": 9190
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&v=oss-stats-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5178,
+      "alt": "sanity. open-source signal",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "v": "oss-stats-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-stats-base-light.svg",
+      "lightBytes": 5178
+    },
+    {
+      "index": 4,
+      "name": "05-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=oss-heatmap-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 213531,
+      "alt": "sanity. contribution trail",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "oss-heatmap-1",
+        "mode": "dark"
+      },
+      "lightName": "05-heatmap-base-light.svg",
+      "lightBytes": 213564
+    },
+    {
+      "index": 5,
+      "name": "06-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=oss-social-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7633,
+      "alt": "sanity. community links",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "oss-social-1",
+        "mode": "dark"
+      },
+      "lightName": "06-social-base-light.svg",
+      "lightBytes": 7658
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:27.322Z"
+}

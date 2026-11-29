@@ -1,0 +1,131 @@
+{
+  "slug": "community-devops-remix-c5sl",
+  "label": "DevOps Remix X",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:07:48.597Z",
+  "markdownSource": "template-payload:community-devops-remix-c5sl",
+  "markdownBytes": 2319,
+  "codeTabBytes": 2319,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-devops-remix-c5sl",
+    "label": "DevOps Remix X",
+    "description": "A calm, project-first profile for backend engineers.",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/devops-remix-c5sl/1795719648154-card.webp",
+    "sections": [
+      {
+        "id": "community-devops-remix-c5sl-header",
+        "type": "header"
+      },
+      {
+        "id": "community-devops-remix-c5sl-about",
+        "type": "about"
+      },
+      {
+        "id": "community-devops-remix-c5sl-heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "community-devops-remix-c5sl-stats",
+        "type": "stats"
+      },
+      {
+        "id": "community-devops-remix-c5sl-projects",
+        "type": "projects"
+      },
+      {
+        "id": "community-devops-remix-c5sl-skills",
+        "type": "skills"
+      },
+      {
+        "id": "community-devops-remix-c5sl-connect",
+        "type": "connect"
+      },
+      {
+        "id": "community-devops-remix-c5sl-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 0,
+    "likes": 1
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14767,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

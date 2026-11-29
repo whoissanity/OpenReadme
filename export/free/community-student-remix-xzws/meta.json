@@ -1,0 +1,131 @@
+{
+  "slug": "community-student-remix-xzws",
+  "label": "Student Remix",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:09:42.428Z",
+  "markdownSource": "template-payload:community-student-remix-xzws",
+  "markdownBytes": 2256,
+  "codeTabBytes": 2256,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-student-remix-xzws",
+    "label": "Student Remix",
+    "description": "A calm inviting and lovely template.",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "zen",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/student-remix-xzws/1795885246338-card.webp",
+    "sections": [
+      {
+        "id": "community-student-remix-xzws-header",
+        "type": "header"
+      },
+      {
+        "id": "community-student-remix-xzws-about",
+        "type": "about"
+      },
+      {
+        "id": "community-student-remix-xzws-skills",
+        "type": "skills"
+      },
+      {
+        "id": "community-student-remix-xzws-projects",
+        "type": "projects"
+      },
+      {
+        "id": "community-student-remix-xzws-stats",
+        "type": "stats"
+      },
+      {
+        "id": "community-student-remix-xzws-heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "community-student-remix-xzws-connect",
+        "type": "connect"
+      },
+      {
+        "id": "community-student-remix-xzws-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 8,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14443,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "zen",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10624,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "zen",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10565,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "zen",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=zen",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 210747,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "zen"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7615,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "zen",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

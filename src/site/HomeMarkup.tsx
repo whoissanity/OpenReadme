@@ -1,14 +1,324 @@
-// Generated from the captured SSR markup by tools/html-to-jsx.mjs.
-// Edit freely: this is the cloned page structure, not an iframe.
-import type { CSSProperties } from "react";
+// OpenReadme — Swiss editorial landing page.
+// Poster surface (flat lavender blocks, paper grain, framed captions) on a
+// strict 12-column grid with schoolbook hairlines. The hero visual is a real
+// README sample drawn from the sample profile, not a photograph.
+import { sampleProfile, sampleUsername } from "../data/readmeBuilder";
+
+const SOURCE = "https://www.gitskins.com";
+
+const exact = new Intl.NumberFormat("en");
+const compact = new Intl.NumberFormat("en", {
+  notation: "compact",
+  maximumFractionDigits: 1,
+});
+
+const languages = sampleProfile.languages
+  .filter((language) => language.percentage > 0)
+  .slice(0, 4);
+
+const pinned = sampleProfile.pinnedRepos.slice(0, 2);
+
+const monogram = sampleProfile.name
+  .split(/\s+/)
+  .map((part) => part[0])
+  .join("")
+  .slice(0, 2)
+  .toUpperCase();
+
+const worlds = [
+  ["01", "Pixel Studio", "Creative"],
+  ["02", "Repo Galaxy", "Creative"],
+  ["03", "Contribution City", "Creative"],
+  ["04", "Signal Run", "Technical"],
+  ["05", "Showcase", "Creative"],
+  ["06", "Holo Card", "Creative"],
+];
+
+const steps = [
+  {
+    n: "01",
+    title: "Pick a world",
+    body: "Choose a layout, palette and type style for your profile page.",
+  },
+  {
+    n: "02",
+    title: "Enter your handle",
+    body: "OpenReadme reads your public profile and draws repos, languages and contributions into the world.",
+  },
+  {
+    n: "03",
+    title: "Copy the markdown",
+    body: "Paste it into your profile repository. No account, no tracking, no watermark.",
+  },
+];
 
 export default function HomeMarkup() {
   return (
-    <>
-      <main className="animate-fade-in">
-<div className="_page_iacps_6"><section className="_hero_iacps_19"><div className="_room_iacps_42" aria-hidden="true" style={{ position: "absolute", inset: "0", zIndex: "-1", pointerEvents: "none" } as CSSProperties}><div className="_wall_iacps_59 _left_iacps_69"><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-1.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "14%", "--p": "0", animationDelay: "0s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/readme/recruiter.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "58%", "--p": "0.27", animationDelay: "-7.0200000000000005s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-5.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "30%", "--p": "0.52", animationDelay: "-13.52s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/readme/terminal.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "66%", "--p": "0.78", animationDelay: "-20.28s" } as CSSProperties} /></div><div className="_wall_iacps_59 _right_iacps_70"><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-2.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "40%", "--p": "0.1", animationDelay: "-2.6s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/readme/space-shooter.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "12%", "--p": "0.36", animationDelay: "-9.36s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-7.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "62%", "--p": "0.61", animationDelay: "-15.86s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/readme/showcase.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "24%", "--p": "0.88", animationDelay: "-22.88s" } as CSSProperties} /></div><div className="_wall_iacps_59 _top_iacps_71"><img className="_cover_iacps_75" src="/media/home/card-3.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "72%", "--p": "0.05", animationDelay: "-1.3s" } as CSSProperties} /><img className="_cover_iacps_75" src="/media/home/readme/neon-circuit.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "10%", "--p": "0.4", animationDelay: "-10.4s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-6.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "82%", "--p": "0.7", animationDelay: "-18.2s" } as CSSProperties} /></div><div className="_wall_iacps_59 _bottom_iacps_72"><img className="_cover_iacps_75" src="/media/home/readme/oss.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "16%", "--p": "0.18", animationDelay: "-4.68s" } as CSSProperties} /><img className="_cover_iacps_75" src="/media/home/card-4.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "70%", "--p": "0.47", animationDelay: "-12.219999999999999s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/readme/founder.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "4%", "--p": "0.66", animationDelay: "-17.16s" } as CSSProperties} /><img className="_cover_iacps_75 _wide_iacps_252" src="/media/home/card-8.webp" alt="" loading="lazy" decoding="async" style={{ "--at": "82%", "--p": "0.92", animationDelay: "-23.92s" } as CSSProperties} /></div></div><div className="_nav_iacps_38"><nav className="site-navigation _nav_rcbuc_4" data-variant="heroLight" aria-label="Primary navigation"><div className="_bar_rcbuc_37"><a href="/" className="_brand_rcbuc_39" aria-label="GitSkins home"><img src="/logo-no-bg.png" alt="" width="30" height="30" />GitSkins</a><div className="_links_rcbuc_42"><div className="_megaWrap_rcbuc_89"><button type="button" className="_link_rcbuc_42" aria-expanded="false" aria-controls="nav-menu-templates">Templates <svg className="_chevron_rcbuc_47" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path></svg></button></div><div className="_menuWrap_rcbuc_50"><button type="button" className="_link_rcbuc_42" aria-expanded="false" aria-controls="nav-menu-portfolio">Portfolio <svg className="_chevron_rcbuc_47" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path></svg></button></div><div className="_menuWrap_rcbuc_50"><button type="button" className="_link_rcbuc_42" aria-expanded="false" aria-controls="nav-menu-community">Community <svg className="_chevron_rcbuc_47" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path></svg></button></div><div className="_menuWrap_rcbuc_50"><button type="button" className="_link_rcbuc_42" aria-expanded="false" aria-controls="nav-menu-learn">Learn <svg className="_chevron_rcbuc_47" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"></path></svg></button></div><a href="/pricing" className="_link_rcbuc_42">Pricing</a></div><div className="_actions_rcbuc_63"><button type="button" className="_search_rcbuc_70" aria-label="Search templates and pages"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5"></circle><path d="M11 11l3.5 3.5"></path></svg><span className="_searchLabel_rcbuc_134">Search templates</span><kbd className="_kbd_rcbuc_71">⌘K</kbd></button><a href="/readme-builder" className="_btn_rcbuc_64 _btnSolid_rcbuc_68"><span className="_upgradeLong_rcbuc_144">Get started free</span><span className="_upgradeShort_rcbuc_115">Get started</span></a><button type="button" className="_burger_rcbuc_78" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></button></div></div></nav></div><div className="_center_iacps_121"><div className="_stack_iacps_134"><h1 className="_title_iacps_136">Your GitHub, beautifully told.</h1><p className="_sub_iacps_147">Turn the work you already pushed into a README, a portfolio and a living portrait, <em>in a minute</em></p><form className="_ask_iacps_156" id="start" noValidate={true} action="/readme-builder" method="get"><label className="_srOnly_iacps_36" htmlFor="hero-username">Your GitHub username</label><div className="_field_iacps_158"><span aria-hidden="true">@</span><input id="hero-username" placeholder="GitHub username" autoComplete="off" autoCapitalize="none" spellCheck="false" name="username" defaultValue="" /></div><div className="_actions_iacps_176"><button className="_primary_iacps_178" type="submit" data-destination="readme">Try now</button><button className="_secondary_iacps_192" type="submit" data-destination="portfolio">Build a portfolio <span aria-hidden="true">→</span></button></div></form><a href="/marketplace" className="_market_iacps_208"><span className="_marketCovers_iacps_224" aria-hidden="true"><img src="https://github.com/sachit1751-art.png?size=80" alt="" /><img src="https://github.com/omjoshi-2307.png?size=80" alt="" /><img src="https://github.com/osimxon992-png.png?size=80" alt="" /><img src="https://github.com/AnilYadav17.png?size=80" alt="" /><img src="https://github.com/KevinAdiwiguna.png?size=80" alt="" /></span><span className="_marketText_iacps_235"><b>27 developers share their templates</b><i>Browse the marketplace <span aria-hidden="true">→</span></i></span></a></div></div></section><section className="_section_tavyl_5" id="how" aria-labelledby="how-title"><div className="_head_tavyl_15"><h2 id="how-title">From one username. <span>To everything.</span></h2></div><div className="_grid_tavyl_26"><article className="_card_tavyl_28"><div aria-hidden="true"><div className="_scene_tavyl_51"><span className="_ghosts_tavyl_54" aria-hidden="true"><i className="_ghostL_tavyl_55"></i><i className="_ghostR_tavyl_55"></i><i className="_guideL_tavyl_65"></i><i className="_guideR_tavyl_65"></i></span><div className="_search_tavyl_85"><span className="_searchField_tavyl_97"><i aria-hidden="true">@</i><span className="_typed_tavyl_100">octocat</span></span><span className="_searchLine_tavyl_99"></span></div><div className="_focus_tavyl_70 _readCard_tavyl_104"><span className="_liveDot_tavyl_105"></span><div className="_profile_tavyl_106"><img src="https://github.com/octocat.png?size=96" alt="" /><span><b>The Octocat</b>Public GitHub profile</span></div><ul className="_rows_tavyl_110"><li><img src="/media/home/icons/readme.webp" alt="" /><span><b>Repositories</b>8 public</span><em>1.2k stars</em><small>Read</small></li><li><img src="/media/home/icons/stats.webp" alt="" /><span><b>Languages</b>Ruby · JavaScript</span><em>6 total</em><small>Read</small></li><li><img src="/media/home/icons/chat.webp" alt="" /><span><b>Activity</b>Last 12 months</span><em>312 commits</em><small>Read</small></li></ul></div></div></div><div className="_body_tavyl_38"><h3><em>01</em>Type a username</h3><p>GitSkins reads the public profile: repositories, languages, stars and activity. Nothing to install, no sign-in to preview.</p></div></article><article className="_card_tavyl_28"><div aria-hidden="true"><div className="_scene_tavyl_51"><span className="_ghosts_tavyl_54" aria-hidden="true"><i className="_ghostL_tavyl_55"></i><i className="_ghostR_tavyl_55"></i><i className="_guideL_tavyl_65"></i><i className="_guideR_tavyl_65"></i></span><div className="_topChips_tavyl_121"><span><b>README templates</b>54 designs<i aria-hidden="true">↗</i></span><span><b>Portfolio systems</b>15 designs<i aria-hidden="true">↗</i></span></div><div className="_focus_tavyl_70 _gaugeCard_tavyl_138"><div className="_gauge_tavyl_138"><span className="_gaugeInner_tavyl_158"><small>Best match</small><b className="_count_tavyl_325"></b><span className="_synced_tavyl_171"><i></i>Recruiter</span></span></div><div className="_buttons_tavyl_78"><span className="_btnGrey_tavyl_79">Browse all</span><span className="_btnBlue_tavyl_79">Use template</span></div></div></div></div><div className="_body_tavyl_38"><h3><em>02</em>Pick a template</h3><p>Every template renders with your real numbers, and the best fit for your profile comes first. Switch in a click.</p></div></article><article className="_card_tavyl_28"><div aria-hidden="true"><div className="_scene_tavyl_51"><span className="_ghosts_tavyl_54" aria-hidden="true"><i className="_ghostL_tavyl_55"></i><i className="_ghostR_tavyl_55"></i><i className="_guideL_tavyl_65"></i><i className="_guideR_tavyl_65"></i></span><img className="_side_tavyl_176 _sideL_tavyl_185" src="/media/home/readme/recruiter.webp" alt="" /><img className="_side_tavyl_176 _sideR_tavyl_186" src="/media/home/portfolio-mobile.webp" alt="" /><div className="_focus_tavyl_70 _appCard_tavyl_188"><span className="_dots_tavyl_189"><i></i><i></i><i></i></span><ul className="_apps_tavyl_191"><li><span style={{ background: "#e8f6ee" } as CSSProperties}><img src="/media/home/icons/readme.webp" alt="" /></span>Profile README</li><li><span style={{ background: "#fdecec" } as CSSProperties}><img src="/media/home/icons/site.webp" alt="" /></span>Portfolio site</li><li><span style={{ background: "#f6f6d9" } as CSSProperties}><img src="/media/home/icons/portrait.webp" alt="" /></span>Living portrait</li></ul><div className="_appFoot_tavyl_195"><span className="_btnBlue_tavyl_79">Build all three</span><span className="_plus_tavyl_196">+</span></div></div></div></div><div className="_body_tavyl_38"><h3><em>03</em>Get all three</h3><p>The same data becomes a README with live stats, a portfolio site, and a portrait that talks.</p></div></article><article className="_card_tavyl_28"><div aria-hidden="true"><div className="_scene_tavyl_51"><span className="_ghosts_tavyl_54" aria-hidden="true"><i className="_ghostL_tavyl_55"></i><i className="_ghostR_tavyl_55"></i><i className="_guideL_tavyl_65"></i><i className="_guideR_tavyl_65"></i></span><div className="_flow_tavyl_200"><span className="_node_tavyl_201"><img src="/media/home/icons/readme.webp" alt="" /><b>README.md</b>Pull request</span><span className="_arrow_tavyl_216" aria-hidden="true"><i></i></span><span className="_check_tavyl_219"><span><i>✓</i></span></span><span className="_arrow_tavyl_216 _arrowLate_tavyl_363" aria-hidden="true"><i></i></span><span className="_node_tavyl_201"><img src="/media/home/icons/site.webp" alt="" /><b>Portfolio</b>Live link</span></div><div className="_result_tavyl_241"><b>1 click</b><span>to publish on GitHub</span><div className="_buttons_tavyl_78"><span className="_btnGrey_tavyl_79">Preview</span><span className="_btnBlue_tavyl_79">Publish</span></div></div></div></div><div className="_body_tavyl_38"><h3><em>04</em>Publish in one click</h3><p>A pull request on your profile repository, or your site at one live link. Nothing changes until you approve it.</p></div></article></div><p className="_foot_tavyl_248"><a href="#start" className="_cta_tavyl_249">Try it with your username</a></p></section><section className="_section_2dfo9_5" id="templates" aria-labelledby="templates-title"><div className="_head_2dfo9_7"><h2 id="templates-title">Start from a design people actually ship</h2><span className="_sticker_2dfo9_22 _stickerA_2dfo9_32" aria-hidden="true">54 READMEs</span><span className="_sticker_2dfo9_22 _stickerB_2dfo9_33" aria-hidden="true">15 portfolios</span><a href="/readme-builder" className="_pill_2dfo9_35"><img src="/media/home/readme/recruiter.webp" alt="" /><span>Browse templates</span></a></div><div className="_row_2dfo9_56"><div className="_track_2dfo9_58"><a href="/portfolio?template=ramen-shop" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/ramen-shop.jpg" alt="Ramen Shop portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Ramen Shop</b>Portfolio</span></a><a href="/readme-builder?template=recruiter" className="_frame_2dfo9_67"><img src="/media/home/readme/recruiter.webp" alt="Recruiter readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Recruiter</b>README</span></a><a href="/portfolio?template=motion-studio" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/motion-studio.jpg" alt="Motion Canvas portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Motion Canvas</b>Portfolio</span></a><a href="/readme-builder?template=space-shooter" className="_frame_2dfo9_67"><img src="/media/home/readme/space-shooter.webp" alt="Space Shooter readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Space Shooter</b>README</span></a><a href="/portfolio?template=notebook-room" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/notebook-room.jpg" alt="Notebook Room portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Notebook Room</b>Portfolio</span></a><a href="/readme-builder?template=signature-cap-tip" className="_frame_2dfo9_67"><img src="/media/home/readme/signature-cap-tip.webp" alt="Signature Cap Tip readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Signature Cap Tip</b>README</span></a><a href="/portfolio?template=naresh-keyboard" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/naresh-keyboard.jpg" alt="Skills Keyboard portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Skills Keyboard</b>Portfolio</span></a><a href="/readme-builder?template=founder" className="_frame_2dfo9_67"><img src="/media/home/readme/founder.webp" alt="Founder readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Founder</b>README</span></a><a href="/portfolio?template=folio-2019" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/folio-2019.jpg" alt="Worldfolio portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Worldfolio</b>Portfolio</span></a><a href="/readme-builder?template=terminal" className="_frame_2dfo9_67"><img src="/media/home/readme/terminal.webp" alt="Terminal readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Terminal</b>README</span></a><a href="/portfolio?template=seyi-editorial" className="_frame_2dfo9_67"><img src="/portfolio-templates/previews/seyi-editorial.jpg" alt="Kinetic Editorial portfolio template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Kinetic Editorial</b>Portfolio</span></a><a href="/readme-builder?template=showcase" className="_frame_2dfo9_67"><img src="/media/home/readme/showcase.webp" alt="Showcase readme template" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Showcase</b>README</span></a><a href="/portfolio?template=ramen-shop" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/ramen-shop.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Ramen Shop</b>Portfolio</span></a><a href="/readme-builder?template=recruiter" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/recruiter.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Recruiter</b>README</span></a><a href="/portfolio?template=motion-studio" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/motion-studio.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Motion Canvas</b>Portfolio</span></a><a href="/readme-builder?template=space-shooter" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/space-shooter.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Space Shooter</b>README</span></a><a href="/portfolio?template=notebook-room" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/notebook-room.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Notebook Room</b>Portfolio</span></a><a href="/readme-builder?template=signature-cap-tip" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/signature-cap-tip.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Signature Cap Tip</b>README</span></a><a href="/portfolio?template=naresh-keyboard" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/naresh-keyboard.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Skills Keyboard</b>Portfolio</span></a><a href="/readme-builder?template=founder" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/founder.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Founder</b>README</span></a><a href="/portfolio?template=folio-2019" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/folio-2019.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Worldfolio</b>Portfolio</span></a><a href="/readme-builder?template=terminal" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/terminal.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Terminal</b>README</span></a><a href="/portfolio?template=seyi-editorial" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/portfolio-templates/previews/seyi-editorial.jpg" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Kinetic Editorial</b>Portfolio</span></a><a href="/readme-builder?template=showcase" className="_frame_2dfo9_67" aria-hidden="true" tabIndex={-1}><img src="/media/home/readme/showcase.webp" alt="" loading="lazy" decoding="async" /><span className="_label_2dfo9_91"><b>Showcase</b>README</span></a></div></div></section><section className="_section_1u1pc_5" id="features" aria-labelledby="features-title"><h2 id="features-title" className="_heading_1u1pc_12">Everything your profile can be.</h2><div className="_frame_1u1pc_21"><a href="/community-templates" className="_tile_1u1pc_34 _light_1u1pc_68"><img className="_icon_1u1pc_64" src="/media/home/icons/share.webp" alt="" width="56" height="56" loading="lazy" /><h3>Share your README <em>Get the credit</em></h3><p>Others start from your design, credited to you.</p><span className="_covers_1u1pc_81" aria-hidden="true"><img src="/media/home/readme/signature-cap-tip.webp" alt="" loading="lazy" /><img src="/media/home/readme/aura.webp" alt="" loading="lazy" /></span></a><a href="/creators" className="_tile_1u1pc_34 _light_1u1pc_68 _people_1u1pc_86"><span className="_avatars_1u1pc_87" aria-hidden="true"><img src="https://github.com/torvalds.png?size=96" alt="" loading="lazy" /><img src="https://github.com/gaearon.png?size=96" alt="" loading="lazy" /><img src="https://github.com/sindresorhus.png?size=96" alt="" loading="lazy" /><img src="https://github.com/leerob.png?size=96" alt="" loading="lazy" /><img src="https://github.com/octocat.png?size=96" alt="" loading="lazy" /><img src="https://github.com/yyx990803.png?size=96" alt="" loading="lazy" /><img src="https://github.com/antfu.png?size=96" alt="" loading="lazy" /><img src="https://github.com/cassidoo.png?size=96" alt="" loading="lazy" /><img src="https://github.com/kentcdodds.png?size=96" alt="" loading="lazy" /></span><h3>7,900+ developers<em>Using GitSkins</em></h3><p>Every preview uses the real GitHub numbers.</p></a><a href="/readme-agent" className="_tile_1u1pc_34 _light_1u1pc_68"><img className="_icon_1u1pc_64" src="/media/home/icons/chat.webp" alt="" width="56" height="56" loading="lazy" /><h3>Live README Agent <em>Ask, it writes</em></h3><span className="_chat_1u1pc_90" aria-hidden="true"><span className="_who_1u1pc_91"><img src="https://github.com/octocat.png?size=64" alt="" loading="lazy" /><b>You</b></span><span className="_bubbleMe_1u1pc_94">Make my README recruiter-ready</span><span className="_bubbleBot_1u1pc_102">Done: a role line, your top 3 repos and live stats.</span></span></a><a href="/portfolio" className="_tile_1u1pc_34 _photo_1u1pc_65 _portrait_1u1pc_123"><video src="/media/demos/living-portrait-sample-v1.mp4" muted={true} playsInline={true} loop={true} autoPlay={true} preload="metadata" aria-hidden="true"></video><span className="_over_1u1pc_114"><img className="_icon_1u1pc_64" src="/media/home/icons/portrait.webp" alt="" width="56" height="56" loading="lazy" /><h3>Living portraits <em>Your photo, talking</em></h3><p>A short video and a Reel for your site.</p></span></a><a href="/portfolio" className="_tile_1u1pc_34 _photo_1u1pc_65 _site_1u1pc_124"><img src="/portfolio-templates/previews/ramen-shop.jpg" alt="" loading="lazy" /><span className="_over_1u1pc_114"><img className="_icon_1u1pc_64" src="/media/home/icons/site.webp" alt="" width="56" height="56" loading="lazy" /><h3>Publish a portfolio <em>at one live link</em></h3><p>Fifteen design systems, on desktop and phone.</p></span></a><a href="/readme-builder" className="_tile_1u1pc_34 _light_1u1pc_68 _stat_1u1pc_125"><strong>$1.99</strong><span>to publish one README</span></a><a href="/readme-builder" className="_tile_1u1pc_34 _photo_1u1pc_65 _games_1u1pc_126"><span className="_board_1u1pc_141" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i data-c="2"></i><i></i><i></i><i></i><i></i><i></i><i data-c="1"></i><i data-c="1"></i><i></i><i></i><i></i><i></i><i data-c="2"></i><i data-c="1"></i><i data-c="2"></i><i data-c="1"></i><i></i><i></i><i data-c="2"></i><i data-c="1"></i><i data-c="2"></i><i data-c="1"></i><i data-c="2"></i><i data-c="1"></i><i></i></span><span className="_over_1u1pc_114"><img className="_icon_1u1pc_64" src="/media/home/icons/game.webp" alt="" width="56" height="56" loading="lazy" /><h3>Games on your profile <em>Connect Four, Chess</em></h3></span></a></div></section><section className="_section_4umzl_5" id="community" aria-labelledby="community-title"><div className="_head_4umzl_13"><div><h2 id="community-title">Templates from the community, <span>and a marketplace.</span></h2></div><img className="_sticker_4umzl_26" src="/media/home/icons/share.webp" alt="" width="96" height="96" /></div><div className="_blurbs_4umzl_40"><div><p><b>Community.</b> Share your README as a template. Others start from your design, credited to you, and the most liked rise to the top.</p><a href="/community-templates" className="_link_4umzl_44">Share your README <span aria-hidden="true">→</span></a></div><div><p><b>Marketplace.</b> Portfolio templates made by developers. Buy one that fits, or list your own site, free or paid, and get paid when it sells.</p><a href="/marketplace" className="_link_4umzl_44">Visit the marketplace <span aria-hidden="true">→</span></a></div></div><div className="_cards_4umzl_50"><div className="_col_4umzl_58"><a href="/readme-builder?template=community-data-forge-fg9f" className="_card_4umzl_50"><span className="_bar_4umzl_74"><span className="_mark_4umzl_75" aria-hidden="true">◆</span><span className="_title_4umzl_76"><b>Data Forge</b>by @Hrithik028</span><span className="_price_4umzl_78">Free</span></span><span className="_shot_4umzl_80"><img src="/media/template-covers/data-forge-fg9f/1795564845011-card.webp" alt="Data Forge, a community README template" loading="lazy" decoding="async" /></span></a><a href="/readme-builder?template=community-quietly-technical-3w63" className="_card_4umzl_50"><span className="_bar_4umzl_74"><span className="_mark_4umzl_75" aria-hidden="true">◆</span><span className="_title_4umzl_76"><b>Quietly Technical</b>by @omjoshi-2307</span><span className="_price_4umzl_78">Free</span></span><span className="_shot_4umzl_80"><img src="/media/template-covers/quietly-technical-3w63/1795543248262-card.webp" alt="Quietly Technical, a community README template" loading="lazy" decoding="async" /></span></a></div><div className="_col_4umzl_58 _colLow_4umzl_59"><a href="/marketplace/software-developer-portfolio-fqet" className="_card_4umzl_50"><span className="_bar_4umzl_74"><span className="_mark_4umzl_75" aria-hidden="true">●</span><span className="_title_4umzl_76"><b>Software Developer Portfolio</b>by @Akash786147</span><span className="_price_4umzl_78">$10</span></span><span className="_shot_4umzl_80"><img src="/media/marketplace-media/software-developer-portfolio-fqet/e64f79d71d4e4013babeaebfc9c57a97.png" alt="Software Developer Portfolio, a portfolio template on the marketplace" loading="lazy" decoding="async" /></span></a><a href="/marketplace/software-engineer-portfolio-clea-h179" className="_card_4umzl_50"><span className="_bar_4umzl_74"><span className="_mark_4umzl_75" aria-hidden="true">●</span><span className="_title_4umzl_76"><b>Software Engineer Portfolio — Clean &amp; Terminal-Inspired</b>by @JudeCodeHub</span><span className="_price_4umzl_78">$5</span></span><span className="_shot_4umzl_80"><img src="/media/marketplace-media/software-engineer-portfolio-clea-h179/cebb63fb409d46c29339e2981a643137.png" alt="Software Engineer Portfolio — Clean &amp; Terminal-Inspired, a portfolio template on the marketplace" loading="lazy" decoding="async" /></span></a></div></div></section><section className="_section_1kby7_4" id="pricing" aria-labelledby="pricing-title"><div className="_head_1kby7_6"><h2 id="pricing-title">Simple pricing</h2><p>Preview both builders <b>for free</b>. Pay only when you want <b>every template</b> and the <b>AI tools</b>.</p></div><div className="_cards_1kby7_27"><article className="_card_1kby7_27"><div className="_sky_1kby7_41"><img src="/media/home/pricing/free.webp" alt="" loading="lazy" /></div><div className="_body_1kby7_59"><p className="_name_1kby7_60">Free</p><p className="_price_1kby7_61">$0</p><p className="_text_1kby7_69">Preview <b>every README and portfolio template</b>, save a draft, and export within a monthly allowance.</p><a href="/auth?callbackUrl=%2Fdashboard" className="_cta_1kby7_72">Start free</a></div></article><article className="_card_1kby7_27" data-featured="true"><div className="_sky_1kby7_41"><img src="/media/home/pricing/pro.webp" alt="" loading="lazy" /></div><div className="_body_1kby7_59"><p className="_name_1kby7_60">Pro</p><p className="_price_1kby7_61">$4.99<small> first month</small></p><p className="_text_1kby7_69">Then $12/month. <b>Every template</b>, premium visuals and the <b>AI tools</b>. Cancel anytime.</p><a href="/checkout?plan=monthly&amp;returnTo=%2Fdashboard" className="_cta_1kby7_72">Go Pro</a></div></article><article className="_card_1kby7_27"><div className="_sky_1kby7_41"><img src="/media/home/pricing/annual.webp" alt="" loading="lazy" /></div><div className="_body_1kby7_59"><p className="_name_1kby7_60">Pro Annual</p><p className="_price_1kby7_61">$24<small> /year</small></p><p className="_text_1kby7_69">The same Pro for <b>about $2 a month</b>, billed once a year.</p><a href="/checkout?plan=annual&amp;returnTo=%2Fdashboard" className="_cta_1kby7_72">Go yearly</a></div></article></div><div className="_foot_1kby7_90"><a href="/readme-builder" className="_once_1kby7_91"><b>Just one README?</b> Publish it for $1.99, once. No subscription. <span aria-hidden="true">→</span></a><a href="/pricing" className="_compare_1kby7_102">Compare all plans</a></div></section><section className="_faq_iacps_285" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">Questions, answered</h2><div className="_faqList_iacps_294"><details open={true}><summary>Is GitSkins free?</summary><p>Yes. Preview every README and portfolio template for free, with no credit card. A free account saves your work, includes a monthly README export allowance, and one free portfolio draft each month with the free templates.</p></details><details><summary>Do I need to sign in to try it?</summary><p>No. Type any public GitHub username to preview. You sign in with GitHub when you save, export, or publish.</p></details><details><summary>What does the one-time payment get me?</summary><p>One README, published, copied or downloaded with every Pro visual the template uses, for a single payment. No subscription.</p></details><details><summary>Can I share my own README as a template?</summary><p>Yes. Start from the README on your GitHub profile or upload the file, check the preview, and publish it. It joins the gallery credited to you, and once 3 people build their README with your templates you get 3 months of Pro.</p></details><details><summary>Does it change my GitHub?</summary><p>Only when you choose Publish to GitHub, and then as a pull request on your profile repository. Nothing merges until you approve it.</p></details><details><summary>Do the stats stay up to date?</summary><p>Yes. Stat cards in your README are live images that refresh as your activity changes.</p></details></div><p className="_faqMore_iacps_312">Anything else? <a href="mailto:support@gitskins.com">support@gitskins.com</a> or the <a href="/support">Support Center</a>.</p></section><section className="_section_1i2m9_4" aria-labelledby="final-title"><div className="_inner_1i2m9_14"><span className="_badge_1i2m9_16"><img src="/logo-no-bg.png" alt="" width="18" height="18" /> Your profile starts here</span><h2 id="final-title">Your whole GitHub, told <b>from one username</b></h2><p className="_lede_1i2m9_40">Type a username and GitSkins reads the public profile. Preview a README or a portfolio in seconds, change the template and tone, and publish with one click.</p><form className="_box_1i2m9_42" noValidate={true} action="/readme-builder" method="get"><label className="_srOnly_1i2m9_12" htmlFor="final-username">GitHub username</label><input id="final-username" placeholder="Type your GitHub username…" autoComplete="off" autoCapitalize="none" spellCheck="false" name="username" defaultValue="" /><div className="_row_1i2m9_65"><div className="_chips_1i2m9_66" role="group" aria-label="What to build"><button type="button" className="_chip_1i2m9_66" aria-pressed="true"><img src="/media/home/icons/readme.webp" alt="" width="18" height="18" />README</button><button type="button" className="_chip_1i2m9_66" aria-pressed="false"><img src="/media/home/icons/site.webp" alt="" width="18" height="18" />Portfolio</button></div><button className="_go_1i2m9_84" type="submit" aria-label="Build my README"><span aria-hidden="true">→</span></button></div></form><div className="_starts_1i2m9_100"><button type="button" className="_start_1i2m9_100"><span>A recruiter-ready README for @torvalds</span><img src="/media/home/icons/readme.webp" alt="" width="30" height="30" loading="lazy" /></button><button type="button" className="_start_1i2m9_100"><span>A portfolio site for @sindresorhus</span><img src="/media/home/icons/site.webp" alt="" width="30" height="30" loading="lazy" /></button><button type="button" className="_start_1i2m9_100"><span>A README with live stats for @gaearon</span><img src="/media/home/icons/stats.webp" alt="" width="30" height="30" loading="lazy" /></button><button type="button" className="_start_1i2m9_100"><span>A portfolio for @leerob, on a phone</span><img src="/media/home/icons/phone.webp" alt="" width="30" height="30" loading="lazy" /></button></div></div></section></div>
-      </main>
-<footer className="_footer_k7x2o_2"><div className="_wrap_k7x2o_3 _grid_k7x2o_4"><div><a href="/" className="_brand_k7x2o_11"><img src="/logo-no-bg.png" alt="" width="28" height="28" />GitSkins</a><p className="_tagline_k7x2o_13">A README and a portfolio, built from your public GitHub work.</p></div><nav aria-label="Product"><h2>Product</h2><a href="/readme-builder">README Studio</a><a href="/templates">README templates</a><a href="/community">Community templates</a><a href="/community-templates">Share your README</a><a href="/portfolio">Portfolio templates</a><a href="/marketplace">Marketplace</a><a href="/examples">Examples</a><a href="/readme-agent">Live README Agent</a><a href="/ai">AI Features</a><a href="/wrapped">GitHub Wrapped</a><a href="/avatar">Avatar Generator</a><a href="/extension">Browser Extension</a><a href="/visualize">Repo Visualizer</a><a href="/daily">Daily Dev Card</a></nav><nav aria-label="Resources"><h2>Resources</h2><a href="/readme-studio-tutorial">README tutorial</a><a href="/portfolio-tutorial">Portfolio tutorial</a><a href="/getting-started">Getting Started</a><a href="/blog">Blog</a><a href="/github-profile-readme-generator">GitHub README Generator</a><a href="https://profilereadmegenerator.com/">Profile README Generator</a><a href="/github-profile-avatar-generator">GitHub Avatar Generator</a><a href="/github-readme-stats-card">Stats Card Guide</a><a href="/github-profile-themes">Profile Themes</a><a href="/github-profile-browser-extension">Extension Guide</a><a href="/docs/themes">Theme Spec</a></nav><nav aria-label="Company"><h2>Company</h2><a href="/about">About GitSkins</a><a href="/pricing">Pricing</a><a href="/affiliates">Affiliates</a><a href="/support">Support</a><a href="https://github.com/asamassekou10/GitSkins" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/terms">Terms</a><a href="/privacy">Privacy</a><button type="button">Cookie settings</button></nav></div><div className="_wrap_k7x2o_3 _base_k7x2o_14"><span>© 2026 GitSkins. Made for developers, by developers.</span><a href="https://shipsafe.sh" target="_blank" rel="noopener noreferrer" title="Security checks are monitored with Ship Safe" aria-label="Secured by Ship Safe" style={{ display: "inline-flex", alignItems: "center", gap: "7px", color: "var(--mk-ink-2)", fontSize: "13px", fontWeight: "650", letterSpacing: "0.1px", whiteSpace: "nowrap", textDecoration: "none" } as CSSProperties}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 19 6v5.2c0 4.4-2.7 7.9-7 9.3-4.3-1.4-7-4.9-7-9.3V6l7-2.5Z" stroke="var(--mk-blue-ink)" strokeWidth="1.8" strokeLinejoin="round"></path><path d="m8.8 12.1 2.1 2.1 4.4-4.5" stroke="var(--mk-blue-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"></path></svg>Secured by Ship Safe</a></div></footer>
-    </>
+    <main className="or-page" id="main">
+      <a className="or-skip" href="#or-hero">
+        Skip to content
+      </a>
+
+      {/* Paper grain: ink multiply in light, pale screen in dark */}
+      <div className="or-grain or-grain--light" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg">
+          <filter id="or-grain-light">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.9"
+              numOctaves="2"
+              stitchTiles="stitch"
+            />
+            <feColorMatrix
+              type="matrix"
+              values="0 0 0 0 0.176 0 0 0 0 0.153 0 0 0 0 0.208 0 0 0 0.9 0"
+            />
+          </filter>
+          <rect width="100%" height="100%" filter="url(#or-grain-light)" />
+        </svg>
+      </div>
+      <div className="or-grain or-grain--dark" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg">
+          <filter id="or-grain-dark">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.85"
+              numOctaves="2"
+              stitchTiles="stitch"
+            />
+            <feColorMatrix
+              type="matrix"
+              values="0 0 0 0 0.804 0 0 0 0 0.722 0 0 0 0 0.902 0 0 0 0.9 0"
+            />
+          </filter>
+          <rect width="100%" height="100%" filter="url(#or-grain-dark)" />
+        </svg>
+      </div>
+
+      {/* The grid: eleven pink hairlines, nothing diagonal */}
+      <div className="or-grid" aria-hidden="true">
+        {Array.from({ length: 11 }, (_, i) => (
+          <span key={i} style={{ left: `${((i + 1) * 100) / 12}%` }} />
+        ))}
+      </div>
+
+      <header className="or-head">
+        <a className="or-brand" href="/">
+          OpenReadme
+        </a>
+        <p className="or-head-note">GitHub profile READMEs · Free and open source</p>
+        <nav className="or-nav" aria-label="Site">
+          <a className="or-nav-builder" href="/readme-builder">
+            Builder
+          </a>
+          <a href={`${SOURCE}/templates`}>Worlds</a>
+          <a
+            href="https://github.com/asamassekou10/GitSkins"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            GitHub
+          </a>
+        </nav>
+      </header>
+
+      <section className="or-hero" id="or-hero" aria-labelledby="or-title">
+        <p className="or-kicker">Profile typesetting · Open source</p>
+
+        <h1 className="or-title" id="or-title" aria-label="OpenReadme">
+          <span>Open</span>
+          <span>Readme</span>
+        </h1>
+
+        <div className="or-hero-body">
+          <div className="or-intro">
+            <p className="or-lede">
+              GitHub profile READMEs in themed styles, generated from your
+              public profile — free and open source.
+            </p>
+            <div className="or-actions">
+              <a className="or-cta" href="/readme-builder">
+                Build your README
+              </a>
+              <a className="or-ghost" href={`${SOURCE}/templates`}>
+                Browse worlds
+              </a>
+            </div>
+            <p className="or-note">
+              Runs in the browser. Your markdown leaves with you; nothing is
+              stored.
+            </p>
+          </div>
+
+          <div className="or-stage">
+            <div className="or-block" aria-hidden="true" />
+
+            <figure className="or-sheet-fig">
+              <article
+                className="or-sheet"
+                aria-label={`Sample README preview built from the sample profile, ${sampleProfile.name}`}
+              >
+                <div className="or-sheet-band">
+                  <span className="or-monogram" aria-hidden="true">
+                    {monogram}
+                  </span>
+                  <span className="or-band-cut or-band-cut--a" aria-hidden="true" />
+                  <span className="or-band-cut or-band-cut--b" aria-hidden="true" />
+                  <svg className="or-halftone" aria-hidden="true">
+                    <defs>
+                      <pattern
+                        id="or-halftone-dots"
+                        width="9"
+                        height="9"
+                        patternUnits="userSpaceOnUse"
+                      >
+                        <circle cx="2.5" cy="2.5" r="1.9" fill="currentColor" />
+                      </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#or-halftone-dots)" />
+                  </svg>
+                </div>
+
+                <div className="or-sheet-body">
+                  <div className="or-sheet-head">
+                    <h2>{sampleProfile.name}</h2>
+                    <p>
+                      @{sampleUsername} · {sampleProfile.location}
+                    </p>
+                  </div>
+
+                  <p className="or-bio">{sampleProfile.bio}</p>
+
+                  <ul className="or-stats" aria-label="Sample profile figures">
+                    <li>
+                      <b>{exact.format(sampleProfile.totalRepos)}</b>
+                      <span>Repositories</span>
+                    </li>
+                    <li>
+                      <b>{exact.format(sampleProfile.totalStars)}</b>
+                      <span>Stars</span>
+                    </li>
+                    <li>
+                      <b>{exact.format(sampleProfile.followers)}</b>
+                      <span>Followers</span>
+                    </li>
+                    <li>
+                      <b>{exact.format(sampleProfile.totalContributions)}</b>
+                      <span>Contributions</span>
+                    </li>
+                  </ul>
+
+                  <ul className="or-langs" aria-label="Top languages">
+                    {languages.map((language) => (
+                      <li key={language.name}>
+                        <span className="or-lang-name">{language.name}</span>
+                        <span className="or-lang-pct">{language.percentage}%</span>
+                        <span
+                          className="or-lang-bar"
+                          aria-hidden="true"
+                          style={{ width: `${language.percentage}%` }}
+                        />
+                      </li>
+                    ))}
+                  </ul>
+
+                  <ul className="or-pins" aria-label="Pinned repositories">
+                    {pinned.map((repo) => (
+                      <li key={repo.name}>
+                        <span className="or-pin-name">{repo.name}</span>
+                        <span className="or-pin-desc">{repo.description}</span>
+                        <span className="or-pin-meta">
+                          ★ {compact.format(repo.stars)} · {repo.language}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <p className="or-sheet-foot">
+                    Generated with OpenReadme · sample profile @antfu
+                  </p>
+                </div>
+              </article>
+
+              <figcaption className="or-cap or-cap--a">
+                Fig. 01 — The rendered README, set from the sample profile.
+              </figcaption>
+            </figure>
+
+            <p className="or-cap or-cap--b">
+              Fig. 02 — Duotone on paper, halftone in the dark.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="or-index" aria-labelledby="or-worlds">
+        <div className="or-index-head">
+          <h2 className="or-section-title" id="or-worlds">
+            Worlds, not wallpapers
+          </h2>
+          <p className="or-section-note">
+            Every world is a full set of layouts and type rules — the same
+            profile, drawn in a different hand.
+          </p>
+        </div>
+
+        <ul className="or-worlds">
+          {worlds.map(([n, name, category]) => (
+            <li key={name}>
+              <a href={`${SOURCE}/templates`}>
+                <span className="or-world-n">{n}</span>
+                <span className="or-world-name">{name}</span>
+                <span className="or-world-cat">{category}</span>
+                <span className="or-world-arrow" aria-hidden="true">
+                  →
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="or-steps-band" aria-labelledby="or-how">
+        <h2 className="or-section-title" id="or-how">
+          How it works
+        </h2>
+        <ol className="or-steps">
+          {steps.map((step) => (
+            <li key={step.n}>
+              <span className="or-step-n" aria-hidden="true">
+                {step.n}
+              </span>
+              <h3>{step.title}</h3>
+              <p>{step.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="or-close" aria-labelledby="or-close-title">
+        <h2 className="or-close-title" id="or-close-title">
+          Your profile, typeset.
+        </h2>
+        <a className="or-cta" href="/readme-builder">
+          Build your README
+        </a>
+      </section>
+
+      <footer className="or-foot">
+        <span>© 2026 OpenReadme</span>
+        <span className="or-foot-links">
+          <a href="/readme-builder">Build</a>
+          <a href={`${SOURCE}/templates`}>Worlds</a>
+          <a
+            href="https://github.com/asamassekou10/GitSkins"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            GitHub
+          </a>
+        </span>
+      </footer>
+    </main>
   );
 }

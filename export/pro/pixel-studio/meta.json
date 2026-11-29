@@ -1,0 +1,160 @@
+{
+  "slug": "pixel-studio",
+  "label": "Pixel Studio",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:23:46.188Z",
+  "markdownSource": "template-payload:pixel-studio",
+  "markdownBytes": 2830,
+  "codeTabBytes": 874,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "pixel-studio",
+    "label": "Pixel Studio",
+    "description": "An animated pixel room: your weather, your commits, your languages",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/pixel-studio.webp?v=3",
+    "sections": [
+      {
+        "id": "pixel-room",
+        "type": "header"
+      },
+      {
+        "id": "studio-about",
+        "type": "about"
+      },
+      {
+        "id": "pixel-hud",
+        "type": "stats"
+      },
+      {
+        "id": "pixel-projects",
+        "type": "projects"
+      },
+      {
+        "id": "studio-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "pixel-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 22,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-pixel-room-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pixel-room?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 15640,
+      "alt": "sanity.'s pixel studio",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-pixel-room-base-light.svg",
+      "lightBytes": 15646
+    },
+    {
+      "index": 1,
+      "name": "02-studio-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/studio-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 50719,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-studio-about-base-light.svg",
+      "lightBytes": 50719
+    },
+    {
+      "index": 2,
+      "name": "03-pixel-hud-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pixel-hud?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 20728,
+      "alt": "Commits, pull requests, stars and best streak",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-pixel-hud-base-light.svg",
+      "lightBytes": 20728
+    },
+    {
+      "index": 3,
+      "name": "04-pixel-header-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pixel-header?username=whoissanity&title=%3E+Projects&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 4851,
+      "alt": "Projects",
+      "params": {
+        "username": "whoissanity",
+        "title": "> Projects",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-pixel-header-base-light.svg",
+      "lightBytes": 4851
+    },
+    {
+      "index": 4,
+      "name": "05-pixel-card-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pixel-card?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6859,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-pixel-card-base-light.svg",
+      "lightBytes": 6859
+    },
+    {
+      "index": 5,
+      "name": "06-studio-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/studio-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 27640,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-studio-log-base-light.svg",
+      "lightBytes": 27640
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:30.577Z"
+}

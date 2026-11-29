@@ -1,0 +1,440 @@
+{
+  "slug": "community-night-shift-zckz",
+  "label": "Night Shift",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:09:03.547Z",
+  "markdownSource": "template-payload:community-night-shift-zckz",
+  "markdownBytes": 6744,
+  "codeTabBytes": 6744,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-night-shift-zckz",
+    "label": "Night Shift",
+    "description": "A cool and professional template made for grooming the github profile .",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/night-shift-zckz/1795870863086-card.webp",
+    "sections": [
+      {
+        "id": "community-night-shift-zckz-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-night-shift-zckz-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 22,
+    "likes": 4
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-image-0-base-dark.svg",
+      "src": "https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I%27m+whoissanity+%F0%9F%91%8B",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5991,
+      "alt": "Typing SVG",
+      "params": {
+        "font": "Fira Code",
+        "weight": "700",
+        "size": "22",
+        "duration": "3000",
+        "pause": "800",
+        "color": "00FF41",
+        "center": "true",
+        "vCenter": "true",
+        "random": "false",
+        "width": "750",
+        "height": "60",
+        "lines": "Hi! I'm whoissanity 👋"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-image-1-base-dark.svg",
+      "src": "https://komarev.com/ghpvc/?username=whoissanity&label=PLAYER+VIEWS&color=00FF41&style=for-the-badge&labelColor=0D1117",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 622,
+      "alt": "views",
+      "params": {
+        "username": "whoissanity",
+        "label": "PLAYER VIEWS",
+        "color": "00FF41",
+        "style": "for-the-badge",
+        "labelColor": "0D1117"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-whoissanity-base-dark.svg",
+      "src": "https://img.shields.io/github/followers/whoissanity?label=ALLIES&style=for-the-badge&color=00F0FF&labelColor=0D1117&logo=github",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1855,
+      "alt": "followers",
+      "params": {
+        "label": "ALLIES",
+        "style": "for-the-badge",
+        "color": "00F0FF",
+        "labelColor": "0D1117",
+        "logo": "github"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-whoissanity-base-dark.svg",
+      "src": "https://img.shields.io/github/stars/whoissanity?label=LOOT&style=for-the-badge&color=FF00E5&labelColor=0D1117&logo=github",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1829,
+      "alt": "stars",
+      "params": {
+        "label": "LOOT",
+        "style": "for-the-badge",
+        "color": "FF00E5",
+        "labelColor": "0D1117",
+        "logo": "github"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 9812,
+      "alt": "",
+      "params": {
+        "i": "py,c,java,js,html,css,r",
+        "theme": "dark"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=react,flask,django,nodejs,tailwind,bootstrap&theme=dark",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 27477,
+      "alt": "",
+      "params": {
+        "i": "react,flask,django,nodejs,tailwind,bootstrap",
+        "theme": "dark"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-pandas-150458-base-dark.svg",
+      "src": "https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 994,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "pandas",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-numpy-013243-base-dark.svg",
+      "src": "https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1576,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "numpy",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 8,
+      "name": "09-scikit-learn-f7931e-base-dark.svg",
+      "src": "https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 7140,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "scikitlearn",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 9,
+      "name": "10-tensorflow-ff6f00-base-dark.svg",
+      "src": "https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 936,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "tensorflow",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 10,
+      "name": "11-matplotlib-11557c-base-dark.svg",
+      "src": "https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2472,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "plotly",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 11,
+      "name": "12-jupyter-f37626-base-dark.svg",
+      "src": "https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1748,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "jupyter",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 12,
+      "name": "13-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,linux,docker,vscode&theme=dark",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 21700,
+      "alt": "",
+      "params": {
+        "i": "mysql,postgres,mongodb,git,linux,docker,vscode",
+        "theme": "dark"
+      }
+    },
+    {
+      "index": 13,
+      "name": "14-leetcode-ffa116-base-dark.svg",
+      "src": "https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1760,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "leetcode",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 14,
+      "name": "15-hackerrank-00ea64-base-dark.svg",
+      "src": "https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1216,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "hackerrank",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 15,
+      "name": "16-geeksforgeeks-2f8d46-base-dark.svg",
+      "src": "https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2587,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "geeksforgeeks",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 16,
+      "name": "17-codeforces-1f8acb-base-dark.svg",
+      "src": "https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1164,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "codeforces",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 17,
+      "name": "18-image-17-base-dark.svg",
+      "src": "https://streak-stats.demolab.com/?user=whoissanity&theme=dark&background=0D1117&border=00FF41&ring=FF00E5&fire=FF00E5&currStreakNum=00FF41&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7019,
+      "alt": "",
+      "params": {
+        "user": "whoissanity",
+        "theme": "dark",
+        "background": "0D1117",
+        "border": "00FF41",
+        "ring": "FF00E5",
+        "fire": "FF00E5",
+        "currStreakNum": "00FF41",
+        "sideNums": "00F0FF",
+        "currStreakLabel": "00F0FF",
+        "sideLabels": "C9D1D9",
+        "dates": "8B949E",
+        "stroke": "00FF41"
+      }
+    },
+    {
+      "index": 18,
+      "name": "19-image-18-base-dark.svg",
+      "src": "https://github-trophies.vercel.app/?username=whoissanity&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=7",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 31333,
+      "alt": "",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "no-frame": "true",
+        "no-bg": "true",
+        "margin-w": "12",
+        "row": "1",
+        "column": "7"
+      }
+    },
+    {
+      "index": 19,
+      "name": "20-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "snake eating contributions",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 20,
+      "name": "21-focus-beats-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/%E2%99%AA_Lo--Fi_/_Synthwave_/_Focus_Beats-0D1117?style=for-the-badge&logo=spotify&logoColor=00FF41&labelColor=0D1117&color=00FF41",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1622,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "spotify",
+        "logoColor": "00FF41",
+        "labelColor": "0D1117",
+        "color": "00FF41"
+      }
+    },
+    {
+      "index": 21,
+      "name": "22-github-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&color=00F0FF",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1638,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "github",
+        "logoColor": "00F0FF",
+        "color": "00F0FF"
+      }
+    },
+    {
+      "index": 22,
+      "name": "23-email-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&color=00FF41",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 996,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gmail",
+        "logoColor": "00FF41",
+        "color": "00FF41"
+      }
+    },
+    {
+      "index": 23,
+      "name": "24-linkedin-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&color=0A66C2",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 445,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "linkedin",
+        "logoColor": "0A66C2",
+        "color": "0A66C2"
+      }
+    },
+    {
+      "index": 24,
+      "name": "25-instagram-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&color=E4405F",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 3362,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "instagram",
+        "logoColor": "E4405F",
+        "color": "E4405F"
+      }
+    },
+    {
+      "index": 25,
+      "name": "26-api-base-dark.svg",
+      "src": "https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer&text=INSERT%20COIN%20TO%20CONTINUE&fontSize=26&fontColor=00FF41&animation=twinkling&fontAlignY=68",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2589,
+      "alt": "",
+      "params": {
+        "type": "waving",
+        "color": "gradient",
+        "customColorList": "12,20,24,30",
+        "height": "140",
+        "section": "footer",
+        "text": "INSERT COIN TO CONTINUE",
+        "fontSize": "26",
+        "fontColor": "00FF41",
+        "animation": "twinkling",
+        "fontAlignY": "68"
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "title-sequence",
+  "label": "Title Sequence",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:25:57.993Z",
+  "markdownSource": "template-payload:title-sequence",
+  "markdownBytes": 2459,
+  "codeTabBytes": 852,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "title-sequence",
+    "label": "Title Sequence",
+    "description": "Your profile as a film's opening titles, starring your projects",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/title-sequence.webp?v=3",
+    "sections": [
+      {
+        "id": "film-main",
+        "type": "header"
+      },
+      {
+        "id": "film-about",
+        "type": "about"
+      },
+      {
+        "id": "film-projects",
+        "type": "projects"
+      },
+      {
+        "id": "film-stack",
+        "type": "skills"
+      },
+      {
+        "id": "film-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "film-connect",
+        "type": "connect"
+      },
+      {
+        "id": "film-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 9,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-film-title-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/film-title?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7807,
+      "alt": "sanity. in the opening titles of a film",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-film-title-base-light.svg",
+      "lightBytes": 7807
+    },
+    {
+      "index": 1,
+      "name": "02-film-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/film-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6006,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-film-about-base-light.svg",
+      "lightBytes": 6006
+    },
+    {
+      "index": 2,
+      "name": "03-film-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/film-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9167,
+      "alt": "sanity.'s projects by stars",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-film-list-base-light.svg",
+      "lightBytes": 9167
+    },
+    {
+      "index": 3,
+      "name": "04-film-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/film-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10743,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-film-stack-base-light.svg",
+      "lightBytes": 10743
+    },
+    {
+      "index": 4,
+      "name": "05-film-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/film-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 25904,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-film-log-base-light.svg",
+      "lightBytes": 25904
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:56.345Z"
+}

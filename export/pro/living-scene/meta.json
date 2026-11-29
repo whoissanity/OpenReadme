@@ -1,0 +1,121 @@
+{
+  "slug": "living-scene",
+  "label": "Living Scene",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:28:19.527Z",
+  "markdownSource": "template-payload:living-scene",
+  "markdownBytes": 2143,
+  "codeTabBytes": 634,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "living-scene",
+    "label": "Living Scene",
+    "description": "A sky that follows your real weather; a garden that grows with your commits",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/living-scene.webp?v=3",
+    "sections": [
+      {
+        "id": "scene-sky",
+        "type": "header"
+      },
+      {
+        "id": "scene-work",
+        "type": "projects"
+      },
+      {
+        "id": "garden-stack",
+        "type": "skills"
+      },
+      {
+        "id": "garden-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "scene-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 7,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-scene-sky-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/scene-sky?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 15789,
+      "alt": "The view from Banngladesh right now",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-scene-sky-base-light.svg",
+      "lightBytes": 15793
+    },
+    {
+      "index": 1,
+      "name": "02-page-work-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-work?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1086,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-page-work-base-light.svg",
+      "lightBytes": 1086
+    },
+    {
+      "index": 2,
+      "name": "03-garden-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/garden-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 13576,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-garden-stack-base-light.svg",
+      "lightBytes": 13561
+    },
+    {
+      "index": 3,
+      "name": "04-garden-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/garden-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 28732,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-garden-log-base-light.svg",
+      "lightBytes": 28213
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:22.827Z"
+}

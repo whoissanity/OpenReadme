@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Languages: TypeScript 41%, JavaScript 29%, Vue 18%, Markdown 6%, HTML 3%, CSS 2%">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="999" height="489" fill="#090e18" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#373d43"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#8b949e">TECHNOLOGY SPECTRUM</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">The tools I reach for</text><line x1="36" y1="112" x2="964" y2="112" stroke="#373d43" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#8b949e">github.com/antfu</text>
+<rect x="44" y="150" width="30" height="30" fill="#3178c6" rx="6"/><text x="59" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f2f6ff">TS</text>
+<text x="44" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">TypeScript</text>
+<text x="44" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">41% of public code</text>
+<rect x="44" y="244" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="44" y="244" width="62" height="3" fill="#3178c6" rx="1.5"/>
+<rect x="282" y="150" width="30" height="30" fill="#f1e05a" rx="6"/><text x="297" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#12161f">JS</text>
+<text x="282" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">JavaScript</text>
+<text x="282" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">29% of public code</text>
+<rect x="282" y="244" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="282" y="244" width="44" height="3" fill="#f1e05a" rx="1.5"/>
+<rect x="520" y="150" width="30" height="30" fill="#41b883" rx="6"/><text x="535" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#12161f">VU</text>
+<text x="520" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">Vue</text>
+<text x="520" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">18% of public code</text>
+<rect x="520" y="244" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="520" y="244" width="27" height="3" fill="#41b883" rx="1.5"/>
+<rect x="758" y="150" width="30" height="30" fill="#083fa1" rx="6"/><text x="773" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f2f6ff">MD</text>
+<text x="758" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">Markdown</text>
+<text x="758" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">6% of public code</text>
+<rect x="758" y="244" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="758" y="244" width="9" height="3" fill="#083fa1" rx="1.5"/>
+<rect x="44" y="288" width="30" height="30" fill="#e34c26" rx="6"/><text x="59" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f2f6ff">HT</text>
+<text x="44" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">HTML</text>
+<text x="44" y="370" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">3% of public code</text>
+<rect x="44" y="382" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="44" y="382" width="5" height="3" fill="#e34c26" rx="1.5"/>
+<rect x="282" y="288" width="30" height="30" fill="#663399" rx="6"/><text x="297" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f2f6ff">CS</text>
+<text x="282" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">CSS</text>
+<text x="282" y="370" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">2% of public code</text>
+<rect x="282" y="382" width="150" height="3" fill="#373d43" rx="1.5"/>
+<rect x="282" y="382" width="4" height="3" fill="#663399" rx="1.5"/>
+</svg>

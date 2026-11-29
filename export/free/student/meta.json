@@ -1,0 +1,117 @@
+{
+  "slug": "student",
+  "label": "Student",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:06:10.602Z",
+  "markdownSource": "template-payload:student",
+  "markdownBytes": 1908,
+  "codeTabBytes": 1908,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "student",
+    "label": "Student",
+    "description": "Learning velocity on display",
+    "pricing": "free",
+    "category": "recruiter",
+    "theme": "neon",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/role-student.webp?v=3",
+    "sections": [
+      {
+        "id": "student-header",
+        "type": "header"
+      },
+      {
+        "id": "student-about",
+        "type": "about"
+      },
+      {
+        "id": "student-skills",
+        "type": "skills"
+      },
+      {
+        "id": "student-projects",
+        "type": "projects"
+      },
+      {
+        "id": "student-stats",
+        "type": "stats"
+      },
+      {
+        "id": "student-heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "student-connect",
+        "type": "connect"
+      },
+      {
+        "id": "student-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 7,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14452,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10610,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=neon",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 210756,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7633,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

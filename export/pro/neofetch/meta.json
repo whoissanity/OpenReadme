@@ -1,0 +1,125 @@
+{
+  "slug": "neofetch",
+  "label": "Neofetch",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:29:15.457Z",
+  "markdownSource": "template-payload:neofetch",
+  "markdownBytes": 2388,
+  "codeTabBytes": 905,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "neofetch",
+    "label": "Neofetch",
+    "description": "ASCII portrait and system info, with links that work",
+    "pricing": "paid",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/neofetch.webp?v=3",
+    "sections": [
+      {
+        "id": "neofetch-card",
+        "type": "header"
+      },
+      {
+        "id": "term-projects",
+        "type": "projects"
+      },
+      {
+        "id": "term-stack",
+        "type": "skills"
+      },
+      {
+        "id": "term-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "neofetch-links",
+        "type": "connect"
+      },
+      {
+        "id": "neofetch-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 14,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-neofetch-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neofetch?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&role=Frontend+or+full-stack+engineer&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 19316,
+      "alt": "sanity.: neofetch-style profile card",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "role": "Frontend or full-stack engineer",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-neofetch-base-light.svg",
+      "lightBytes": 28283
+    },
+    {
+      "index": 1,
+      "name": "02-term-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/term-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9296,
+      "alt": "sanity.'s projects",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-term-list-base-light.svg",
+      "lightBytes": 9296
+    },
+    {
+      "index": 2,
+      "name": "03-term-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/term-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10905,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-term-stack-base-light.svg",
+      "lightBytes": 10905
+    },
+    {
+      "index": 3,
+      "name": "04-term-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/term-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 23678,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-term-log-base-light.svg",
+      "lightBytes": 23678
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:24.932Z"
+}

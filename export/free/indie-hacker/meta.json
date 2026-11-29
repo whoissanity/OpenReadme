@@ -1,0 +1,113 @@
+{
+  "slug": "indie-hacker",
+  "label": "Indie Hacker",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:05:59.982Z",
+  "markdownSource": "template-payload:indie-hacker",
+  "markdownBytes": 1764,
+  "codeTabBytes": 1764,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "indie-hacker",
+    "label": "Indie Hacker",
+    "description": "Builds, launches, and momentum",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "satan",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/role-indie-hacker.webp?v=3",
+    "sections": [
+      {
+        "id": "indie-hacker-header",
+        "type": "header"
+      },
+      {
+        "id": "indie-hacker-about",
+        "type": "about"
+      },
+      {
+        "id": "indie-hacker-projects",
+        "type": "projects"
+      },
+      {
+        "id": "indie-hacker-stats",
+        "type": "stats"
+      },
+      {
+        "id": "indie-hacker-heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "indie-hacker-connect",
+        "type": "connect"
+      },
+      {
+        "id": "indie-hacker-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 16,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14497,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10652,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=satan",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 210798,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7676,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

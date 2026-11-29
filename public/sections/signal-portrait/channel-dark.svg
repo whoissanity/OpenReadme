@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Open channel: GitHub @antfu, 40,817 followers">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="999" height="489" fill="#090e18" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#373d43"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#8b949e">OPEN CHANNEL</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Say hello where I build</text><line x1="36" y1="112" x2="964" y2="112" stroke="#373d43" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#8b949e">github.com/antfu</text>
+<rect x="44" y="152" width="30" height="30" fill="#233c5b" rx="8"/>
+<circle cx="59" cy="167" r="9" fill="none" stroke="#58a6ff"/>
+<circle cx="59" cy="167" r="3" fill="#58a6ff"/>
+<text x="88" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2.2" fill="#8b949e">GITHUB</text>
+<text x="232" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e6edf3">@antfu</text>
+<circle cx="830" cy="272" r="84" fill="none" stroke="#373d43"/>
+<circle cx="830" cy="272" r="70" fill="none" stroke="#373d43" stroke-dasharray="1 9"/>
+<circle cx="830" cy="272" r="56" fill="#1a293e"/>
+<circle cx="830" cy="272" r="56" fill="none" stroke="#58a6ff" stroke-dasharray="70 280" stroke-linecap="round" opacity="0.6" transform="rotate(-30 830 272)"/>
+<circle cx="830" cy="272" r="70" fill="none" stroke="#373d43" stroke-dasharray="30 300" stroke-linecap="round" transform="rotate(150 830 272)"/>
+<text x="36" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">One link in, all the work out.</text>
+</svg>

@@ -1,0 +1,83 @@
+{
+  "slug": "community-data-forge-fg9f",
+  "label": "Data Forge",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:08:12.047Z",
+  "markdownSource": "template-payload:community-data-forge-fg9f",
+  "markdownBytes": 2274,
+  "codeTabBytes": 2274,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-data-forge-fg9f",
+    "label": "Data Forge",
+    "description": "From raw data, useful systems. From complex problems, clear decisions",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/data-forge-fg9f/1795914072073-card.webp",
+    "sections": [
+      {
+        "id": "community-data-forge-fg9f-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-data-forge-fg9f-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 0,
+    "likes": 1
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-github-whoissanity-07152d-base-dark.svg",
+      "src": "https://img.shields.io/badge/GitHub-whoissanity-07152d?style=for-the-badge&logo=github&logoColor=d7b35c&labelColor=02050b",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1809,
+      "alt": "whoissanity on GitHub",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "github",
+        "logoColor": "d7b35c",
+        "labelColor": "02050b"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-linkedin-connect-123e8f-base-dark.svg",
+      "src": "https://img.shields.io/badge/LinkedIn-Connect-123e8f?style=for-the-badge&logo=linkedin&logoColor=f4ead5&labelColor=02050b",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 603,
+      "alt": "Connect with sanity. on LinkedIn",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "linkedin",
+        "logoColor": "f4ead5",
+        "labelColor": "02050b"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-email-transmit-8b1e2d-base-dark.svg",
+      "src": "https://img.shields.io/badge/Email-Transmit-8b1e2d?style=for-the-badge&logo=gmail&logoColor=f4ead5&labelColor=02050b",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1151,
+      "alt": "Email sanity.",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gmail",
+        "logoColor": "f4ead5",
+        "labelColor": "02050b"
+      }
+    }
+  ]
+}

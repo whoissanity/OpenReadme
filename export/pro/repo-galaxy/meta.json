@@ -1,0 +1,127 @@
+{
+  "slug": "repo-galaxy",
+  "label": "Repo Galaxy",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:24:22.219Z",
+  "markdownSource": "template-payload:repo-galaxy",
+  "markdownBytes": 1509,
+  "codeTabBytes": 522,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "repo-galaxy",
+    "label": "Repo Galaxy",
+    "description": "Your repositories as a galaxy of stars",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "midnight",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/repo-galaxy.webp?v=3",
+    "sections": [
+      {
+        "id": "galaxy-header",
+        "type": "header"
+      },
+      {
+        "id": "galaxy-map",
+        "type": "highlights"
+      },
+      {
+        "id": "galaxy-about",
+        "type": "about"
+      },
+      {
+        "id": "galaxy-projects",
+        "type": "projects"
+      },
+      {
+        "id": "galaxy-stack",
+        "type": "skills"
+      },
+      {
+        "id": "galaxy-connect",
+        "type": "connect"
+      },
+      {
+        "id": "galaxy-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 29,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-galaxy-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/galaxy?username=whoissanity&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 41213,
+      "alt": "whoissanity galaxy visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "midnight",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-galaxy-base-light.svg",
+      "lightBytes": 41251
+    },
+    {
+      "index": 1,
+      "name": "02-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9313,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "midnight",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-projects-base-light.svg",
+      "lightBytes": 9346
+    },
+    {
+      "index": 2,
+      "name": "03-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10801,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "midnight",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-stack-base-light.svg",
+      "lightBytes": 10834
+    },
+    {
+      "index": 3,
+      "name": "04-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7805,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "midnight",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-social-base-light.svg",
+      "lightBytes": 7830
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:32.704Z"
+}

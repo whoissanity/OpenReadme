@@ -1,0 +1,162 @@
+{
+  "slug": "game-night",
+  "label": "Game Night",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:29:50.495Z",
+  "markdownSource": "template-payload:showcase-game-night",
+  "markdownBytes": 1505,
+  "codeTabBytes": 714,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "showcase-game-night",
+    "label": "Game Night",
+    "description": "A chess replay and a space shooter made from your own year",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "sections": [
+      {
+        "id": "showcase-hero-0",
+        "type": "header"
+      },
+      {
+        "id": "showcase-chess-1",
+        "type": "header"
+      },
+      {
+        "id": "showcase-space-shooter-2",
+        "type": "custom"
+      },
+      {
+        "id": "showcase-projects-3",
+        "type": "projects"
+      },
+      {
+        "id": "showcase-stats-4",
+        "type": "stats"
+      },
+      {
+        "id": "showcase-social-5",
+        "type": "connect"
+      }
+    ],
+    "saves": 4,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-hero-1",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14767,
+      "alt": "sanity. hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-hero-1"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14803
+    },
+    {
+      "index": 1,
+      "name": "02-chess-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/chess?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-chess-2",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 27156,
+      "alt": "sanity. chess visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-chess-2"
+      },
+      "lightName": "02-chess-base-light.svg",
+      "lightBytes": 27198
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-space-shooter-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&variant=space-shooter&v=showcase-space-shooter-3&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 38267,
+      "alt": "sanity. contribution Space Shooter",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "variant": "space-shooter",
+        "v": "showcase-space-shooter-3",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-heatmap-space-shooter-light.svg",
+      "lightBytes": 38267
+    },
+    {
+      "index": 3,
+      "name": "04-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-projects-4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9439,
+      "alt": "sanity. projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-projects-4"
+      },
+      "lightName": "04-projects-base-light.svg",
+      "lightBytes": 9472
+    },
+    {
+      "index": 4,
+      "name": "05-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-stats-5",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "sanity. stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-stats-5"
+      },
+      "lightName": "05-stats-base-light.svg",
+      "lightBytes": 10901
+    },
+    {
+      "index": 5,
+      "name": "06-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-social-6",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "sanity. social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-social-6"
+      },
+      "lightName": "06-social-base-light.svg",
+      "lightBytes": 7959
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:20.099Z"
+}

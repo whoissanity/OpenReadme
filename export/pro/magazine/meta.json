@@ -1,0 +1,122 @@
+{
+  "slug": "magazine",
+  "label": "Magazine",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:32:20.908Z",
+  "markdownSource": "template-payload:magazine",
+  "markdownBytes": 2020,
+  "codeTabBytes": 1017,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "magazine",
+    "label": "Magazine",
+    "description": "A cover with your numbers, then your projects as case studies",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/magazine.webp?v=3",
+    "sections": [
+      {
+        "id": "mag-cover",
+        "type": "header"
+      },
+      {
+        "id": "mag-cases",
+        "type": "projects"
+      },
+      {
+        "id": "mag-langs",
+        "type": "skills"
+      },
+      {
+        "id": "mag-connect",
+        "type": "connect"
+      },
+      {
+        "id": "mag-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 3,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-mag-cover-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/mag-cover?username=whoissanity&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7206,
+      "alt": "sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-mag-cover-base-light.svg",
+      "lightBytes": 7206
+    },
+    {
+      "index": 1,
+      "name": "02-mag-shelf-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/mag-shelf?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 554,
+      "alt": "Things I built",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-mag-shelf-base-light.svg",
+      "lightBytes": 554
+    },
+    {
+      "index": 2,
+      "name": "03-mag-case-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/mag-case?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2151,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-mag-case-base-light.svg",
+      "lightBytes": 2151
+    },
+    {
+      "index": 3,
+      "name": "04-mag-langs-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/mag-langs?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 2022,
+      "alt": "Most used: Python 38%, HTML 30%, TypeScript 16%, JavaScript 11%",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-mag-langs-base-light.svg",
+      "lightBytes": 2022
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:23.753Z"
+}

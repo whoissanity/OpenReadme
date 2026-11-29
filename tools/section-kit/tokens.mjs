@@ -1,6 +1,11 @@
 /**
  * Theme tokens — seven families / 20 themes as colour ramps.
  *
+ * Theme/family structure derived from the GitSkins README template system
+ * (gitskins.com); ramps authored here. Independent implementation, not a copy
+ * of GitSkins source. See readme rules.md for the measured conventions.
+ * SPDX-License-Identifier: MIT
+ *
  * Every theme resolves to a single ramp with SIX semantic slots, in BOTH a dark
  * and a light variant:
  *

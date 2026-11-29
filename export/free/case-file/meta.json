@@ -1,0 +1,49 @@
+{
+  "slug": "case-file",
+  "label": "Case File",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:05:14.156Z",
+  "markdownSource": "template-payload:case-file",
+  "markdownBytes": 1088,
+  "codeTabBytes": 1088,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "case-file",
+    "label": "Case File",
+    "description": "Text first: who you are, what you built, no images",
+    "pricing": "free",
+    "category": "recruiter",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/case-file.webp?v=3",
+    "sections": [
+      {
+        "id": "case-header",
+        "type": "header"
+      },
+      {
+        "id": "case-now",
+        "type": "about"
+      },
+      {
+        "id": "case-work",
+        "type": "projects"
+      },
+      {
+        "id": "case-stack",
+        "type": "skills"
+      },
+      {
+        "id": "case-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 3,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": []
+}

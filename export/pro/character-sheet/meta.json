@@ -1,0 +1,120 @@
+{
+  "slug": "character-sheet",
+  "label": "Character Sheet",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:29:02.874Z",
+  "markdownSource": "template-payload:character-sheet",
+  "markdownBytes": 1889,
+  "codeTabBytes": 868,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "character-sheet",
+    "label": "Character Sheet",
+    "description": "You as an RPG character, every number real",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/character-sheet.webp?v=3",
+    "sections": [
+      {
+        "id": "sheet-main",
+        "type": "header"
+      },
+      {
+        "id": "sheet-quests",
+        "type": "projects"
+      },
+      {
+        "id": "sheet-inventory",
+        "type": "skills"
+      },
+      {
+        "id": "rpg-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "sheet-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 12,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-sheet-main-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/sheet-main?username=whoissanity&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 83310,
+      "alt": "sanity.'s character sheet",
+      "params": {
+        "username": "whoissanity",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-sheet-main-base-light.svg",
+      "lightBytes": 83310
+    },
+    {
+      "index": 1,
+      "name": "02-sheet-quests-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/sheet-quests?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5168,
+      "alt": "Quest log: my open pull requests",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-sheet-quests-base-light.svg",
+      "lightBytes": 5168
+    },
+    {
+      "index": 2,
+      "name": "03-sheet-inventory-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/sheet-inventory?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14692,
+      "alt": "Inventory: the languages I write",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-sheet-inventory-base-light.svg",
+      "lightBytes": 14692
+    },
+    {
+      "index": 3,
+      "name": "04-rpg-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/rpg-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 30467,
+      "alt": "Adventure log: the last 26 weeks of contributions",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-rpg-log-base-light.svg",
+      "lightBytes": 30467
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:12.691Z"
+}

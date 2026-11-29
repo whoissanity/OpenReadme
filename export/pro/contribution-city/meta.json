@@ -1,0 +1,140 @@
+{
+  "slug": "contribution-city",
+  "label": "Contribution City",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:23:58.432Z",
+  "markdownSource": "template-payload:contribution-city",
+  "markdownBytes": 1601,
+  "codeTabBytes": 565,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "contribution-city",
+    "label": "Contribution City",
+    "description": "Your year of contributions as a 3D skyline",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "aurora",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/contribution-city.webp?v=3",
+    "sections": [
+      {
+        "id": "city-header",
+        "type": "header"
+      },
+      {
+        "id": "city-skyline",
+        "type": "heatmap"
+      },
+      {
+        "id": "city-stats",
+        "type": "stats"
+      },
+      {
+        "id": "city-projects",
+        "type": "projects"
+      },
+      {
+        "id": "city-connect",
+        "type": "connect"
+      },
+      {
+        "id": "city-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 34,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14542,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14578
+    },
+    {
+      "index": 1,
+      "name": "02-city-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/city?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 207160,
+      "alt": "whoissanity city visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-city-base-light.svg",
+      "lightBytes": 208330
+    },
+    {
+      "index": 2,
+      "name": "03-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10694,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-stats-base-light.svg",
+      "lightBytes": 10691
+    },
+    {
+      "index": 3,
+      "name": "04-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9229,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-projects-base-light.svg",
+      "lightBytes": 9262
+    },
+    {
+      "index": 4,
+      "name": "05-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7719,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-social-base-light.svg",
+      "lightBytes": 7744
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:17.900Z"
+}

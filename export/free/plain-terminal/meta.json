@@ -1,0 +1,57 @@
+{
+  "slug": "plain-terminal",
+  "label": "Plain Terminal",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:05:36.443Z",
+  "markdownSource": "template-payload:plain-terminal",
+  "markdownBytes": 1205,
+  "codeTabBytes": 1205,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "plain-terminal",
+    "label": "Plain Terminal",
+    "description": "Command headings over your real data, nothing faked",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/plain-terminal.webp?v=3",
+    "sections": [
+      {
+        "id": "term-whoami",
+        "type": "header"
+      },
+      {
+        "id": "term-projects",
+        "type": "projects"
+      },
+      {
+        "id": "term-stack",
+        "type": "skills"
+      },
+      {
+        "id": "term-recent",
+        "type": "heatmap"
+      },
+      {
+        "id": "term-stats",
+        "type": "stats"
+      },
+      {
+        "id": "term-contact",
+        "type": "connect"
+      },
+      {
+        "id": "term-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 12,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": []
+}

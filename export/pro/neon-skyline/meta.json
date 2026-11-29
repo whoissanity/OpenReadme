@@ -1,0 +1,146 @@
+{
+  "slug": "neon-skyline",
+  "label": "Neon Skyline",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:25:33.894Z",
+  "markdownSource": "template-payload:neon-skyline",
+  "markdownBytes": 2416,
+  "codeTabBytes": 782,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "neon-skyline",
+    "label": "Neon Skyline",
+    "description": "Your year as a night city: a tower per week, your name in neon",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/neon-skyline.webp?v=3",
+    "sections": [
+      {
+        "id": "neon-main",
+        "type": "header"
+      },
+      {
+        "id": "neon-about",
+        "type": "about"
+      },
+      {
+        "id": "neon-projects",
+        "type": "projects"
+      },
+      {
+        "id": "neon-stack",
+        "type": "skills"
+      },
+      {
+        "id": "neon-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "neon-connect",
+        "type": "connect"
+      },
+      {
+        "id": "neon-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 8,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-neon-city-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neon-city?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 19770,
+      "alt": "sanity.'s year as a neon skyline",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-neon-city-base-light.svg",
+      "lightBytes": 19770
+    },
+    {
+      "index": 1,
+      "name": "02-neon-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neon-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6061,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-neon-about-base-light.svg",
+      "lightBytes": 6061
+    },
+    {
+      "index": 2,
+      "name": "03-neon-card-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neon-card?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1880,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-neon-card-base-light.svg",
+      "lightBytes": 1880
+    },
+    {
+      "index": 3,
+      "name": "04-neon-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neon-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10802,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-neon-stack-base-light.svg",
+      "lightBytes": 10802
+    },
+    {
+      "index": 4,
+      "name": "05-neon-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/neon-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 25783,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-neon-log-base-light.svg",
+      "lightBytes": 25783
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:26.107Z"
+}

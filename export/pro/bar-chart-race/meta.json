@@ -1,0 +1,144 @@
+{
+  "slug": "bar-chart-race",
+  "label": "Bar Chart Race",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:28:05.171Z",
+  "markdownSource": "template-payload:bar-chart-race",
+  "markdownBytes": 2494,
+  "codeTabBytes": 866,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "bar-chart-race",
+    "label": "Bar Chart Race",
+    "description": "Your repos racing by commits, month by month",
+    "pricing": "paid",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/bar-chart-race.webp?v=3",
+    "sections": [
+      {
+        "id": "race-main",
+        "type": "header"
+      },
+      {
+        "id": "race-about",
+        "type": "about"
+      },
+      {
+        "id": "race-projects",
+        "type": "projects"
+      },
+      {
+        "id": "race-stack",
+        "type": "skills"
+      },
+      {
+        "id": "race-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "race-connect",
+        "type": "connect"
+      },
+      {
+        "id": "race-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 2,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-race-bars-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/race-bars?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 45462,
+      "alt": "sanity.'s repositories racing by commits over the last 12 months",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-race-bars-base-light.svg",
+      "lightBytes": 45462
+    },
+    {
+      "index": 1,
+      "name": "02-race-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/race-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6876,
+      "alt": "About sanity.: Open-source maintainer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-race-about-base-light.svg",
+      "lightBytes": 6876
+    },
+    {
+      "index": 2,
+      "name": "03-race-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/race-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9947,
+      "alt": "sanity.'s projects by stars",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-race-list-base-light.svg",
+      "lightBytes": 9947
+    },
+    {
+      "index": 3,
+      "name": "04-race-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/race-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 11557,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-race-stack-base-light.svg",
+      "lightBytes": 11557
+    },
+    {
+      "index": 4,
+      "name": "05-race-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/race-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 24328,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-race-log-base-light.svg",
+      "lightBytes": 24328
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:12.067Z"
+}

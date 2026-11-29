@@ -1,192 +1,253 @@
 ---
-name: readmeskins
+name: openreadme
 description: >
-  Build GitHub-profile README "worlds" for ReadmeSkins. Each world is one material
-  rendered as real-data SVG assets plus a builder-catalogue entry. Use for creating,
-  editing, or reviewing any of the 30 existing worlds (collections A-F) or a new
-  world the user asks for. Covers material/mode/theme choice, the anti-slop design
-  bar, the section-kit helpers, and the builder-entry shape. Built and verified
-  against the existing 30-template collection; do not invent a world unprompted.
+  Build GitHub-profile README "worlds" for OpenReadme: one material rendered as a
+  multi-panel set of data-drawing SVGs (hero, about, four repo cards, stack,
+  contribution log, footer) plus a builder-catalogue entry. Use whenever the user
+  asks to create, edit, review, or fix a world or README template, even if they
+  only say "make a template", "redo this world", or "this looks bad". Encodes the
+  measured structure of the human-made GitSkins pro templates. Do not invent a new
+  world unless the user asks for one.
 ---
 
-# ReadmeSkins — world-building workflow
+# OpenReadme: world-building workflow
 
-You are building GitHub-profile README **worlds**: one material per world, drawn
-with real GitHub data, delivered as SVG assets plus a builder entry. This skill
-codifies how the existing 30 templates (collections A–F) are built, so a new or
-changed world matches them.
+A world is **a data contract plus art direction**. The contract (the panels and the
+data each one must draw) is the same for every world and is not negotiable. The art
+direction (the material, the scene, the details) is what makes each world different,
+and it comes from the user's brief, not from you.
+
+Why this skill exists: the first 30 worlds were one hero image plus prose. Measured
+against the human-made GitSkins worlds they had 1 image instead of 6.2, 1 endpoint
+instead of 4.9, no per-repo cards, no light/dark pairs, no real data drawn in the
+images, and no motion. That is a missing-structure failure, not a taste failure. If
+a world has fewer than five data-drawing panels, it is not a template yet.
+
+Source analysis: `references/readme_rules.md` (measured from 42 paid and 36 free
+GitSkins templates). Every rule below cites it. Read it when a rule is unclear.
 
 ## Scope
 
-- Cover **only what the user asks for**. Do not create a new world unless the user
-  asks for one. The 30 templates are the existing, shipped set and the reference
-  for how things are built.
-- The 30 are used by the user and their agent only — **not published**.
-- A world produces: the **README markdown**, the **SVG assets**, and the **builder
-  entry** (id, label, description, category, pricing, theme, preview asset, sections
-  recipe, uniqueness note).
-- A world does **not** produce the preview WebP — the existing pipeline
-  (`tools/collections/render-webp.mjs`) does that after the SVGs exist.
+- Do only what the user asks. Do not create a new world unless asked.
+- A world produces: README markdown, the SVG render functions (one per panel), and
+  the builder entry. It does not produce the preview WebP (the existing pipeline,
+  `tools/collections/render-webp.mjs`, does that).
+- Used by the user and their agent only.
 
-## What a world is
+## Step 0: get the art direction before drawing anything
 
-A world is one coherent **material** — a single metaphor drawn end to end — filled
-with a person's real GitHub numbers. Material examples already shipped: engineering
-blueprint (draft-table), nutrition label (spec-sheet), ledger (open-ledger), kanban
-(sprint-board), thermal camera (thermal), paper chart (chart-room), passport
-(passport), field notebook (expedition-log). The full list lives in the builder
-entries for tools/collections/collection-<a|b|c|d|e|f>.mjs — read those for
-complete grounding.
+You cannot derive the scene from rules. Before writing code, you need these from the
+user. If any are missing, propose three concrete options for the missing ones and ask.
+Do not guess and proceed.
 
-## The section kit (reuse, don't rebuild)
+1. **Material and scene**: what is the single thing the hero shows (a skyline, an
+   aquarium, a passport page, a cabinet)? One sentence.
+2. **Three signature motifs** that recur across panels (a chip, a stamp, a serial
+   number, a frame corner). They are what makes the six panels read as one place.
+3. **Palette**: 3 to 5 colours from the theme ramp or given hex values.
+4. **Caption voice**: one example caption in the world's voice (see Copy).
+5. **Category**: technical, creative, recruiter, or open-source. Pick it from the
+   material and say so; do not ask.
 
-All colours and helpers come from `tools/section-kit/`:
+If the material already exists in the catalogue, say so and ask whether to
+differentiate or pass.
 
-- `tokensFor(theme, variant)` → a ramp: `surface, panel, ink, muted, accent,
-  accent-2` + a computed `border`. Call it once per SVG, use `c.` everywhere.
-- Builders in `builders.mjs`: `beatHero`, `beatRule`, `beatPanel`, `beatStats`,
-  `beatClose` (the five beats).
-- Helpers in `helpers.mjs`: `textWidth(text, px)`, `wrapText(text, maxW, px)`,
-  `ellipsise`, `escapeXml`, `avatarClip`, `formatCompact`, `altFor`, `picture`.
-- Fonts: `MONO` (ui-monospace/SFMono/Menlo) and `SANS`
-  (-apple-system/Segoe UI/Roboto). Keep these names; they are the kit's voice.
-- Every SVG is `width="1586" height="992"` with `viewBox="0 0 1586 992"`.
+## The contract (mandatory, every world)
 
-## Design — only when a world is made or changed
+Rule 39: build the contract once, then paint it. Six slots, in this order:
 
-### Sections are a choice, not a checklist
+| slot | endpoint role | draws | width |
+| --- | --- | --- | --- |
+| 1 hero | establishing shot | avatar, name, role, the world's scene | 100% |
+| 2 about | identity strip | role, location, current repo, one-line bio | 100% |
+| 3 cards | four repo cards, 2x2 | name, description, language, stars, forks | 49% each |
+| 4 stack | skills | top 6 languages with integer percentages | 100% |
+| 5 log | activity | 26 weeks of contributions, streak, best streak, year total | 100% |
+| 6 footer | credit | one `<sub>` signature line, never an image | inline |
 
-Do **not** force the five beats (hero, rule, panel, stats, close). Keep the shared
-geometry in the kit, but let a world **drop or add** sections. Precedent from the 30:
-`branching` is one continuous DAG (no stats panel); `thermal` is a full plate (no
-rule beat); `departures` is a single flap board. A section earns its place because
-the material wants it, not because the kit has it.
+Rules that follow from the measurements:
 
-### Material first
+- **Five to eight sections** (rule 1). Fewer than five means you are building a hero.
+- **Exactly four repo cards, 2x2 at 49%**, each wrapped in `<a>`, each with an `i=`
+  slot (0 to 3) and `r=` repo slug (rule 5). Never one card, never a bare list. Each
+  card is a numbered panel with its own frame, serial, or corner detail.
+- **The heatmap is mandatory** and carries streak, best streak, and year (rule 4).
+- **Name each endpoint inside the world's fiction** (`neon-city`, `aqua-tank`,
+  `tape-list`), never a shared generic name.
+- **Put data in the image, meaning in `alt`/`aria-label`** (rules 9, 10, 32, 33).
+  Each SVG root has `role="img"` and an `aria-label` carrying the same numbers the
+  drawing shows. `alt` describes data, not the picture.
+- **Keep at least one static panel** with zero loops (rule 6).
+- **Data comes only from the profile.** No username: render the built-in sample
+  profile. With a username: fetch the real profile and personalize. Never invent a
+  number. If a field is missing, leave it out or use an honest placeholder.
+- A world may drop a slot only when the user explicitly asks (for example a
+  one-idea "signature" piece). Say what was dropped and why.
 
-- **A world introduces a material the catalogue does not already have.** Check the
-  existing 30 first (see §Builder entry for where the list lives). If the requested
-  world's material already exists, say so and ask whether to differentiate or pass.
-- **Theme (light, dark, or both) comes from the material.** e.g. a thermal plate
-  reads dark; a nutrition label reads light. If the material makes sense in both,
-  ship both and the uniqueness note says why.
-- **Mode is Read or Experience, from the material — never both in one world, and
-  never ask the user.** Read = a document you look at. Experience = a world that
-  moves or responds. Both are already shipped in the 30: some instruments
-  (`seismograph`, `radiograph`, `spectrogram`) and the `scoreboard` animate via SVG
-  `@keyframes` or `<animate>` (Experience); a paper document like `spec-sheet` is
-  static (Read). `departures` is *not* animated even though the plan called it so —
-  a static split-flap board. Mode follows the material; if the material doesn't
-  imply one, default to Read.
+## Drawing each panel
 
-### SVG for every asset
+- Canvas is **880 px wide**; height is chosen per panel (a strip is about 166, a
+  hero about 420 to 520). Use `viewBox`, no fixed pixel width in the markdown.
+- Pull all colours from the kit: `tokensFor(theme, variant)`. Never hardcode a
+  colour. Helpers in `tools/section-kit/helpers.mjs`: `textWidth`, `wrapText`,
+  `ellipsise`, `escapeXml`, `formatCompact`, `altFor`, `picture`. Verify these paths
+  exist before relying on them.
+- Weight comes from element count, not animation (rule 27). Keep each panel lean;
+  detail is expensive, motion is cheap.
+- Draw real data: the contribution graph is 26 weeks of real cells, repo cards use
+  real names and counts, language bars use real percentages.
+- Every panel has a distinct composition. Same data, different material. Do not
+  repeat one layout with new colours.
 
-Every asset is an **SVG**. Fall back to PNG or WebP only where SVG rendering on
-GitHub fails (GitHub's sanitiser can strip inline SVG data-URIs — see `picture()`
-in helpers.mjs, which requires two separate saved files). When you fall back, say
-the reason in the uniqueness note.
+## Light and dark
 
-## Data
+Ship a `mode=light` and `mode=dark` render of every panel by default (rule 37). A
+world may be deliberately one-mode if the material demands it (a thermal plate is
+dark); in that case say why in the uniqueness note and use the same render for both.
 
-- **No username** → render against the built-in sample profile. The sample is the
-  `Anthony Fu` profile inlined at the top of `tools/collections/render-webp.mjs`
-  (and echoed in the other render scripts); its shape matches the data layer
-  (`tools/github-profile.mjs` output and the `SampleProfile` in
-  `src/data/readmeBuilder.ts`).
-- **With a username** → fetch that user's real profile (`tools/github-profile.mjs`)
-  and personalize. **Use only real data.** Never invent numbers. If a field is
-  missing, leave it out or use an honest placeholder ("n/a"), never a fake.
+## Markup
 
-## Quality bar — the anti-slop rules, translated for READMEs
+```html
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="…&mode=light&v=DATE" />
+  <img src="…&mode=dark&v=DATE" width="100%" alt="…" />
+</picture>
+```
 
-Apply these (read the source in `references/antislop-ui.md`). The tell/why/fix shape
-is there; these are the README-world translations:
+- Light source first, dark `<img>` as fallback; `width` as a percentage string; no
+  other attributes (rule 13).
+- Widths only from `100 | 49 | 33 | 25 | 20 | 17` (rule 14).
+- `v=` cache-buster on every URL (rule 18).
+- Two-column splits use `style="display:table;width:100%;table-layout:fixed;"`
+  tables as layout only (rule 15).
+- No badges, no `<details>`, no link lists, at most 2 outbound links (rule 16).
+- End with one signature line: `<sub>Name · tagline · made with OpenReadme</sub>` (rule 17).
+- Assume images may not load: with every image broken, the README still reads as a
+  five-line profile through its alt text (rule 35).
 
-- **No AI-default palettes.** No blue-purple / purple-pink / rainbow gradients, no
-  neon or pastel *by default.* Neon is fine only when the material is neon (a
-  scoreboard) and the uniqueness note says why. Pull colours from the theme ramp,
-  never hardcode a generic gradient.
-- **No glow, no glass, no shadows by default.** A matte paper world stays flat.
-  Reserve glow for at most one focal element when the material asks (neon board,
-  radiograph). Dose cap: 1–2.
-- **No emoji in headings or bullets.** At most one emoji in a heading, and only if
-  the material calls for it (e.g. a stamp mark). `★`/`σ` are typographic symbols and
-  fine; an actual emoji glyph needs the material's approval. No sparkle / star /
-  rocket / robot icons.
-- **No fake terminal windows**, even though many worlds are developer tools. A real
-  terminal world shows a real glyph, not a traffic-light costume.
-- **No bento grids, no identical feature cards.** Vary card weight by content.
-- **No three pricing tiers; no "Trusted By" bars; no invented stats, no fake
-  activity feeds, no placeholder people** (no John Doe, no johndoe@example.com).
-- **No generic AI typography as mood.** Uppercase mono labels and wide letter-spacing
-  are only allowed when the material is a printed technical document; the uniqueness
-  note records that these are on-material, not default.
-- **Background grids** (blueprint lines, graph paper) only when the grid is the
-  material's own surface (a real blueprint has one) — never as generic "make it look
-  technical" texture. Write the reason in the note.
-- **At most one emoji per heading; alt text on every image; a text-only fallback;
-  `prefers-reduced-motion` for animated (Experience) worlds.**
-  *Known gap:* the shipped Experience worlds (`seismograph`, `radiograph`,
-  `spectrogram`, `scoreboard`) animate but do **not** yet respect
-  `prefers-reduced-motion`. Before adding motion to any world, gate it — wrap the
-  `@keyframes`/`<animate>` in a `@media (prefers-reduced-motion: no-preference)`
-  block — so these converge on the requirement. `departures` is static (no motion
-  to gate), despite the build plan describing it as animated.
-- **Copy:** first person, short sentences, role-specific vocabulary, every number
-  real, no lorem.
+## Motion (optional; add after the static world is approved)
 
-## Process — when a world is built or changed
+Build and approve the static six-panel world first. Motion is the second-order
+difference and is cheap once the panels exist (section 14 of the analysis).
 
-1. **Name the material, mode, and theme(s). Write the uniqueness note** (why this
-   material isn't in the catalogue, why this theme, why this mode, and any SVG
-   fallback reason).
-2. **Sketch the sections and drop any that don't earn their place.** You are not
-   bound to the five beats.
-3. **Build the SVG assets and README markdown from the kit.** One `render<World>`
-   function per asset, fetching real data, escaping with `escapeXml`.
-4. **Write the builder entry** (fields in §Builder entry).
-5. **Self-check:** below.
-6. **Show the user a short summary and ask before finishing.**
+- CSS `@keyframes` inside the SVG only. No SMIL, no JS, no GIF (rule 19).
+- Put `@media (prefers-reduced-motion: reduce){*{animation:none!important}}` in
+  **every** section, animated or not (rule 20).
+- A world listed as `animated: true` must actually move: at least two of its
+  panels carry `@keyframes`, and at least one panel stays still. A world listed
+  as still carries none. `render-redrawn-3.mjs` fails the build when this drifts,
+  so the catalogue flag and the files cannot disagree.
+- 3 to 14 loops per panel, median 4 (rule 21). More than about 15 needs generated
+  keyframes.
+- `steps(1)` for mechanical things (neon, blink, cuts). `ease-in-out infinite`, 3 to
+  14 s, for ambient life (sway, bob, twinkle). Entrances use
+  `cubic-bezier(...) forwards`, 0.25 to 1.4 s, played once (rules 22, 23).
+- Animate chrome, never data: nothing interpolates between values, and if motion is
+  off no information is lost (rule 25).
+- Do not animate the preview asset (rule 28).
+- Never copy motion without the panels. A twitching hero over an empty page is the
+  failure mode of section 14.
+
+## Copy
+
+- 20 to 45 visible words total (rule 8). One line of copy per panel, at most (rule 12).
+- Captions are in the world's voice, never labels: "Every tower is a week of my
+  contributions", not "Contribution graph" (rule 29).
+- No paragraphs in a world (rule 31). Numbers belong in the render, not the copy.
+- Name the world in the footer tagline, not in the body (rule 30).
+
+## Avoid list (anti-slop)
+
+- AI-default palettes: blue-purple, purple-pink, or rainbow gradients; neon or pastel
+  by default. Neon only when the material is neon, with the reason in the note.
+- Glow, glass, and shadows by default. At most one glowing focal element.
+- Emoji in headings or bullets; sparkle, star, rocket, or robot decoration.
+- Fake terminal windows with traffic-light dots, bento grids, identical cards.
+- Invented stats, fake activity feeds, placeholder people (John Doe).
+- Background grids or dot patterns used only to look technical.
+- Uppercase mono labels with wide tracking as the default mood.
+
+## Quality workflow (the part that decides the result)
+
+1. **Hero first, approved by the user.** Build slot 1 alone, render it, and show it.
+   Do not build the other five until the user approves the hero. Panels 2 to 6 inherit
+   its palette, motifs, and caption voice.
+2. **Study real source, not descriptions.** Before drawing, read at least two live
+   reference SVGs as code (commands in section 15 of the analysis, e.g. `neon-city`,
+   `holo-id`, `aqua-tank`). Note their layer order, how data is placed, and how loops
+   are written. Use them as structure examples, not to copy art.
+3. **One panel at a time.** Build, render to PNG, check, then move on.
+4. **You cannot judge your own visuals.** After each panel, render a PNG and ask the
+   user (or a vision-capable reviewer) to look. Give them a short checklist: Does it
+   read as the material? Is it crowded or flat? Does the data look real? Pass their
+   feedback back as text. Do not approve your own panels.
+5. **Automate every check that can be automated.** Write a script that verifies the
+   pre-ship checklist below (section count, widths, `alt`, `v=`, `picture` order,
+   reduced-motion block, canvas width, loop count, no empty alt). Run it before every
+   handoff.
+6. **Finish one world completely before starting another.** Three strong worlds beat
+   thirty weak ones.
+7. **Handoff:** show the checklist results, the uniqueness note, and any panel you are
+   unsure about. Ask before finishing.
+
+## Pre-ship checklist (from section 13 of the analysis)
+
+Composition
+- [ ] 5 to 8 sections, ordered header, about, projects, skills, heatmap, connect, footer
+- [ ] exactly 4 repo cards, 2x2 at 49%, each in `<a>`
+- [ ] heatmap present with streak, best, and year
+- [ ] at least one static panel if the world animates
+
+Information
+- [ ] 20 to 45 visible words
+- [ ] every `alt` names real data; no empty `alt`
+- [ ] every data-carrying param is used (`i`, `r`, `items`, `label`)
+- [ ] at most 3 `<sub>` captions, in the world's voice
+
+Markup
+- [ ] `<picture>` everywhere, light source first, percentage widths from the ladder
+- [ ] `v=` on every URL
+- [ ] one signature `<sub>` at the end
+- [ ] zero badges and zero `<details>`
+
+Motion (if present)
+- [ ] CSS only; reduced-motion guard in every section
+- [ ] 3 to 14 loops per panel; nothing animates between data values
+- [ ] canvas 880 px wide
+
+Fallback
+- [ ] with all images broken, the README still reads as a five-line profile
+
+Design
+- [ ] material is not already in the catalogue; uniqueness note written
+- [ ] palette from the kit ramp; no avoid-list violations
+- [ ] panels have distinct compositions, not one layout recoloured
+- [ ] user approved the hero before panels 2 to 6 were built
 
 ## Builder entry
 
-One record per world, matching the existing shape from the 30:
-
 ```jsonc
 {
-  "id": "draft-table",          // matches the id used in tools/collections/<col>.mjs renderTemplate
+  "id": "draft-table",
   "label": "Drafting Table",
-  "description": "Engineering blueprint: dimensioned hero + title block + section drawings.",
-  "category": "technical",      // technical | creative | recruiter | open-source
-  "pricing": "free",            // free | pro
-  "theme": "midnight",          // one theme id, or an array of two when the world ships light+dark:
-                                  // ["zen", "midnight"] = a light variant then a dark variant
-  "previewAsset": "A-draft-table.webp",   // <col>-<slug>.webp
-  "sections": ["hero", "title-block", "drawings", "rule"],  // the actual sections
-  "uniquenessNote": "Blueprint grid is the material's own surface (a real drawing has one); dark-only because a thermal/ink-blueprint reads dark; static Read mode."
+  "description": "One-line description of the material.",
+  "category": "technical",          // technical | creative | recruiter | open-source
+  "pricing": "free",
+  "theme": "midnight",              // theme id from tokens.mjs
+  "previewAsset": "A-draft-table.webp",
+  "sections": ["header", "about", "projects", "skills", "heatmap", "connect", "footer"],
+  "uniquenessNote": "Why this material is new, why this theme, any one-mode or SVG fallback reason."
 }
 ```
 
-## Self-check (before you show the user)
-
-- [ ] **Uniqueness** — material not already in the 30.
-- [ ] **Mode consistent** — Read or Experience, not both.
-- [ ] **Theme justified** — written in the uniqueness note.
-- [ ] **No avoid-list violations** — the anti-slop list above.
-- [ ] **Real data** — every number came from the profile; nothing invented.
-- [ ] **Alt text on every image** + a text-only fallback.
-- [ ] **Reduced motion** — added for Experience worlds.
-- [ ] **Renders at 1280 and 375 wide, in each theme** the world ships.
-- [ ] **Builder entry** complete and matching the shape above.
-
-## Precedent vs. constraint
-
-Where the 30 set a precedent (section structure, kit helper names, asset naming
-`<col>-<slug>.webp`), reuse it. Where a pattern from the 30 **conflicts** with these
-constraints, follow **the constraints** and note the difference in the uniqueness note.
-
 ## Verification
 
-After changes, `node tools/collections/test-all.mjs` must still pass (60/60 for the
-30), and `npm run typecheck` must be clean. A new world should be added to that test
-with `normal` and `empty` (edge) profiles, throwing on neither.
+After changes, `node tools/collections/test-all.mjs` must pass and
+`npm run typecheck` must be clean. Add a new world to that test with `normal` and
+`empty` profiles; it must throw on neither.
+
+## Where precedent and rules disagree
+
+Where an earlier OpenReadme template conflicts with this skill (for example a world
+with one hero image), follow this skill and note the difference. The contract above
+overrides any earlier instruction to "drop or add sections".

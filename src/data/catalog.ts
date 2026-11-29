@@ -19,7 +19,7 @@ export const pages: Entry[] = [
   { id: "examples-4", kind: "page", label: "Examples", description: "Cards, avatars and themes in use", keywords: "examples gallery cards avatars themes", href: "/examples" },
   { id: "community-5", kind: "page", label: "Community templates", description: "Shared by GitSkins users, ranked by likes", keywords: "community templates creators", href: "/community" },
   { id: "creators-6", kind: "page", label: "Creators", description: "The people who shared them", keywords: "creators community template authors", href: "/creators" },
-  { id: "community-templates-7", kind: "page", label: "Share your template", description: "Get credit, and Pro when people use it", keywords: "share submit readme community template creator credit", href: "/community-templates" },
+  { id: "community-templates-7", kind: "page", label: "Share your template", description: "Get credit when people use it", keywords: "share submit readme community template creator credit", href: "/community-templates" },
   { id: "marketplace-8", kind: "page", label: "Marketplace", description: "Buy and sell portfolio templates", keywords: "marketplace buy sell portfolio templates creator", href: "/marketplace" },
   { id: "readme-studio-tutorial-9", kind: "page", label: "README tutorial", description: "", keywords: "readme studio tutorial guide sections export", href: "/readme-studio-tutorial" },
   { id: "portfolio-tutorial-10", kind: "page", label: "Portfolio tutorial", description: "", keywords: "portfolio tutorial guide publish website", href: "/portfolio-tutorial" },

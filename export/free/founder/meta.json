@@ -1,0 +1,82 @@
+{
+  "slug": "founder",
+  "label": "Founder",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:05:03.124Z",
+  "markdownSource": "template-payload:founder",
+  "markdownBytes": 1473,
+  "codeTabBytes": 1473,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "founder",
+    "label": "Founder",
+    "description": "Vision, product, and proof",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "satan",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/founder.webp?v=3",
+    "sections": [
+      {
+        "id": "founder-header",
+        "type": "header"
+      },
+      {
+        "id": "founder-about",
+        "type": "about"
+      },
+      {
+        "id": "founder-projects",
+        "type": "projects"
+      },
+      {
+        "id": "founder-stats",
+        "type": "stats"
+      },
+      {
+        "id": "founder-connect",
+        "type": "connect"
+      },
+      {
+        "id": "founder-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 10,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14497,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7676,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "satan",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

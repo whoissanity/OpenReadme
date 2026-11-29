@@ -1,0 +1,63 @@
+{
+  "slug": "front-page",
+  "label": "Front Page",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:05:25.396Z",
+  "markdownSource": "template-payload:front-page",
+  "markdownBytes": 1833,
+  "codeTabBytes": 1833,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "front-page",
+    "label": "Front Page",
+    "description": "Your profile as a newspaper front page",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/front-page.webp?v=3",
+    "sections": [
+      {
+        "id": "front-page-masthead",
+        "type": "header"
+      },
+      {
+        "id": "front-page-columns",
+        "type": "projects"
+      },
+      {
+        "id": "front-page-editorial",
+        "type": "about"
+      },
+      {
+        "id": "front-page-forecast",
+        "type": "heatmap"
+      },
+      {
+        "id": "front-page-classifieds",
+        "type": "connect"
+      }
+    ],
+    "saves": 10,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark"
+      }
+    }
+  ]
+}

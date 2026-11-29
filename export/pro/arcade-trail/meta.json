@@ -1,0 +1,141 @@
+{
+  "slug": "arcade-trail",
+  "label": "Arcade Trail",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:29:39.598Z",
+  "markdownSource": "template-payload:showcase-arcade-trail",
+  "markdownBytes": 1279,
+  "codeTabBytes": 723,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "showcase-arcade-trail",
+    "label": "Arcade Trail",
+    "description": "Your year as a space shooter, then a snake trail through your contributions",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "sections": [
+      {
+        "id": "showcase-hero-0",
+        "type": "header"
+      },
+      {
+        "id": "showcase-space-shooter-1",
+        "type": "custom"
+      },
+      {
+        "id": "showcase-projects-2",
+        "type": "projects"
+      },
+      {
+        "id": "showcase-heatmap-3",
+        "type": "heatmap"
+      },
+      {
+        "id": "showcase-social-4",
+        "type": "connect"
+      }
+    ],
+    "saves": 1,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-hero-1",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14767,
+      "alt": "sanity. hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-hero-1"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14803
+    },
+    {
+      "index": 1,
+      "name": "02-heatmap-space-shooter-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&variant=space-shooter&v=showcase-space-shooter-2&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 38267,
+      "alt": "sanity. contribution Space Shooter",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "variant": "space-shooter",
+        "v": "showcase-space-shooter-2",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-heatmap-space-shooter-light.svg",
+      "lightBytes": 38267
+    },
+    {
+      "index": 2,
+      "name": "03-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-projects-3",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9439,
+      "alt": "sanity. projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-projects-3"
+      },
+      "lightName": "03-projects-base-light.svg",
+      "lightBytes": 9472
+    },
+    {
+      "index": 3,
+      "name": "04-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&style=snake&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-heatmap-4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 133732,
+      "alt": "sanity. heatmap visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "snake",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-heatmap-4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-heatmap-base-light.svg",
+      "lightBytes": 133767
+    },
+    {
+      "index": 4,
+      "name": "05-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-social-5",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "sanity. social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-social-5"
+      },
+      "lightName": "05-social-base-light.svg",
+      "lightBytes": 7959
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:10.413Z"
+}

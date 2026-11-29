@@ -1,6 +1,12 @@
 /**
  * Section kit — the five beats as parameterised SVG builders.
  *
+ * Derived from the section/render conventions of the GitSkins README template
+ * system (gitskins.com) reverse-engineered for this project's world builder.
+ * Independent implementation, not a copy of GitSkins source. See
+ * README rules.md (readme rules.md) for the measured conventions.
+ * SPDX-License-Identifier: MIT
+ *
  *   beatHero  → opening statement (name, role, tagline, avatar)
  *   beatRule  → a thin separator with label
  *   beatPanel → a bordered card (selected project / skills / detail)

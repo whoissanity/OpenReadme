@@ -20,6 +20,11 @@
  * they are printed-technical-document typography — a runbook and an incident
  * postmortem genuinely render this way in-house. This is on-material, so the
  * uppercase-mono styling is allowed; the note records why, per antislop.
+ *
+ * Derived work: the section kit and this world collection were reverse-engineered
+ * from the template source served by www.gitskins.com (captured 2026-11-26,
+ * docs/research/gitskins). This is a clean-room re-implementation of the visual
+ * *grammar* only; no GitSkins code is copied. SPDX-License-Identifier: MIT
  */
 import { tokensFor } from "../section-kit/tokens.mjs";
 import { escapeXml } from "../section-kit/helpers.mjs";
@@ -42,7 +47,7 @@ export function diffLine(x, y, width, sign, text, colors) {
   const glyph = sign === 1 ? "+" : sign === -1 ? "-" : " ";
   return (
     `<rect x="${x}" y="${y}" width="${width}" height="18" fill="${bg}"/>` +
-    `<text x="${x + 8}" y="${y + 13}" font-family="${MONO}" font-size="11" fill="${fg}">${glyph}${escapeXml(text)}</text>`
+    `<text x="${x + 8}" y="${y + 13}" font-family="${MONO}" font-size="13" fill="${fg}">${glyph}${escapeXml(text)}</text>`
   );
 }
 
@@ -57,14 +62,14 @@ export function gitNode(cx, cy, colors, tag = "") {
   return (
     `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${colors.accent}"/>` +
     (tag
-      ? `<text x="${cx + 8}" y="${cy + 4}" font-family="${MONO}" font-size="9" fill="${colors.muted}">${escapeXml(tag)}</text>`
+      ? `<text x="${cx + 8}" y="${cy + 4}" font-family="${MONO}" font-size="11" fill="${colors.muted}">${escapeXml(tag)}</text>`
       : "")
   );
 }
 
 /** A commit column header (branch label). */
 export function gitBranch(x, y, label, colors) {
-  return `<text x="${x}" y="${y}" font-family="${MONO}" font-size="10" fill="${colors.accent}" font-weight="600">${escapeXml(label)}</text>`;
+  return `<text x="${x}" y="${y}" font-family="${MONO}" font-size="12" fill="${colors.accent}" font-weight="600">${escapeXml(label)}</text>`;
 }
 
 /** ERD table card: header + a set of column rows. */
@@ -75,15 +80,15 @@ export function erdTable(x, y, width, title, columns, colors) {
   const lines = [
     `<rect x="${x}" y="${y}" width="${width}" height="${h}" rx="6" fill="${colors.panel}" stroke="${colors.border}"/>`,
     `<rect x="${x}" y="${y}" width="${width}" height="${headH}" rx="6" fill="${accentHex(colors, 0.15)}"/>`,
-    `<text x="${x + 10}" y="${y + 15}" font-family="${MONO}" font-size="11" font-weight="600" fill="${colors.ink}">${escapeXml(title)}</text>`,
+    `<text x="${x + 10}" y="${y + 15}" font-family="${MONO}" font-size="13" font-weight="600" fill="${colors.ink}">${escapeXml(title)}</text>`,
   ];
   columns.forEach((col, i) => {
     const cy = y + headH + i * rowH + 12;
     // PK/FK key markers (dead helper — kept only to avoid stray emoji; see tableCard)
     const key = col.pk ? "PK " : col.fk ? "⇢ " : "";
     lines.push(
-      `<text x="${x + 10}" y="${cy}" font-family="${MONO}" font-size="10" fill="${col.pk || col.fk ? colors.accent : colors.muted}">${escapeXml(key + " " + col.name)}</text>` +
-        `<text x="${x + width - 8}" y="${cy}" font-family="${MONO}" font-size="10" fill="${colors.muted}" text-anchor="end">${escapeXml(col.type)}</text>`,
+      `<text x="${x + 10}" y="${cy}" font-family="${MONO}" font-size="12" fill="${col.pk || col.fk ? colors.accent : colors.muted}">${escapeXml(key + " " + col.name)}</text>` +
+        `<text x="${x + width - 8}" y="${cy}" font-family="${MONO}" font-size="12" fill="${colors.muted}" text-anchor="end">${escapeXml(col.type)}</text>`,
     );
   });
   lines.push(`</svg>`);
@@ -100,8 +105,8 @@ export function renderPullRequest(profile, theme = "github-dark") {
   rows.push(`<rect x="${pad}" y="40" width="${inside}" height="64" rx="10" fill="${c.panel}" stroke="${c.border}"/>`);
   rows.push(`<circle cx="${pad + 32}" cy="72" r="10" fill="${c.panel}" stroke="${c.accent}"/>` +
     `<text x="${pad + 32}" y="76" font-family="${SANS}" font-size="13" text-anchor="middle" fill="${c.accent}">${escapeXml((profile?.name?.[0] ?? "A"))}</text>`);
-  rows.push(`<text x="${pad + 56}" y="68" font-family="${SANS}" font-size="20" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "Your"} — public &#39;career&#39; PR`)}</text>` +
-    `<text x="${pad + 56}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">+${profile?.totalRepos ?? 0} added · −0 removed · ${profile?.followers ?? 0} watching</text>`);
+  rows.push(`<text x="${pad + 56}" y="68" font-family="${SANS}" font-size="20" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "Your")}</text>` +
+    `<text x="${pad + 56}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">public career PR · +${profile?.totalRepos ?? 0} added · ${profile?.followers ?? 0} watching</text>`);
   rows.push(`<rect x="${pad}" y="118" width="${inside}" height="3" fill="${c.border}"/>`);
   rows.push(`<rect x="${pad}" y="118" width="120" height="3" fill="${c.accent}"/>`);
   const repos = profile?.pinnedRepos ?? [];
@@ -128,7 +133,7 @@ export function renderRunbook(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
   const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${pad}" y="60" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`SYSTEM: ${profile?.name ?? "your"}/repos`)}</text>`);
+  rows.push(`<text x="${pad}" y="60" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "your"}/repos`)}</text>`);
   rows.push(`<text x="${pad}" y="86" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`on-call document · ${profile?.totalRepos ?? 0} repos · ${profile?.followers ?? 0} followers · page-me budget: n/a`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
   const steps = [
@@ -163,7 +168,7 @@ export function renderSchema(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56;
   const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`schema: ${profile?.name ?? "you"}`)}</text>`);
+  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "you")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalRepos ?? 0} relations · ${profile?.totalContributions ?? 0} tuples`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
   const tables = [
@@ -191,14 +196,14 @@ function keyGlyph(x, y, scale, color) {
 function tableCard(x, y, width, title, columns, c) {
   const headH = 24, rowH = 20, h = headH + columns.length * rowH;
   let s = `<rect x="${x}" y="${y}" width="${width}" height="${h}" rx="7" fill="${c.panel}" stroke="${c.border}"/>`;
-  s += `<text x="${x + 12}" y="${y + 16}" font-family="${MONO}" font-size="11" font-weight="600" fill="${c.accent}">${escapeXml(title)}</text>`;
+  s += `<text x="${x + 12}" y="${y + 16}" font-family="${MONO}" font-size="13" font-weight="600" fill="${c.accent}">${escapeXml(title)}</text>`;
   columns.forEach((col, i) => {
     const cy = y + headH + i * rowH + 15;
     const marker = col.pk ? keyGlyph(x + 12, cy, 1, c.accent) : "";
     const fkMark = col.fk ? "⇢ " : "";
     const label = escapeXml(fkMark + col.n);
-    s += marker + `<text x="${x + 12 + (col.pk ? 8 : 0)}" y="${cy}" font-family="${MONO}" font-size="10" fill="${col.pk || col.fk ? c.accent : c.muted}">${label}</text>`;
-    s += `<text x="${x + width - 10}" y="${cy}" font-family="${MONO}" font-size="10" fill="${c.muted}" text-anchor="end">${escapeXml(col.t)}</text>`;
+    s += marker + `<text x="${x + 12 + (col.pk ? 8 : 0)}" y="${cy}" font-family="${MONO}" font-size="12" fill="${col.pk || col.fk ? c.accent : c.muted}">${label}</text>`;
+    s += `<text x="${x + width - 10}" y="${cy}" font-family="${MONO}" font-size="12" fill="${c.muted}" text-anchor="end">${escapeXml(col.t)}</text>`;
   });
   return s;
 }
@@ -210,7 +215,7 @@ export function renderBranching(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56;
   const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`git graph — ${profile?.name ?? "you"}`)}</text>`);
+  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "you")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} commits · ${(profile?.languages ?? []).map((l) => l.name).join(" · ")}`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
   rows.push(gitBranch(pad + 24, 126, "main", c));
@@ -237,7 +242,7 @@ export function renderPostmortem(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
   const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`POSTMORTEM — ${profile?.name ?? "your career"}`)}</text>`);
+  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "your career")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`severity: household-name FOSS · witness: ${profile?.followers ?? 0} stargazers`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
   const events = [

@@ -1,0 +1,473 @@
+{
+  "slug": "community-creative-dev-rt3x",
+  "label": "creative dev",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:08:38.746Z",
+  "markdownSource": "template-payload:community-creative-dev-rt3x",
+  "markdownBytes": 7578,
+  "codeTabBytes": 7578,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-creative-dev-rt3x",
+    "label": "creative dev",
+    "description": "Creative Full-Stack Engineer blending design, AI, and technology to create intelligent, human-like interfaces. 🧠 Passionate about next-gen UI, AI tools, and 3D",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/creative-dev-rt3x/1795932045207-card.webp",
+    "sections": [
+      {
+        "id": "community-creative-dev-rt3x-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-creative-dev-rt3x-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 106,
+    "likes": 22
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-developer-gif-base-dark.gif",
+      "src": "https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 94361,
+      "alt": "",
+      "params": {}
+    },
+    {
+      "index": 1,
+      "name": "02-42b4229a9ec3145edaa895b2415dd720-gif-base-dark.gif",
+      "src": "https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif",
+      "status": 200,
+      "contentType": "image/gif",
+      "bytes": 193663,
+      "alt": "Banner",
+      "params": {}
+    },
+    {
+      "index": 2,
+      "name": "03-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "whoissanity's GitHub Stats",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-image-3-base-dark.svg",
+      "src": "https://streak-stats.demolab.com/?user=whoissanity&theme=nightowl&hide_border=true&cache_seconds=86400",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7038,
+      "alt": "whoissanity's GitHub Streak",
+      "params": {
+        "user": "whoissanity",
+        "theme": "nightowl",
+        "hide_border": "true",
+        "cache_seconds": "86400"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "Top Languages",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "sanity.'s GitHub Trophies",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "whoissanity's Activity Graph",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-javascript-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1144,
+      "alt": "JavaScript",
+      "params": {}
+    },
+    {
+      "index": 8,
+      "name": "09-typescript-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 943,
+      "alt": "TypeScript",
+      "params": {}
+    },
+    {
+      "index": 9,
+      "name": "10-python-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2300,
+      "alt": "Python",
+      "params": {}
+    },
+    {
+      "index": 10,
+      "name": "11-java-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1540,
+      "alt": "Java",
+      "params": {}
+    },
+    {
+      "index": 11,
+      "name": "12-cplusplus-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1143,
+      "alt": "C++",
+      "params": {}
+    },
+    {
+      "index": 12,
+      "name": "13-php-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 4624,
+      "alt": "PHP",
+      "params": {}
+    },
+    {
+      "index": 13,
+      "name": "14-react-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2387,
+      "alt": "React",
+      "params": {}
+    },
+    {
+      "index": 14,
+      "name": "15-nextjs-2-svg-base-dark.svg",
+      "src": "https://cdn.worldvectorlogo.com/logos/nextjs-2.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1259,
+      "alt": "Next.js",
+      "params": {}
+    },
+    {
+      "index": 15,
+      "name": "16-html5-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 607,
+      "alt": "HTML5",
+      "params": {}
+    },
+    {
+      "index": 16,
+      "name": "17-css3-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 778,
+      "alt": "CSS3",
+      "params": {}
+    },
+    {
+      "index": 17,
+      "name": "18-tailwindcss-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 676,
+      "alt": "Tailwind CSS",
+      "params": {}
+    },
+    {
+      "index": 18,
+      "name": "19-bootstrap-plain-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 966,
+      "alt": "Bootstrap",
+      "params": {}
+    },
+    {
+      "index": 19,
+      "name": "20-nodejs-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1806,
+      "alt": "Node.js",
+      "params": {}
+    },
+    {
+      "index": 20,
+      "name": "21-express-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 914,
+      "alt": "Express.js",
+      "params": {}
+    },
+    {
+      "index": 21,
+      "name": "22-mysql-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 2765,
+      "alt": "MySQL",
+      "params": {}
+    },
+    {
+      "index": 22,
+      "name": "23-postgresql-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 9178,
+      "alt": "PostgreSQL",
+      "params": {}
+    },
+    {
+      "index": 23,
+      "name": "24-mongodb-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 5611,
+      "alt": "MongoDB",
+      "params": {}
+    },
+    {
+      "index": 24,
+      "name": "25-redis-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1728,
+      "alt": "Redis",
+      "params": {}
+    },
+    {
+      "index": 25,
+      "name": "26-sqlite-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1354,
+      "alt": "SQLite",
+      "params": {}
+    },
+    {
+      "index": 26,
+      "name": "27-docker-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 4452,
+      "alt": "Docker",
+      "params": {}
+    },
+    {
+      "index": 27,
+      "name": "28-kubernetes-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3407,
+      "alt": "Kubernetes",
+      "params": {}
+    },
+    {
+      "index": 28,
+      "name": "29-amazon-aws-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 495,
+      "alt": "AWS",
+      "params": {}
+    },
+    {
+      "index": 29,
+      "name": "30-google-cloud-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1012,
+      "alt": "Google Cloud",
+      "params": {}
+    },
+    {
+      "index": 30,
+      "name": "31-microsoft-azure-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 233,
+      "alt": "Azure",
+      "params": {}
+    },
+    {
+      "index": 31,
+      "name": "32-jenkins-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 13177,
+      "alt": "Jenkins",
+      "params": {}
+    },
+    {
+      "index": 32,
+      "name": "33-git-scm-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 643,
+      "alt": "Git",
+      "params": {}
+    },
+    {
+      "index": 33,
+      "name": "34-visualstudio-code-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 251,
+      "alt": "VS Code",
+      "params": {}
+    },
+    {
+      "index": 34,
+      "name": "35-figma-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/figma/figma-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 549,
+      "alt": "Figma",
+      "params": {}
+    },
+    {
+      "index": 35,
+      "name": "36-getpostman-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 4720,
+      "alt": "Postman",
+      "params": {}
+    },
+    {
+      "index": 36,
+      "name": "37-webpack-original-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 502,
+      "alt": "Webpack",
+      "params": {}
+    },
+    {
+      "index": 37,
+      "name": "38-vitejsdev-icon-svg-base-dark.svg",
+      "src": "https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3328,
+      "alt": "Vite",
+      "params": {}
+    },
+    {
+      "index": 38,
+      "name": "39-linkedin-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 913,
+      "alt": "LinkedIN",
+      "params": {}
+    },
+    {
+      "index": 39,
+      "name": "40-gmail-svg-base-dark.svg",
+      "src": "https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 3424,
+      "alt": "Gmail",
+      "params": {}
+    },
+    {
+      "index": 40,
+      "name": "41-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "github-snake",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    }
+  ]
+}

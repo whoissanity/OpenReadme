@@ -1,0 +1,179 @@
+{
+  "slug": "space-shooter",
+  "label": "Space Shooter",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:29:27.871Z",
+  "markdownSource": "template-payload:space-shooter",
+  "markdownBytes": 1846,
+  "codeTabBytes": 778,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "space-shooter",
+    "label": "Space Shooter",
+    "description": "Terminal telemetry + contribution jet",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": true,
+    "previewAsset": "/template-previews/space-shooter.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about-widget",
+        "type": "about"
+      },
+      {
+        "id": "skills-widget",
+        "type": "skills"
+      },
+      {
+        "id": "stats-widget",
+        "type": "stats"
+      },
+      {
+        "id": "projects-widget",
+        "type": "projects"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect-widget",
+        "type": "connect"
+      }
+    ],
+    "saves": 17,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-space-shooter-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=space-shooter&v=space-hero-5&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14781,
+      "alt": "whoissanity animated terminal profile",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "space-shooter",
+        "v": "space-hero-5",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-space-shooter-light.svg",
+      "lightBytes": 14781
+    },
+    {
+      "index": 1,
+      "name": "02-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/about?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 8466,
+      "alt": "whoissanity about visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      },
+      "lightName": "02-about-base-light.svg",
+      "lightBytes": 8499
+    },
+    {
+      "index": 2,
+      "name": "03-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "whoissanity stack visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      },
+      "lightName": "03-stack-base-light.svg",
+      "lightBytes": 10960
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      },
+      "lightName": "04-stats-base-light.svg",
+      "lightBytes": 10901
+    },
+    {
+      "index": 4,
+      "name": "05-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9439,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      },
+      "lightName": "05-projects-base-light.svg",
+      "lightBytes": 9472
+    },
+    {
+      "index": 5,
+      "name": "06-heatmap-space-shooter-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&variant=space-shooter&v=space-jet-original-2&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 38267,
+      "alt": "whoissanity animated contribution jet",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "variant": "space-shooter",
+        "v": "space-jet-original-2",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-heatmap-space-shooter-light.svg",
+      "lightBytes": 38267
+    },
+    {
+      "index": 6,
+      "name": "07-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      },
+      "lightName": "07-social-base-light.svg",
+      "lightBytes": 7959
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:53.823Z"
+}

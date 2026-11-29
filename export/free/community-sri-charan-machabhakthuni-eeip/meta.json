@@ -1,0 +1,138 @@
+{
+  "slug": "community-sri-charan-machabhakthuni-eeip",
+  "label": "Sri Charan Machabhakthuni",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:12:11.226Z",
+  "markdownSource": "template-payload:community-sri-charan-machabhakthuni-eeip",
+  "markdownBytes": 2818,
+  "codeTabBytes": 2818,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-sri-charan-machabhakthuni-eeip",
+    "label": "Sri Charan Machabhakthuni",
+    "description": "A clean developer portfolio",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/sri-charan-machabhakthuni-eeip/1795626049441-card.webp",
+    "sections": [
+      {
+        "id": "community-sri-charan-machabhakthuni-eeip-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-sri-charan-machabhakthuni-eeip-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 10,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=python,js,c",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 4020,
+      "alt": "",
+      "params": {
+        "i": "python,js,c"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=fastapi,nodejs,express",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 6141,
+      "alt": "",
+      "params": {
+        "i": "fastapi,nodejs,express"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 10675,
+      "alt": "",
+      "params": {
+        "i": "postgres,mysql,mongodb,supabase"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 14314,
+      "alt": "",
+      "params": {
+        "i": "git,github,docker,aws,vercel,vscode"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=linkedin",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 1538,
+      "alt": "",
+      "params": {
+        "i": "linkedin"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=gmail",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 990,
+      "alt": "",
+      "params": {
+        "i": "gmail"
+      }
+    }
+  ]
+}

@@ -1,16 +1,10 @@
 import { useMemo, useState } from "react";
-import {
-  firstFreeTemplate,
-  themeInfo,
-  type ReadmeTemplate,
-  type SampleProfile,
-} from "../data/readmeBuilder";
+import { themeInfo, type ReadmeTemplate, type SampleProfile } from "../data/readmeBuilder";
 import { renderReadme } from "../lib/markdown";
 
 type Props = {
   template: ReadmeTemplate;
   related: ReadmeTemplate[];
-  templates: ReadmeTemplate[];
   profile: SampleProfile;
   username: string;
   saved: boolean;
@@ -47,7 +41,6 @@ const REPO_MARK = (
 export default function PreviewPanel({
   template,
   related,
-  templates,
   profile,
   username,
   saved,
@@ -57,7 +50,6 @@ export default function PreviewPanel({
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const html = useMemo(() => renderReadme(template.markdown), [template.markdown]);
   const theme = themeInfo(template.theme);
-  const free = firstFreeTemplate(templates);
 
   return (
     <section className="_previewPanel_81oiv_109" aria-labelledby="live-preview-title">
@@ -81,22 +73,8 @@ export default function PreviewPanel({
           <p className="_templateAuthor_81oiv_114">
             <a href={`/templates/${template.id}`}>Template details</a>
           </p>
-          {free && free.id !== template.id ? (
-            <p className="_templateAuthor_81oiv_114">
-              Want a free one?{" "}
-              <button
-                type="button"
-                className="_inlineLink_81oiv_372"
-                onClick={() => onSelect(free.id)}
-              >
-                {free.label} →
-              </button>
-            </p>
-          ) : null}
         </div>
-        <span className="_previewMeta_81oiv_117">
-          {template.pricing === "paid" ? "Pro" : "Free"} · Sample profile
-        </span>
+        <span className="_previewMeta_81oiv_117">{template.pricing === "paid" ? "Pro" : "Free"} · Sample profile</span>
       </div>
 
       <div className="_actionBar_81oiv_176">
@@ -179,7 +157,6 @@ export default function PreviewPanel({
             <button key={item.id} type="button" onClick={() => onSelect(item.id)}>
               <i aria-hidden="true" style={{ background: themeInfo(item.theme).hex }} />
               <b>{item.label}</b>
-              <small>{item.pricing === "paid" ? "Pro" : "Free"}</small>
             </button>
           ))}
         </div>

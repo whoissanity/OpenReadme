@@ -1,0 +1,229 @@
+{
+  "slug": "community-devops-remix-s4kg",
+  "label": "DevOps Remix",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:12:33.886Z",
+  "markdownSource": "template-payload:community-devops-remix-7hq3",
+  "markdownBytes": 2749,
+  "codeTabBytes": 2749,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-devops-remix-7hq3",
+    "label": "DevOps Remix",
+    "description": "My profile for engineering.",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/devops-remix-7hq3/1795892446479-card.webp",
+    "sections": [
+      {
+        "id": "community-devops-remix-7hq3-header",
+        "type": "header"
+      },
+      {
+        "id": "community-devops-remix-7hq3-about",
+        "type": "about"
+      },
+      {
+        "id": "community-devops-remix-7hq3-projects",
+        "type": "projects"
+      },
+      {
+        "id": "community-devops-remix-7hq3-heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "community-devops-remix-7hq3-stats",
+        "type": "stats"
+      },
+      {
+        "id": "community-devops-remix-7hq3-skills",
+        "type": "skills"
+      },
+      {
+        "id": "community-devops-remix-7hq3-connect",
+        "type": "connect"
+      },
+      {
+        "id": "community-devops-remix-7hq3-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 0,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14767,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9439,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "whoissanity contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "whoissanity stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-python-3776ab-base-dark.svg",
+      "src": "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1854,
+      "alt": "Python",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "python",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-html5-e34f26-base-dark.svg",
+      "src": "https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 980,
+      "alt": "HTML",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "html5",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-typescript-007acc-base-dark.svg",
+      "src": "https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2280,
+      "alt": "TypeScript",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "typescript",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-javascript-f7df1e-base-dark.svg",
+      "src": "https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1864,
+      "alt": "JavaScript",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "javascript",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 8,
+      "name": "09-shell-4eaa25-base-dark.svg",
+      "src": "https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 3252,
+      "alt": "Shell",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gnubash",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 9,
+      "name": "10-css3-1572b6-base-dark.svg",
+      "src": "https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 433,
+      "alt": "CSS",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "css3",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 10,
+      "name": "11-c-00599c-base-dark.svg",
+      "src": "https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1554,
+      "alt": "C++",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "cplusplus",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 11,
+      "name": "12-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

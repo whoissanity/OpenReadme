@@ -44,8 +44,8 @@ export default function ReadmeBuilder() {
   const [saved, setSaved] = useState<Set<string>>(loadSaved);
   const [liked, setLiked] = useState<Set<string>>(new Set());
   const [likes, setLikes] = useState<Record<string, number>>({});
-  // The page opens on "Signature profile", the template the live builder lands on.
-  const [selectedId, setSelectedId] = useState<string>("neon-circuit");
+  // The page opens on the first card in the grid, so the preview matches what you see.
+  const [selectedId, setSelectedId] = useState<string>("foil-pass");
 
   useEffect(() => {
     try {
@@ -240,7 +240,6 @@ export default function ReadmeBuilder() {
             <PreviewPanel
               template={selected}
               related={related}
-              templates={templates}
               profile={sampleProfile}
               username={sampleUsername}
               saved={saved.has(selected.id)}
@@ -259,8 +258,8 @@ export default function ReadmeBuilder() {
             </h2>
             <p className="_lede_1ma6o_10">
               README Studio turns a GitHub username into a finished profile README. Choose from
-              free and Pro GitHub profile README templates, see each one with your own repositories
-              and stats, then publish it to your profile or copy the Markdown.
+              108 GitHub profile README templates, free and Pro, see each one with your own
+              repositories and stats, then publish it to your profile or copy the Markdown.
             </p>
           </section>
           <section className="_block_1ma6o_24" aria-labelledby="studio-how">
@@ -296,9 +295,9 @@ export default function ReadmeBuilder() {
               <details className="mk-card">
                 <summary>Is this GitHub profile README generator free?</summary>
                 <p>
-                  Yes. Free templates can be previewed, copied and published at no cost. Pro
-                  templates and Pro visuals need GitSkins Pro or a one-time README export, and you
-                  can preview every one with your own profile first.
+                  Yes, for the free templates. Free templates can be previewed, copied and
+                  published at no cost. Pro templates need a ReadmeSkins Pro plan or a one-time
+                  README export, and every template can be previewed with your own profile first.
                 </p>
               </details>
               <details className="mk-card">

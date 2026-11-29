@@ -1,0 +1,187 @@
+{
+  "slug": "showcase",
+  "label": "Showcase",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:20:40.806Z",
+  "markdownSource": "template-payload:showcase",
+  "markdownBytes": 4901,
+  "codeTabBytes": 684,
+  "notes": [
+    "no download event"
+  ],
+  "template": {
+    "id": "showcase",
+    "label": "Showcase",
+    "description": "The full profile, one click",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "aurora",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/showcase.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "highlights",
+        "type": "highlights"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 16,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14542,
+      "alt": "sanity. — profile",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14578
+    },
+    {
+      "index": 1,
+      "name": "02-portrait-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/portrait?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&color=1&v=showcase-portrait-1&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 136022,
+      "alt": "sanity. animated colored ASCII portrait",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "color": "1",
+        "v": "showcase-portrait-1",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-portrait-base-light.svg",
+      "lightBytes": 136022
+    },
+    {
+      "index": 2,
+      "name": "03-highlights-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/highlights?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&items=Python%3A%3A7%20public%20repositories%7CEkta-Search%3A%3ASearch%20Bangladesh%20PC%20parts%20across%208%20retailers%20%7CImpact%3A%3A3%20stars%20%C2%B7%2017%20active%20days&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 8919,
+      "alt": "Highlights",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "items": "Python::7 public repositories|Ekta-Search::Search Bangladesh PC parts across 8 retailers |Impact::3 stars · 17 active days",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-highlights-base-light.svg",
+      "lightBytes": 8934
+    },
+    {
+      "index": 3,
+      "name": "04-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9229,
+      "alt": "Featured projects",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-projects-base-light.svg",
+      "lightBytes": 9262
+    },
+    {
+      "index": 4,
+      "name": "05-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10694,
+      "alt": "3 stars across 7 repositories",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-stats-base-light.svg",
+      "lightBytes": 10691
+    },
+    {
+      "index": 5,
+      "name": "06-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10717,
+      "alt": "Language stack",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-stack-base-light.svg",
+      "lightBytes": 10750
+    },
+    {
+      "index": 6,
+      "name": "07-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 213615,
+      "alt": "91 contributions in the last year",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "07-heatmap-base-light.svg",
+      "lightBytes": 213648
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:34.321Z"
+}

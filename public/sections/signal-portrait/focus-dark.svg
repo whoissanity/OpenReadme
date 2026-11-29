@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Anthony Fu&apos;s current focus: vitest TypeScript, updated 2026-11-25; slidev TypeScript, updated 2026-11-05; unocss TypeScript, updated 2026-11-25">
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="999" height="489" fill="#090e18" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#373d43"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#8b949e">CURRENT FOCUS</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">What I am building now</text><line x1="36" y1="112" x2="964" y2="112" stroke="#373d43" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#8b949e">github.com/antfu</text>
+<text x="44" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" fill="#58a6ff">01</text>
+<line x1="44" y1="202" x2="334" y2="202" stroke="#373d43"/>
+<text x="44" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">vitest</text>
+<text x="44" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">TypeScript · updated 2026-11-25</text>
+<text x="352" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" fill="#58a6ff">02</text>
+<line x1="352" y1="202" x2="642" y2="202" stroke="#373d43"/>
+<text x="352" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">slidev</text>
+<text x="352" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">TypeScript · updated 2026-11-05</text>
+<text x="660" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" fill="#58a6ff">03</text>
+<line x1="660" y1="202" x2="950" y2="202" stroke="#373d43"/>
+<text x="660" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">unocss</text>
+<text x="660" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">TypeScript · updated 2026-11-25</text>
+</svg>

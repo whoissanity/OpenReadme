@@ -1,0 +1,145 @@
+{
+  "slug": "snake-trail",
+  "label": "Snake Trail",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:30:53.384Z",
+  "markdownSource": "template-payload:showcase-kentcdodds",
+  "markdownBytes": 1354,
+  "codeTabBytes": 755,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "showcase-kentcdodds",
+    "label": "Snake Trail",
+    "description": "Community proof with an animated contribution trail",
+    "pricing": "paid",
+    "category": "open-source",
+    "theme": "matrix",
+    "previewMode": "section-stack",
+    "animated": false,
+    "sections": [
+      {
+        "id": "showcase-hero-0",
+        "type": "header"
+      },
+      {
+        "id": "showcase-projects-1",
+        "type": "projects"
+      },
+      {
+        "id": "showcase-heatmap-2",
+        "type": "heatmap"
+      },
+      {
+        "id": "showcase-stats-3",
+        "type": "stats"
+      },
+      {
+        "id": "showcase-social-4",
+        "type": "connect"
+      }
+    ],
+    "saves": 10,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-hero-1&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14542,
+      "alt": "sanity. hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-hero-1",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14578
+    },
+    {
+      "index": 1,
+      "name": "02-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-projects-2&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9229,
+      "alt": "sanity. projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-projects-2",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-projects-base-light.svg",
+      "lightBytes": 9262
+    },
+    {
+      "index": 2,
+      "name": "03-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=matrix&style=snake&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-heatmap-3&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 133512,
+      "alt": "sanity. heatmap visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "style": "snake",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-heatmap-3",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-heatmap-base-light.svg",
+      "lightBytes": 133547
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-stats-4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10694,
+      "alt": "sanity. stats visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-stats-4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-stats-base-light.svg",
+      "lightBytes": 10691
+    },
+    {
+      "index": 4,
+      "name": "05-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=matrix&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=showcase-social-5&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7719,
+      "alt": "sanity. social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "matrix",
+        "style": "aura",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "showcase-social-5",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-social-base-light.svg",
+      "lightBytes": 7744
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:51.854Z"
+}

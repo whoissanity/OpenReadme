@@ -1,0 +1,219 @@
+{
+  "slug": "cinematic",
+  "label": "Cinematic",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:24:45.181Z",
+  "markdownSource": "template-payload:aura",
+  "markdownBytes": 7277,
+  "codeTabBytes": 1123,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "aura",
+    "label": "Cinematic",
+    "description": "Animated widgets, full motion",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "aurora",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/cinematic.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "highlights",
+        "type": "highlights"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 28,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&label=sanity.&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14542,
+      "alt": "sanity. cinematic profile scene",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "label": "sanity.",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-hero-base-light.svg",
+      "lightBytes": 14578
+    },
+    {
+      "index": 1,
+      "name": "02-wordmark-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/wordmark?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&label=sanity.&v=cinematic-hero-wordmark-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 62798,
+      "alt": "sanity. animated ASCII name",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "label": "sanity.",
+        "v": "cinematic-hero-wordmark-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-wordmark-base-light.svg",
+      "lightBytes": 62798
+    },
+    {
+      "index": 2,
+      "name": "03-highlights-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/highlights?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&items=Python%3A%3ACurrent%20focus%7CHTML%3A%3AIn%20the%20active%20build%20queue%7CTypeScript%3A%3AIn%20the%20active%20build%20queue&v=cinematic-highlights-2&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 8759,
+      "alt": "sanity. cinematic highlights",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "items": "Python::Current focus|HTML::In the active build queue|TypeScript::In the active build queue",
+        "v": "cinematic-highlights-2",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-highlights-base-light.svg",
+      "lightBytes": 8774
+    },
+    {
+      "index": 3,
+      "name": "04-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=cinematic-stack-2&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10717,
+      "alt": "sanity. animated technology stack",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "cinematic-stack-2",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-stack-base-light.svg",
+      "lightBytes": 10750
+    },
+    {
+      "index": 4,
+      "name": "05-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&v=cinematic-projects-2&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9241,
+      "alt": "sanity. cinematic project reel",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "v": "cinematic-projects-2",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-projects-base-light.svg",
+      "lightBytes": 9274
+    },
+    {
+      "index": 5,
+      "name": "06-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=snake&v=cinematic-snake-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 133512,
+      "alt": "sanity. contribution snake",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "snake",
+        "v": "cinematic-snake-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-heatmap-base-light.svg",
+      "lightBytes": 133547
+    },
+    {
+      "index": 6,
+      "name": "07-chess-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/chess?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=cinematic-chess-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 26946,
+      "alt": "sanity. animated chess replay",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "cinematic-chess-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "07-chess-base-light.svg",
+      "lightBytes": 26988
+    },
+    {
+      "index": 7,
+      "name": "08-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=cinematic-social-2&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7719,
+      "alt": "sanity. contact links",
+      "params": {
+        "username": "whoissanity",
+        "theme": "aurora",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "cinematic-social-2",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "08-social-base-light.svg",
+      "lightBytes": 7744
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:14.959Z"
+}

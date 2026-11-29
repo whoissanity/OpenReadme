@@ -1,0 +1,144 @@
+{
+  "slug": "retro-tv",
+  "label": "Retro TV",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:27:27.726Z",
+  "markdownSource": "template-payload:retro-tv",
+  "markdownBytes": 2445,
+  "codeTabBytes": 829,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "retro-tv",
+    "label": "Retro TV",
+    "description": "Four channels of your real GitHub data on a wooden TV",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/retro-tv.webp?v=3",
+    "sections": [
+      {
+        "id": "tv-main",
+        "type": "header"
+      },
+      {
+        "id": "tv-about",
+        "type": "about"
+      },
+      {
+        "id": "tv-projects",
+        "type": "projects"
+      },
+      {
+        "id": "tv-stack",
+        "type": "skills"
+      },
+      {
+        "id": "tv-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "tv-connect",
+        "type": "connect"
+      },
+      {
+        "id": "tv-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 9,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-tv-set-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tv-set?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 103645,
+      "alt": "sanity.'s GitHub on a retro TV",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-tv-set-base-light.svg",
+      "lightBytes": 103645
+    },
+    {
+      "index": 1,
+      "name": "02-tv-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tv-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 54739,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-tv-about-base-light.svg",
+      "lightBytes": 54739
+    },
+    {
+      "index": 2,
+      "name": "03-tv-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tv-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 12729,
+      "alt": "sanity.'s projects by stars",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-tv-list-base-light.svg",
+      "lightBytes": 12729
+    },
+    {
+      "index": 3,
+      "name": "04-tv-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tv-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 23298,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-tv-stack-base-light.svg",
+      "lightBytes": 23298
+    },
+    {
+      "index": 4,
+      "name": "05-tv-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tv-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 31422,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-tv-log-base-light.svg",
+      "lightBytes": 31422
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:33.458Z"
+}

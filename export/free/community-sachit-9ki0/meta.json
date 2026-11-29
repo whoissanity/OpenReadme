@@ -1,0 +1,444 @@
+{
+  "slug": "community-sachit-9ki0",
+  "label": "Sachit",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:11:27.456Z",
+  "markdownSource": "template-payload:community-sachit-9ki0",
+  "markdownBytes": 4884,
+  "codeTabBytes": 4884,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-sachit-9ki0",
+    "label": "Sachit",
+    "description": "clam and clean intro profile",
+    "pricing": "free",
+    "category": "open-source",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/sachit-9ki0/1795849245554-card.webp",
+    "sections": [
+      {
+        "id": "community-sachit-9ki0-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-sachit-9ki0-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 14,
+    "likes": 2
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-f0-9f-8c-90-portfolio-sachit-portfolio-vercel-app-1a1917-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-sachit--portfolio.vercel.app-1a1917?style=for-the-badge&logo=vercel&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 955,
+      "alt": "Portfolio",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "vercel",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-f0-9f-92-bc-linkedin-sachit1751-0a66c2-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 632,
+      "alt": "LinkedIn",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "linkedin",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-e2-9c-89-ef-b8-8f-email-sachit1751-gmail-com-ea4335-base-dark.svg",
+      "src": "https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1193,
+      "alt": "Email",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gmail",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-react-20232a-base-dark.svg",
+      "src": "https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 4465,
+      "alt": "React",
+      "params": {
+        "style": "flat-square",
+        "logo": "react",
+        "logoColor": "61DAFB"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-typescript-007acc-base-dark.svg",
+      "src": "https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2300,
+      "alt": "TypeScript",
+      "params": {
+        "style": "flat-square",
+        "logo": "typescript",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-javascript-f7df1e-base-dark.svg",
+      "src": "https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1884,
+      "alt": "JavaScript",
+      "params": {
+        "style": "flat-square",
+        "logo": "javascript",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-python-3776ab-base-dark.svg",
+      "src": "https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1876,
+      "alt": "Python",
+      "params": {
+        "style": "flat-square",
+        "logo": "python",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-node-js-339933-base-dark.svg",
+      "src": "https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2711,
+      "alt": "Node.js",
+      "params": {
+        "style": "flat-square",
+        "logo": "node.js",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 8,
+      "name": "09-next-js-000000-base-dark.svg",
+      "src": "https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 995,
+      "alt": "Next.js",
+      "params": {
+        "style": "flat-square",
+        "logo": "next.js",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 9,
+      "name": "10-tailwind-css-06b6d4-base-dark.svg",
+      "src": "https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1382,
+      "alt": "Tailwind CSS",
+      "params": {
+        "style": "flat-square",
+        "logo": "tailwind-css",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 10,
+      "name": "11-postgresql-4169e1-base-dark.svg",
+      "src": "https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 7516,
+      "alt": "PostgreSQL",
+      "params": {
+        "style": "flat-square",
+        "logo": "postgresql",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 11,
+      "name": "12-supabase-3fcf8e-base-dark.svg",
+      "src": "https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 974,
+      "alt": "Supabase",
+      "params": {
+        "style": "flat-square",
+        "logo": "supabase",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 12,
+      "name": "13-git-f05032-base-dark.svg",
+      "src": "https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1123,
+      "alt": "Git",
+      "params": {
+        "style": "flat-square",
+        "logo": "git",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 13,
+      "name": "14-gemini-api-4285f4-base-dark.svg",
+      "src": "https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1184,
+      "alt": "Gemini API",
+      "params": {
+        "style": "flat-square",
+        "logo": "google",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 14,
+      "name": "15-claude-api-d97757-base-dark.svg",
+      "src": "https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 948,
+      "alt": "Claude API",
+      "params": {
+        "style": "flat-square",
+        "logo": "anthropic",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 15,
+      "name": "16-mcp-ff6b35-base-dark.svg",
+      "src": "https://img.shields.io/badge/MCP-FF6B35?style=flat-square&logo=anthropic&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 927,
+      "alt": "MCP",
+      "params": {
+        "style": "flat-square",
+        "logo": "anthropic",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 16,
+      "name": "17-tensorflow-lite-ff6f00-base-dark.svg",
+      "src": "https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 973,
+      "alt": "TensorFlow Lite",
+      "params": {
+        "style": "flat-square",
+        "logo": "tensorflow",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 17,
+      "name": "18-three-js-000000-base-dark.svg",
+      "src": "https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1766,
+      "alt": "Three.js",
+      "params": {
+        "style": "flat-square",
+        "logo": "three.js",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 18,
+      "name": "19-gsap-88ce02-base-dark.svg",
+      "src": "https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 12186,
+      "alt": "GSAP",
+      "params": {
+        "style": "flat-square",
+        "logo": "greensock",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 19,
+      "name": "20-vite-646cff-base-dark.svg",
+      "src": "https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1154,
+      "alt": "Vite",
+      "params": {
+        "style": "flat-square",
+        "logo": "vite",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 20,
+      "name": "21-go-00add8-base-dark.svg",
+      "src": "https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2732,
+      "alt": "Go",
+      "params": {
+        "style": "flat-square",
+        "logo": "go",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 21,
+      "name": "22-rust-000000-base-dark.svg",
+      "src": "https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 6214,
+      "alt": "Rust",
+      "params": {
+        "style": "flat-square",
+        "logo": "rust",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 22,
+      "name": "23-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "Sachit's GitHub stats",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 23,
+      "name": "24-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "Top Languages",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 24,
+      "name": "25-f0-9f-8c-90-portfolio-1a1917-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-1a1917?style=for-the-badge&logo=vercel&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 738,
+      "alt": "Portfolio",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "vercel",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 25,
+      "name": "26-f0-9f-90-99-github-whoissanity-1a1917-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%90%99_GitHub-whoissanity-1a1917?style=for-the-badge&logo=github&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1825,
+      "alt": "GitHub",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "github",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 26,
+      "name": "27-f0-9f-92-bc-linkedin-sachit1751-0a66c2-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-sachit1751-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 632,
+      "alt": "LinkedIn",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "linkedin",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 27,
+      "name": "28-e2-9c-89-ef-b8-8f-email-sachit1751-gmail-com-ea4335-base-dark.svg",
+      "src": "https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-sachit1751@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1193,
+      "alt": "Email",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gmail",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 28,
+      "name": "29-f0-9f-93-b7-instagram-sachit2097-e4405f-base-dark.svg",
+      "src": "https://img.shields.io/badge/%F0%9F%93%B7_Instagram-sachit2097-E4405F?style=for-the-badge&logo=instagram&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 3522,
+      "alt": "Instagram",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "instagram",
+        "logoColor": "white"
+      }
+    }
+  ]
+}

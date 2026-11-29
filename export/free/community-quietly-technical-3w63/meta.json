@@ -1,0 +1,64 @@
+{
+  "slug": "community-quietly-technical-3w63",
+  "label": "Quietly Technical",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:08:22.921Z",
+  "markdownSource": "template-payload:community-quietly-technical-3w63",
+  "markdownBytes": 3785,
+  "codeTabBytes": 3785,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-quietly-technical-3w63",
+    "label": "Quietly Technical",
+    "description": "A minimal, project-first developer profile built around curiosity, engineering, and thoughtful experimentation.",
+    "pricing": "free",
+    "category": "open-source",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/quietly-technical-3w63/1795910446453-card.webp",
+    "sections": [
+      {
+        "id": "community-quietly-technical-3w63-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-quietly-technical-3w63-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 2,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts&perline=7",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 8275,
+      "alt": "C, C++, Python, HTML, CSS, JavaScript and TypeScript",
+      "params": {
+        "i": "c,cpp,python,html,css,js,ts",
+        "perline": "7"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-icons-base-dark.svg",
+      "src": "https://skillicons.dev/icons?i=react,nodejs,fastapi,tailwind,docker,postgres,mongodb,git,github,vscode&perline=10",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 19962,
+      "alt": "React, Node.js, FastAPI, Tailwind CSS, Docker, PostgreSQL, MongoDB, Git, GitHub and VS Code",
+      "params": {
+        "i": "react,nodejs,fastapi,tailwind,docker,postgres,mongodb,git,github,vscode",
+        "perline": "10"
+      }
+    }
+  ]
+}

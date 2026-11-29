@@ -13,6 +13,9 @@
  * Built against the shared section kit (tools/section-kit) — those files are
  * owned and final; this file only imports them. Real profile fields only, no
  * invented content. High craft, low text.
+ *
+ * License: original work for ReadmeSkins. MIT. Depends on tools/section-kit
+ * (see its header for its own license and attribution).
  */
 import { tokensFor } from "../section-kit/tokens.mjs";
 import { escapeXml, textWidth, wrapText } from "../section-kit/helpers.mjs";
@@ -62,9 +65,10 @@ export function renderWallLabel(profile, theme = "zen") {
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name || "Profile"} — wall label`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
   // Exhibition title — the whole profile is one gallery show.
-  rows.push(`<text x="${pad}" y="84" font-family="${SERIF}" font-size="46" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name || "An exhibit")}</text>`);
+  rows.push(`<text x="${pad}" y="80" font-family="${SERIF}" font-size="40" font-weight="700" fill="${c.ink}">WALL LABEL</text>`);
+  rows.push(`<text x="${pad}" y="110" font-family="${SERIF}" font-size="24" font-weight="600" fill="${c.accent}">${escapeXml(profile?.name || "An exhibit")}</text>`);
   const bio = profile?.bio ? `— ${profile.bio}` : "— works in public";
-  rows.push(`<text x="${pad}" y="116" font-family="${SERIF}" font-size="19" font-style="italic" fill="${c.muted}">${escapeXml(bio)}</text>`);
+  rows.push(`<text x="${pad}" y="136" font-family="${SERIF}" font-size="19" font-style="italic" fill="${c.muted}">${escapeXml(bio)}</text>`);
   const meta = [
     ...[profile.location ? [profile.location] : []],
     ...[profile.company ? [`at ${profile.company}`] : []],
@@ -161,9 +165,9 @@ export function renderSeedCatalog(profile, theme = "aurora") {
   const W = 1586, H = 992, pad = 64, inside = W - pad * 2;
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name || "Profile"} — seed catalog`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
-  // Catalog masthead.
-  rows.push(`<text x="${pad}" y="70" font-family="${SERIF}" font-size="38" font-weight="700" fill="${c.ink}">${escapeXml((profile?.name || "the garden") + "'s seed catalog")}</text>`);
-  rows.push(`<text x="${pad}" y="98" font-family="${MONO}" font-size="12" fill="${c.accent}">${escapeXml(`est. ${profile?.followers || 0} followers · grown in ${profile?.location || "the open web"}`)}</text>`);
+  // Catalog masthead. World name first, keeper as subtitle.
+  rows.push(`<text x="${pad}" y="70" font-family="${SERIF}" font-size="38" font-weight="700" fill="${c.ink}">SEED CATALOG</text>`);
+  rows.push(`<text x="${pad}" y="98" font-family="${MONO}" font-size="12" fill="${c.accent}">${escapeXml(`${profile?.name || "the gardener"} · est. ${profile?.followers || 0} followers · grown in ${profile?.location || "the open web"}`)}</text>`);
   rows.push(`<line x1="${pad}" y1="116" x2="${pad + inside}" y2="116" stroke="${c.panel}" stroke-width="3"/>`);
 
   // Seed packets: one per language, packet-art + growing-zone per plant.
@@ -266,10 +270,11 @@ export function renderCardCatalog(profile, theme = "zen") {
   const W = 1586, H = 992, pad = 64, inside = W - pad * 2;
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name || "Profile"} — card catalog`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
-  // Card-catalog drawer header.
+  // Card-catalog drawer header. World name first, keeper as subtitle.
   rows.push(`<text x="${pad}" y="66" font-family="${MONO}" font-size="13" letter-spacing="2" fill="${c.accent}">REFERENCE DESK — PUBLIC CATALOG</text>`);
-  rows.push(`<text x="${pad}" y="96" font-family="${SERIF}" font-size="34" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name || "the open stack")}</text>`);
-  rows.push(`<text x="${pad}" y="122" font-family="${MONO}" font-size="12" fill="${c.muted}">${escapeXml(`subjects: ${(profile?.languages || []).slice(0, 5).map((l) => l.name).join(", ") || "general"} · ${profile?.totalRepos ?? 0} works on the shelves`)}</text>`);
+  rows.push(`<text x="${pad}" y="96" font-family="${SERIF}" font-size="34" font-weight="700" fill="${c.ink}">CARD CATALOG</text>`);
+  rows.push(`<text x="${pad}" y="122" font-family="${SERIF}" font-size="20" font-weight="600" fill="${c.accent}">${escapeXml(profile?.name || "the open stack")}</text>`);
+  rows.push(`<text x="${pad}" y="144" font-family="${MONO}" font-size="12" fill="${c.muted}">${escapeXml(`subjects: ${(profile?.languages || []).slice(0, 5).map((l) => l.name).join(", ") || "general"} · ${profile?.totalRepos ?? 0} works on the shelves`)}</text>`);
   rows.push(`<line x1="${pad}" y1="138" x2="${pad + inside}" y2="138" stroke="${c.panel}" stroke-width="3"/>`);
 
   // Index cards: one per pinned repo, with a checkout date from pushedAt.

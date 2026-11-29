@@ -1,0 +1,583 @@
+{
+  "slug": "community-cat-fullstack-read-me-4a6c",
+  "label": "Cat Fullstack Read.me",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:09:30.608Z",
+  "markdownSource": "template-payload:community-cat-fullstack-read-me-4a6c",
+  "markdownBytes": 7079,
+  "codeTabBytes": 7079,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-cat-fullstack-read-me-4a6c",
+    "label": "Cat Fullstack Read.me",
+    "description": "Fullstack template read.me",
+    "pricing": "free",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/cat-fullstack-read-me-4a6c/1795910467273-card.webp",
+    "sections": [
+      {
+        "id": "community-cat-fullstack-read-me-4a6c-readme",
+        "type": "custom"
+      },
+      {
+        "id": "community-cat-fullstack-read-me-4a6c-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 21,
+    "likes": 5
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-linkedin-gabriele-20grandinetti-0077b5-base-dark.svg",
+      "src": "https://img.shields.io/badge/LinkedIn-Gabriele%20Grandinetti-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8+PC9nPjwvc3ZnPg==",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1629,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8 PC9nPjwvc3ZnPg=="
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-website-gabrielegrandinetti-dev-f7df1e-base-dark.svg",
+      "src": "https://img.shields.io/badge/website-gabrielegrandinetti.dev-F7DF1E?style=for-the-badge&logo=devbox&logoColor=%23ffffff",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1978,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "devbox",
+        "logoColor": "#ffffff"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-email-gabriele-grandinetti-40hotmail-com-0078d4-base-dark.svg",
+      "src": "https://img.shields.io/badge/email-gabriele.grandinetti%40hotmail.com-0078D4?style=for-the-badge&logo=mailgun&logoColor=%23ffffff",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1810,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "mailgun",
+        "logoColor": "#ffffff"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-java-ed8b00-base-dark.svg",
+      "src": "https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2922,
+      "alt": "Java",
+      "params": {
+        "style": "flat-square",
+        "logo": "openjdk",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-spring-20boot-6db33f-base-dark.svg",
+      "src": "https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1891,
+      "alt": "Spring Boot",
+      "params": {
+        "style": "flat-square",
+        "logo": "springboot",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-spring-20ecosystem-6db33f-base-dark.svg",
+      "src": "https://img.shields.io/badge/Spring%20Ecosystem-6DB33F?style=flat-square&logo=spring&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1688,
+      "alt": "Spring",
+      "params": {
+        "style": "flat-square",
+        "logo": "spring",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-node-js-339933-base-dark.svg",
+      "src": "https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2711,
+      "alt": "Node.js",
+      "params": {
+        "style": "flat-square",
+        "logo": "nodedotjs",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-rest-20api-005571-base-dark.svg",
+      "src": "https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1030,
+      "alt": "REST API",
+      "params": {
+        "style": "flat-square",
+        "logo": "fastapi",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 8,
+      "name": "09-microservices-ff6f00-base-dark.svg",
+      "src": "https://img.shields.io/badge/Microservices-FF6F00?style=flat-square&logo=apachekafka&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 4219,
+      "alt": "Microservices",
+      "params": {
+        "style": "flat-square",
+        "logo": "apachekafka",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 9,
+      "name": "10-react-20232a-base-dark.svg",
+      "src": "https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 4465,
+      "alt": "React",
+      "params": {
+        "style": "flat-square",
+        "logo": "react",
+        "logoColor": "61DAFB"
+      }
+    },
+    {
+      "index": 10,
+      "name": "11-next-js-000000-base-dark.svg",
+      "src": "https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 995,
+      "alt": "Next.js",
+      "params": {
+        "style": "flat-square",
+        "logo": "nextdotjs",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 11,
+      "name": "12-typescript-3178c6-base-dark.svg",
+      "src": "https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2300,
+      "alt": "TypeScript",
+      "params": {
+        "style": "flat-square",
+        "logo": "typescript",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 12,
+      "name": "13-javascript-f7df1e-base-dark.svg",
+      "src": "https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1884,
+      "alt": "JavaScript",
+      "params": {
+        "style": "flat-square",
+        "logo": "javascript",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 13,
+      "name": "14-postgresql-4169e1-base-dark.svg",
+      "src": "https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 7516,
+      "alt": "PostgreSQL",
+      "params": {
+        "style": "flat-square",
+        "logo": "postgresql",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 14,
+      "name": "15-mysql-4479a1-base-dark.svg",
+      "src": "https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 5393,
+      "alt": "MySQL",
+      "params": {
+        "style": "flat-square",
+        "logo": "mysql",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 15,
+      "name": "16-oracle-f80000-base-dark.svg",
+      "src": "https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 470,
+      "alt": "Oracle",
+      "params": {
+        "style": "flat-square",
+        "logo": "oracle",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 16,
+      "name": "17-mongodb-47a248-base-dark.svg",
+      "src": "https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1267,
+      "alt": "MongoDB",
+      "params": {
+        "style": "flat-square",
+        "logo": "mongodb",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 17,
+      "name": "18-docker-2496ed-base-dark.svg",
+      "src": "https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2916,
+      "alt": "Docker",
+      "params": {
+        "style": "flat-square",
+        "logo": "docker",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 18,
+      "name": "19-kubernetes-326ce5-base-dark.svg",
+      "src": "https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 5328,
+      "alt": "Kubernetes",
+      "params": {
+        "style": "flat-square",
+        "logo": "kubernetes",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 19,
+      "name": "20-github-20actions-2088ff-base-dark.svg",
+      "src": "https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2890,
+      "alt": "GitHub Actions",
+      "params": {
+        "style": "flat-square",
+        "logo": "githubactions",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 20,
+      "name": "21-nginx-009639-base-dark.svg",
+      "src": "https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1109,
+      "alt": "Nginx",
+      "params": {
+        "style": "flat-square",
+        "logo": "nginx",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 21,
+      "name": "22-pm2-2b037a-base-dark.svg",
+      "src": "https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 8207,
+      "alt": "PM2",
+      "params": {
+        "style": "flat-square",
+        "logo": "pm2",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 22,
+      "name": "23-apache-20kafka-231f20-base-dark.svg",
+      "src": "https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 4216,
+      "alt": "Kafka",
+      "params": {
+        "style": "flat-square",
+        "logo": "apachekafka",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 23,
+      "name": "24-nats-199bfc-base-dark.svg",
+      "src": "https://img.shields.io/badge/NATS-199bfc?style=flat-square&logo=natsdotio&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 918,
+      "alt": "NATS",
+      "params": {
+        "style": "flat-square",
+        "logo": "natsdotio",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 24,
+      "name": "25-sonarqube-4e9bcd-base-dark.svg",
+      "src": "https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 479,
+      "alt": "SonarQube",
+      "params": {
+        "style": "flat-square",
+        "logo": "sonarqube",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 25,
+      "name": "26-sonarcloud-f3702a-base-dark.svg",
+      "src": "https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 482,
+      "alt": "SonarCloud",
+      "params": {
+        "style": "flat-square",
+        "logo": "sonarcloud",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 26,
+      "name": "27-owasp-000000-base-dark.svg",
+      "src": "https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 3493,
+      "alt": "OWASP",
+      "params": {
+        "style": "flat-square",
+        "logo": "owasp",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 27,
+      "name": "28-semgrep-1a1a1a-base-dark.svg",
+      "src": "https://img.shields.io/badge/Semgrep-1A1A1A?style=flat-square&logo=semgrep&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 473,
+      "alt": "Semgrep",
+      "params": {
+        "style": "flat-square",
+        "logo": "semgrep",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 28,
+      "name": "29-selenium-43b02a-base-dark.svg",
+      "src": "https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2198,
+      "alt": "Selenium",
+      "params": {
+        "style": "flat-square",
+        "logo": "selenium",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 29,
+      "name": "30-junit5-25a162-base-dark.svg",
+      "src": "https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2008,
+      "alt": "JUnit",
+      "params": {
+        "style": "flat-square",
+        "logo": "junit5",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 30,
+      "name": "31-backend-20repo-181717-base-dark.svg",
+      "src": "https://img.shields.io/badge/Backend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1653,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "github",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 31,
+      "name": "32-frontend-20repo-181717-base-dark.svg",
+      "src": "https://img.shields.io/badge/Frontend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1667,
+      "alt": "",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "github",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 32,
+      "name": "33-image-32-base-dark.svg",
+      "src": "https://streak-stats.demolab.com/?user=whoissanity&theme=dark&hide_border=true",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "bytes": 7038,
+      "alt": "",
+      "params": {
+        "user": "whoissanity",
+        "theme": "dark",
+        "hide_border": "true"
+      }
+    },
+    {
+      "index": 33,
+      "name": "34-api-base-dark.svg",
+      "src": "https://github-readme-stats.shion.dev/api?username=whoissanity&theme=dark&hide_border=true&include_all_commits=false&count_private=true",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5273,
+      "alt": "",
+      "params": {
+        "username": "whoissanity",
+        "theme": "dark",
+        "hide_border": "true",
+        "include_all_commits": "false",
+        "count_private": "true"
+      }
+    },
+    {
+      "index": 34,
+      "name": "35-image-34-base-dark.svg",
+      "src": "https://github-readme-stats.shion.dev/api/top-langs/?username=whoissanity&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5726,
+      "alt": "",
+      "params": {
+        "username": "whoissanity",
+        "theme": "dark",
+        "hide_border": "true",
+        "include_all_commits": "false",
+        "count_private": "true",
+        "layout": "compact"
+      }
+    },
+    {
+      "index": 35,
+      "name": "36-whoissanity-base-dark.svg",
+      "src": "https://img.shields.io/github/followers/whoissanity?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1871,
+      "alt": "",
+      "params": {
+        "label": "Followers",
+        "style": "for-the-badge",
+        "logo": "github",
+        "color": "1a1b27",
+        "labelColor": "0D1117"
+      }
+    },
+    {
+      "index": 36,
+      "name": "37-whoissanity-base-dark.svg",
+      "src": "https://img.shields.io/github/stars/whoissanity?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1861,
+      "alt": "",
+      "params": {
+        "affiliations": "OWNER",
+        "label": "Total Stars",
+        "style": "for-the-badge",
+        "logo": "github",
+        "color": "1a1b27",
+        "labelColor": "0D1117"
+      }
+    },
+    {
+      "index": 37,
+      "name": "38-json-base-dark.svg",
+      "src": "https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/whoissanity&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1808,
+      "alt": "",
+      "params": {
+        "url": "https://api.github.com/users/whoissanity",
+        "label": "Profile Views",
+        "query": "$.public_repos",
+        "style": "for-the-badge",
+        "color": "1a1b27",
+        "labelColor": "0D1117",
+        "logo": "github"
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "recruiter",
+  "label": "Recruiter-ready",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:04:15.356Z",
+  "markdownSource": "template-payload:recruiter",
+  "markdownBytes": 5257,
+  "codeTabBytes": 5257,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "recruiter",
+    "label": "Recruiter-ready",
+    "description": "Hiring-optimized, fast scan",
+    "pricing": "free",
+    "category": "recruiter",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/recruiter-ready-v2.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 66,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-238437060-base-dark.png",
+      "src": "https://avatars.githubusercontent.com/u/238437060?v=4",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 3226,
+      "alt": "sanity. GitHub avatar",
+      "params": {
+        "v": "4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=recruiter-stats-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10904,
+      "alt": "sanity. GitHub proof metrics",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "recruiter-stats-1",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&v=recruiter-projects-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9451,
+      "alt": "sanity. selected projects",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "v": "recruiter-projects-1",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=recruiter-stack-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10927,
+      "alt": "sanity. technology stack",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "recruiter-stack-1",
+        "mode": "dark"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=recruiter-heatmap-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 211050,
+      "alt": "sanity. contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "recruiter-heatmap-1",
+        "mode": "dark"
+      }
+    }
+  ]
+}

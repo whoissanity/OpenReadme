@@ -1,0 +1,139 @@
+{
+  "slug": "project-map",
+  "label": "Project Map",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:28:51.531Z",
+  "markdownSource": "template-payload:project-map",
+  "markdownBytes": 2423,
+  "codeTabBytes": 852,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "project-map",
+    "label": "Project Map",
+    "description": "Every repo as a connected map, then your projects up close",
+    "pricing": "paid",
+    "category": "open-source",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/project-map.webp?v=3",
+    "sections": [
+      {
+        "id": "map-graph",
+        "type": "header"
+      },
+      {
+        "id": "atlas-about",
+        "type": "about"
+      },
+      {
+        "id": "map-cards",
+        "type": "projects"
+      },
+      {
+        "id": "atlas-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "map-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 7,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-map-graph-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/map-graph?username=whoissanity&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 12082,
+      "alt": "A map of sanity.'s projects",
+      "params": {
+        "username": "whoissanity",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-map-graph-base-light.svg",
+      "lightBytes": 12086
+    },
+    {
+      "index": 1,
+      "name": "02-map-legend-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/map-legend?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 4170,
+      "alt": "Languages on the map",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-map-legend-base-light.svg",
+      "lightBytes": 4170
+    },
+    {
+      "index": 2,
+      "name": "03-atlas-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/atlas-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7713,
+      "alt": "About sanity.: Open-source maintainer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-atlas-about-base-light.svg",
+      "lightBytes": 7713
+    },
+    {
+      "index": 3,
+      "name": "04-map-card-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/map-card?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1338,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-map-card-base-light.svg",
+      "lightBytes": 1340
+    },
+    {
+      "index": 4,
+      "name": "05-atlas-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/atlas-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 25239,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-atlas-log-base-light.svg",
+      "lightBytes": 25239
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:32.231Z"
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "designed-page",
+  "label": "Designed Page",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:32:08.822Z",
+  "markdownSource": "template-payload:designed-page",
+  "markdownBytes": 3874,
+  "codeTabBytes": 882,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "designed-page",
+    "label": "Designed Page",
+    "description": "A calm designed page: your work, numbered and linked",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/designed-page.webp?v=3",
+    "sections": [
+      {
+        "id": "page-masthead",
+        "type": "header"
+      },
+      {
+        "id": "page-now",
+        "type": "about"
+      },
+      {
+        "id": "page-work",
+        "type": "projects"
+      },
+      {
+        "id": "page-year",
+        "type": "heatmap"
+      },
+      {
+        "id": "page-tools",
+        "type": "skills"
+      },
+      {
+        "id": "page-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 3,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-page-masthead-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-masthead?username=whoissanity&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6945,
+      "alt": "sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-page-masthead-base-light.svg",
+      "lightBytes": 6945
+    },
+    {
+      "index": 1,
+      "name": "02-page-rule-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-rule?username=whoissanity&n=1&title=Now&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 518,
+      "alt": "Now",
+      "params": {
+        "username": "whoissanity",
+        "n": "1",
+        "title": "Now",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-page-rule-base-light.svg",
+      "lightBytes": 518
+    },
+    {
+      "index": 2,
+      "name": "03-page-rule-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-rule?username=whoissanity&n=2&title=Selected+work&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 539,
+      "alt": "Selected work",
+      "params": {
+        "username": "whoissanity",
+        "n": "2",
+        "title": "Selected work",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-page-rule-base-light.svg",
+      "lightBytes": 539
+    },
+    {
+      "index": 3,
+      "name": "04-page-work-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-work?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1086,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-page-work-base-light.svg",
+      "lightBytes": 1086
+    },
+    {
+      "index": 4,
+      "name": "05-page-rule-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-rule?username=whoissanity&n=3&title=The+year+in+commits&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 551,
+      "alt": "The year in commits",
+      "params": {
+        "username": "whoissanity",
+        "n": "3",
+        "title": "The year in commits",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-page-rule-base-light.svg",
+      "lightBytes": 551
+    },
+    {
+      "index": 5,
+      "name": "06-page-year-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-year?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5008,
+      "alt": "91 contributions in the last year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "06-page-year-base-light.svg",
+      "lightBytes": 5008
+    },
+    {
+      "index": 6,
+      "name": "07-page-rule-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-rule?username=whoissanity&n=4&title=Tools&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 523,
+      "alt": "Tools",
+      "params": {
+        "username": "whoissanity",
+        "n": "4",
+        "title": "Tools",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "07-page-rule-base-light.svg",
+      "lightBytes": 523
+    },
+    {
+      "index": 7,
+      "name": "08-page-tools-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/page-tools?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1576,
+      "alt": "Languages: Python 38%, HTML 30%, TypeScript 16%, JavaScript 11%, Shell 3%",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "08-page-tools-base-light.svg",
+      "lightBytes": 1576
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:19.426Z"
+}

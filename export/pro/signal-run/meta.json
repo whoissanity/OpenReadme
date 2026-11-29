@@ -1,0 +1,144 @@
+{
+  "slug": "signal-run",
+  "label": "Signal Run",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:25:45.696Z",
+  "markdownSource": "template-payload:signal-run",
+  "markdownBytes": 2536,
+  "codeTabBytes": 772,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "signal-run",
+    "label": "Signal Run",
+    "description": "A ship with you as the pilot flies your real contribution grid",
+    "pricing": "paid",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/signal-run.webp?v=3",
+    "sections": [
+      {
+        "id": "signal-main",
+        "type": "header"
+      },
+      {
+        "id": "signal-about",
+        "type": "about"
+      },
+      {
+        "id": "signal-projects",
+        "type": "projects"
+      },
+      {
+        "id": "signal-stack",
+        "type": "skills"
+      },
+      {
+        "id": "signal-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "signal-connect",
+        "type": "connect"
+      },
+      {
+        "id": "signal-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 13,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-signal-grid-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/signal-grid?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 41743,
+      "alt": "A ship flying my contribution grid",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-signal-grid-base-light.svg",
+      "lightBytes": 41743
+    },
+    {
+      "index": 1,
+      "name": "02-signal-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/signal-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5854,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-signal-about-base-light.svg",
+      "lightBytes": 5854
+    },
+    {
+      "index": 2,
+      "name": "03-signal-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/signal-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9038,
+      "alt": "sanity.'s projects by stars",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-signal-list-base-light.svg",
+      "lightBytes": 9038
+    },
+    {
+      "index": 3,
+      "name": "04-signal-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/signal-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10592,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-signal-stack-base-light.svg",
+      "lightBytes": 10592
+    },
+    {
+      "index": 4,
+      "name": "05-signal-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/signal-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 23316,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-signal-log-base-light.svg",
+      "lightBytes": 23316
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:34.915Z"
+}

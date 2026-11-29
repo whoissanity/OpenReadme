@@ -1,0 +1,196 @@
+{
+  "slug": "signature-cap-tip",
+  "label": "Signature Cap Tip",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:30:30.005Z",
+  "markdownSource": "template-payload:signature-cap-tip",
+  "markdownBytes": 3971,
+  "codeTabBytes": 956,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "signature-cap-tip",
+    "label": "Signature Cap Tip",
+    "description": "A graduation portrait with a polished cap-tip motion loop",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": false,
+    "previewAsset": "/template-previews/signature-cap-tip.webp?v=3",
+    "sections": [
+      {
+        "id": "signature-cap-tip",
+        "type": "header"
+      }
+    ],
+    "saves": 20,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-portrait-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/portrait?username=whoissanity&theme=github-dark&style=terminal&color=1&motion=cap-tip&v=signature-cap-tip-1&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 131056,
+      "alt": "sanity. animated graduation portrait",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "style": "terminal",
+        "color": "1",
+        "motion": "cap-tip",
+        "v": "signature-cap-tip-1",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-portrait-base-light.svg",
+      "lightBytes": 131056
+    },
+    {
+      "index": 1,
+      "name": "02-follow-22d3ee-base-dark.svg",
+      "src": "https://img.shields.io/badge/FOLLOW-22d3ee?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 445,
+      "alt": "FOLLOW",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "02-follow-22d3ee-base-light.svg",
+      "lightBytes": 445
+    },
+    {
+      "index": 2,
+      "name": "03-1-public-repositories-7c3aed-base-dark.svg",
+      "src": "https://img.shields.io/badge/1_PUBLIC_REPOSITORIES-7c3aed?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 498,
+      "alt": "1 PUBLIC REPOSITORIES",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "03-1-public-repositories-7c3aed-base-light.svg",
+      "lightBytes": 498
+    },
+    {
+      "index": 3,
+      "name": "04-building-34d399-base-dark.svg",
+      "src": "https://img.shields.io/badge/BUILDING-34d399?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 445,
+      "alt": "BUILDING",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "04-building-34d399-base-light.svg",
+      "lightBytes": 445
+    },
+    {
+      "index": 4,
+      "name": "05-technology-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/readme-reference/technology-stack?username=whoissanity&theme=github-dark&logos=Python%2CHTML%2CTypeScript%2CJavaScript%2CShell%2CCSS%2CPowerShell%2CC%2B%2B&v=signature-cap-tip-languages-3",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 19495,
+      "alt": "sanity. technology stack",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "logos": "Python,HTML,TypeScript,JavaScript,Shell,CSS,PowerShell,C++",
+        "v": "signature-cap-tip-languages-3"
+      },
+      "lightName": "05-technology-stack-base-light.svg",
+      "lightBytes": 19495
+    },
+    {
+      "index": 5,
+      "name": "06-contribution-calendar-base-dark.svg",
+      "src": "https://www.gitskins.com/api/readme-reference/contribution-calendar?username=whoissanity&theme=github-dark&v=signature-cap-tip-summary-1",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 40787,
+      "alt": "sanity. GitHub contribution summary",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "v": "signature-cap-tip-summary-1"
+      },
+      "lightName": "06-contribution-calendar-base-light.svg",
+      "lightBytes": 40787
+    },
+    {
+      "index": 6,
+      "name": "07-character-calendar-base-dark.svg",
+      "src": "https://www.gitskins.com/api/readme-reference/character-calendar?username=whoissanity&theme=github-dark&motion=subtle&v=signature-cap-tip-calendar-1",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 22221,
+      "alt": "sanity. contribution activity",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "motion": "subtle",
+        "v": "signature-cap-tip-calendar-1"
+      },
+      "lightName": "07-character-calendar-base-light.svg",
+      "lightBytes": 22221
+    },
+    {
+      "index": 7,
+      "name": "08-github-181717-base-dark.svg",
+      "src": "https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 445,
+      "alt": "GITHUB",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "08-github-181717-base-light.svg",
+      "lightBytes": 445
+    },
+    {
+      "index": 8,
+      "name": "09-follow-my-work-0d1117-base-dark.svg",
+      "src": "https://img.shields.io/badge/FOLLOW_MY_WORK-0d1117?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 472,
+      "alt": "FOLLOW MY WORK",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "09-follow-my-work-0d1117-base-light.svg",
+      "lightBytes": 472
+    },
+    {
+      "index": 9,
+      "name": "10-build-with-me-22d3ee-base-dark.svg",
+      "src": "https://img.shields.io/badge/BUILD_WITH_ME-22d3ee?style=for-the-badge&labelColor=0d1117",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 474,
+      "alt": "BUILD WITH ME",
+      "params": {
+        "style": "for-the-badge",
+        "labelColor": "0d1117"
+      },
+      "lightName": "10-build-with-me-22d3ee-base-light.svg",
+      "lightBytes": 474
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:40.494Z"
+}

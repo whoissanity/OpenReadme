@@ -7,6 +7,9 @@
  * city / metro / galaxy worlds. Built against the shared section kit from real
  * data-layer profile fields.
  *
+ * License: original work for ReadmeSkins. MIT. Depends on tools/section-kit
+ * (see its header for its own license and attribution).
+ *
  * Templates:
  *   11 Chart Room    (M)  nautical chart: compass rose + depth soundings + route
  *   12 Passport      (M)  travel document: visa stamps per milestone + MRZ line
@@ -75,7 +78,7 @@ function stamp(x, y, text, c) {
   return (
     `<rect x="${x}" y="${y}" width="120" height="64" rx="4" fill="${c.panel}" stroke="${c.border}"/>` +
     `<text x="${x + 60}" y="${y + 30}" font-family="${MONO}" font-size="22" font-weight="700" fill="${c.accent}" text-anchor="middle">${escapeXml(String(text).slice(0, 6))}</text>` +
-    `<text x="${x + 60}" y="${y + 50}" font-family="${MONO}" font-size="9" fill="${c.muted}" text-anchor="middle">MILESTONE</text>`
+    `<text x="${x + 60}" y="${y + 50}" font-family="${MONO}" font-size="11" fill="${c.muted}" text-anchor="middle">MILESTONE</text>`
   );
 }
 
@@ -85,8 +88,8 @@ function stamp(x, y, text, c) {
 export function renderChartRoom(profile, theme = "midnight") {
   const c = tokensFor(theme);
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} chart room`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "Your"} voyage chart`)}</text>`);
-  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`CHART NO. ${profile?.totalRepos ?? 0} · ${(profile?.languages ?? []).slice(0, 3).map((l) => l.name).join(" / ")}`)}</text>`);
+  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">CHART ROOM</text>`);
+  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.name ?? "Your"} · CHART NO. ${profile?.totalRepos ?? 0} · ${(profile?.languages ?? []).slice(0, 3).map((l) => l.name).join(" / ")}`)}</text>`);
   // chart field
   rows.push(`<rect x="${PAD}" y="120" width="${700}" height="${600}" fill="${c.panel}" stroke="${c.border}"/>`);
   // depth soundings grid
@@ -149,8 +152,8 @@ export function renderPassport(profile, theme = "aurora") {
 export function renderExpeditionLog(profile, theme = "zen") {
   const c = tokensFor(theme);
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} expedition log`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${PAD}" y="70" font-family="${SANS}" font-size="28" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "Expedition"} log`)}</text>`);
-  rows.push(`<text x="${PAD}" y="96" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`field notebook · ${profile?.totalRepos ?? 0} specimens collected`)}</text>`);
+  rows.push(`<text x="${PAD}" y="70" font-family="${SANS}" font-size="28" font-weight="700" fill="${c.ink}">EXPEDITION LOG</text>`);
+  rows.push(`<text x="${PAD}" y="96" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`field notebook · ${profile?.name ?? "Expedition"} · ${profile?.totalRepos ?? 0} specimens collected`)}</text>`);
   // ruled lines (notebook feel)
   for (let ly = 140; ly < H - 120; ly += 40) {
     rows.push(`<line x1="${PAD}" y1="${ly}" x2="${W - PAD}" y2="${ly}" stroke="${c.border}" stroke-width="0.6"/>`);
@@ -177,8 +180,9 @@ export function renderExpeditionLog(profile, theme = "zen") {
 export function renderTrail(profile, theme = "zen") {
   const c = tokensFor(theme);
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} trail`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "Your"} year elevation`)}</text>`);
-  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} ft climbed · peaks at ${profile?.totalStars ?? 0}`)}</text>`);
+  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">TRAIL</text>`);
+  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.name ?? "Your"} year elevation`)}</text>`);
+  rows.push(`<text x="${PAD}" y="112" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} ft climbed · peaks at ${profile?.totalStars ?? 0}`)}</text>`);
   // elevation profile line across the width
   const baseY = 620;
   const line = [];

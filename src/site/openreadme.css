@@ -1,0 +1,978 @@
+/* ============================================================
+   OpenReadme — Swiss editorial landing page.
+   Structure: 12-column grid, pink schoolbook hairlines, strict
+   left-aligned type hierarchy, asymmetric hero.
+   Surface (from the posters): flat lavender blocks, ink/paper
+   duotone, fine paper grain, framed serif caption boxes,
+   halftone only in the dark variant.
+   ============================================================ */
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("/fonts/unbounded-latin.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/fonts/instrument-serif-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/fonts/instrument-serif-italic-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+.or-page {
+  --paper: #d9d6d2;
+  --ink: #2d2735;
+  --black: #0b0b0d;
+  --lav: #8b71c7;
+  --pale: #cdb8e6;
+  --pink: #fdacdf;
+
+  --bg: var(--paper);
+  --fg: var(--black);
+  --heading: var(--ink);
+  --rule: var(--pink);
+  --frame: var(--ink);
+  --cta-bg: var(--ink);
+  --cta-fg: var(--paper);
+  --focus: var(--ink);
+
+  position: relative;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  /* Single mode: locked to the light ink-on-paper look. Headlines stay dark
+     purple (#2d2735) and body/bold text is solid black for readability. */
+  color-scheme: light only;
+}
+
+.or-page *,
+.or-page *::before,
+.or-page *::after {
+  box-sizing: border-box;
+}
+
+/* Headlines stay dark purple; body and bold (important) text are solid black. */
+.or-page h2,
+.or-page h3 {
+  color: var(--heading);
+}
+.or-page strong,
+.or-page b {
+  color: var(--black);
+  font-weight: 700;
+}
+
+/* ---- Paper grain over the whole sheet ---- */
+.or-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+.or-grain svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.or-grain--light {
+  opacity: 0.32;
+  mix-blend-mode: multiply;
+}
+.or-grain--dark {
+  display: none;
+  opacity: 0.14;
+  mix-blend-mode: screen;
+}
+
+/* ---- The visible grid: eleven pink hairlines, no diagonals ---- */
+.or-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.or-grid span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--rule);
+}
+
+.or-page a {
+  color: inherit;
+}
+.or-page a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.or-skip {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 60;
+  padding: 10px 14px;
+  background: var(--cta-bg);
+  color: var(--cta-fg);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.or-skip:focus-visible {
+  top: 12px;
+}
+
+/* ---- Header ---- */
+.or-head {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  align-items: center;
+  padding: 18px 28px;
+  border-bottom: 1px solid var(--rule);
+}
+.or-brand {
+  grid-column: 1 / 5;
+  font-family: "Unbounded", "Archivo", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+.or-head-note {
+  grid-column: 5 / 9;
+  margin: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.or-nav {
+  grid-column: 10 / 13;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.or-nav a {
+  padding: 4px 0;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.or-nav a:hover {
+  border-bottom-color: var(--frame);
+}
+
+/* ---- Hero ---- */
+.or-hero {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  padding: 44px 28px 0;
+}
+.or-kicker {
+  grid-column: 1 / 9;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.or-kicker::before {
+  content: "";
+  width: 30px;
+  height: 3px;
+  background: var(--lav);
+}
+
+.or-title {
+  grid-column: 1 / 13;
+  margin: 0;
+  font-family: "Unbounded", "Archivo", sans-serif;
+  font-weight: 900;
+  font-size: clamp(3.2rem, 14vw, 12.8rem);
+  line-height: 0.78;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+  color: #8463b0;
+}
+.or-title span {
+  display: block;
+}
+.or-title span:first-child {
+  font-size: 0.4em;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  margin: 0 0 0.14em 0.07em;
+}
+.or-title span:last-child {
+  margin-left: 0.05em;
+}
+
+.or-hero-body {
+  grid-column: 1 / 13;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  align-items: start;
+  margin-top: 42px;
+}
+.or-intro {
+  grid-column: 1 / 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.or-lede {
+  margin: 0;
+  max-width: 27ch;
+  font-size: clamp(1.2rem, 1.65vw, 1.5rem);
+  line-height: 1.35;
+  font-weight: 400;
+}
+.or-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  max-width: 280px;
+  margin-top: 30px;
+}
+.or-cta,
+.or-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 18px;
+  font-family: "Archivo", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.or-cta {
+  background: var(--cta-bg);
+  color: var(--cta-fg) !important;
+}
+.or-cta::after {
+  content: "→";
+  font-weight: 500;
+}
+.or-ghost {
+  border: 1px solid var(--frame);
+}
+.or-ghost:hover {
+  background: var(--cta-bg);
+  border-color: var(--cta-bg);
+  color: var(--cta-fg) !important;
+}
+.or-ghost::after {
+  content: "→";
+  font-weight: 500;
+}
+.or-note {
+  max-width: 33ch;
+  margin: 26px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* ---- Hero stage: one lavender block, one overlapping sheet ---- */
+.or-stage {
+  grid-column: 5 / 13;
+  position: relative;
+  padding: 18px 0 74px;
+}
+.or-block {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 78%;
+  height: 80%;
+  background: var(--lav);
+  z-index: 0;
+}
+.or-sheet-fig {
+  position: relative;
+  z-index: 1;
+  width: 84%;
+  margin: 0;
+}
+.or-sheet {
+  background: var(--bg);
+  border: 1px solid var(--frame);
+  color: var(--fg);
+}
+
+/* README band: flat lavender, hard ink cuts, halftone in dark only */
+.or-sheet-band {
+  position: relative;
+  height: 104px;
+  overflow: hidden;
+  background: var(--lav);
+}
+.or-monogram {
+  position: absolute;
+  left: 22px;
+  bottom: 18px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Unbounded", sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+.or-band-cut {
+  position: absolute;
+  z-index: 1;
+  display: block;
+}
+.or-band-cut--a {
+  top: 0;
+  right: 0;
+  width: 26%;
+  height: 100%;
+  background: var(--ink);
+}
+.or-band-cut--b {
+  left: 33%;
+  bottom: 0;
+  width: 21%;
+  height: 46%;
+  background: var(--paper);
+}
+.or-halftone {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  color: var(--ink);
+  opacity: 0.38;
+  pointer-events: none;
+}
+
+.or-sheet-body {
+  padding: 20px 22px 18px;
+}
+.or-sheet-head h2 {
+  margin: 0;
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  letter-spacing: -0.03em;
+}
+.or-sheet-head p {
+  margin: 5px 0 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.or-bio {
+  max-width: 34ch;
+  margin: 14px 0 0;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.35;
+}
+.or-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--rule);
+  list-style: none;
+}
+.or-stats b {
+  display: block;
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: -0.02em;
+}
+.or-stats span {
+  display: block;
+  margin-top: 4px;
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.or-langs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
+  margin: 16px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--rule);
+  list-style: none;
+}
+.or-langs li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.or-lang-pct {
+  font-weight: 400;
+}
+.or-lang-bar {
+  display: block;
+  height: 4px;
+  margin-top: 4px;
+  background: var(--lav);
+}
+.or-pins {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--rule);
+  list-style: none;
+}
+.or-pins li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 8px;
+  border-top: 1px solid var(--frame);
+}
+.or-pin-name {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.or-pin-desc {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.or-pin-meta {
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.or-sheet-foot {
+  margin: 16px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Framed serif caption boxes */
+.or-cap {
+  position: absolute;
+  z-index: 3;
+  width: 168px;
+  margin: 0;
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--frame);
+  color: var(--fg);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.or-cap--a {
+  top: 26%;
+  right: -15%;
+}
+.or-cap--b {
+  left: 2%;
+  bottom: 2px;
+  width: 150px;
+}
+
+/* ---- Worlds index ---- */
+.or-index {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  padding: 52px 28px 0;
+  border-top: 1px solid var(--rule);
+}
+.or-index-head {
+  grid-column: 1 / 13;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 26px;
+}
+.or-section-title {
+  margin: 0;
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3.2vw, 3rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+.or-section-note {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.or-worlds {
+  grid-column: 1 / 13;
+  margin: 0 0 46px;
+  padding: 0;
+  border-bottom: 1px solid var(--rule);
+  list-style: none;
+}
+.or-worlds li {
+  border-top: 1px solid var(--rule);
+}
+.or-worlds a {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) 150px 32px;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 4px;
+  text-decoration: none;
+}
+.or-world-n {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 16px;
+}
+.or-world-name {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.or-world-cat {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 16px;
+}
+.or-world-arrow {
+  justify-self: end;
+  font-size: 17px;
+}
+.or-worlds a:hover .or-world-name {
+  text-decoration: underline;
+  text-decoration-color: var(--lav);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+/* ---- Steps ---- */
+.or-steps-band {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  padding: 0 28px 52px;
+  border-top: 1px solid var(--rule);
+}
+.or-steps-band > .or-section-title {
+  grid-column: 1 / 13;
+  padding: 42px 0 26px;
+}
+.or-steps {
+  grid-column: 1 / 13;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.or-steps li {
+  padding-top: 12px;
+  border-top: 1px solid var(--frame);
+}
+.or-step-n {
+  display: block;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-size: 26px;
+  line-height: 1;
+}
+.or-steps h3 {
+  margin: 14px 0 8px;
+  font-family: "Archivo", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.or-steps p {
+  margin: 0;
+  max-width: 34ch;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* ---- Closing ---- */
+.or-close {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 16px;
+  align-items: end;
+  padding: 60px 28px 56px;
+  border-top: 1px solid var(--rule);
+}
+.or-close-title {
+  grid-column: 1 / 9;
+  margin: 0;
+  font-family: "Unbounded", sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.9rem, 5.4vw, 4.8rem);
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+.or-close .or-cta {
+  grid-column: 10 / 13;
+  justify-self: end;
+  width: 100%;
+  max-width: 260px;
+}
+
+/* ---- Footer ---- */
+.or-foot {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 18px 28px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.or-foot-links {
+  display: flex;
+  gap: 20px;
+}
+.or-foot a {
+  text-decoration: none;
+}
+.or-foot a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ---- One load move; disabled entirely for reduced motion ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .or-block {
+    animation: or-block-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .or-sheet {
+    animation: or-sheet-in 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) 0.08s both;
+  }
+}
+@keyframes or-block-in {
+  from {
+    transform: translate3d(16px, 12px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes or-sheet-in {
+  from {
+    transform: translate3d(0, 20px, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+@media (max-width: 1180px) {
+  .or-head-note {
+    display: none;
+  }
+  .or-brand {
+    grid-column: 1 / 7;
+  }
+  .or-nav {
+    grid-column: 8 / 13;
+  }
+  .or-intro {
+    grid-column: 1 / 6;
+  }
+  .or-stage {
+    grid-column: 6 / 13;
+  }
+  .or-cap--a {
+    right: -10%;
+  }
+}
+
+@media (max-width: 900px) {
+  .or-hero-body {
+    margin-top: 34px;
+  }
+  .or-intro {
+    grid-column: 1 / 13;
+    max-width: 520px;
+  }
+  .or-stage {
+    grid-column: 1 / 13;
+    margin-top: 40px;
+  }
+  .or-sheet-fig {
+    width: 80%;
+  }
+  .or-block {
+    width: 72%;
+    height: 82%;
+  }
+  .or-cap--a {
+    right: -18%;
+  }
+  .or-index-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .or-steps {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .or-steps p {
+    max-width: 48ch;
+  }
+  .or-close-title {
+    grid-column: 1 / 13;
+  }
+  .or-close .or-cta {
+    grid-column: 1 / 13;
+    justify-self: start;
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 760px) {
+  .or-head {
+    padding: 15px 20px;
+    column-gap: 10px;
+  }
+  .or-brand {
+    grid-column: 1 / 8;
+    font-size: 15px;
+  }
+  .or-nav {
+    grid-column: 8 / 13;
+    gap: 14px;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+  .or-hero {
+    padding: 30px 20px 0;
+    column-gap: 10px;
+  }
+  .or-kicker {
+    margin-bottom: 18px;
+    letter-spacing: 0.18em;
+  }
+  .or-title {
+    font-size: clamp(2.9rem, 14vw, 6rem);
+    letter-spacing: -0.06em;
+  }
+  .or-title span:first-child {
+    margin-bottom: 0.12em;
+  }
+  .or-lede {
+    max-width: 30ch;
+  }
+  .or-stage {
+    margin-top: 34px;
+    padding-bottom: 0;
+  }
+  .or-block {
+    width: 86%;
+    height: 74%;
+    top: 10px;
+  }
+  .or-sheet-fig {
+    width: 100%;
+  }
+  .or-cap {
+    position: static;
+    width: auto;
+    margin-top: 12px;
+  }
+  .or-cap--b {
+    margin-top: 10px;
+  }
+  .or-sheet-band {
+    height: 88px;
+  }
+  .or-monogram {
+    left: 16px;
+    bottom: 14px;
+    width: 54px;
+    height: 54px;
+    font-size: 18px;
+  }
+  .or-sheet-body {
+    padding: 16px 16px 14px;
+  }
+  .or-sheet-head h2 {
+    font-size: 19px;
+  }
+  .or-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 14px;
+  }
+  .or-pins {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .or-index {
+    padding: 40px 20px 0;
+  }
+  .or-worlds a {
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    padding: 12px 2px;
+  }
+  .or-world-arrow {
+    display: none;
+  }
+  .or-world-cat {
+    font-size: 14px;
+  }
+  .or-steps-band {
+    padding: 0 20px 40px;
+  }
+  .or-steps-band > .or-section-title {
+    padding: 34px 0 22px;
+  }
+  .or-close {
+    padding: 42px 20px 40px;
+  }
+  .or-foot {
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .or-grid span {
+    opacity: 0.65;
+  }
+}
+
+@media (max-width: 430px) {
+  .or-nav .or-nav-builder {
+    display: none;
+  }
+  .or-title {
+    font-size: 13.6vw;
+  }
+  .or-sheet-head h2 {
+    font-size: 18px;
+  }
+  .or-bio {
+    font-size: 16px;
+  }
+  .or-stats b {
+    font-size: 13px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Readme Builder page (scoped to the /readme-builder route, root is
+   <main class="animate-fade-in">).
+
+   Match the landing page's editorial type colouring: headlines are dark
+   purple (#2d2735) and bold/important text is solid black (#0b0b0d) so
+   users can read it at a glance instead of low-contrast washed-out tones.
+--------------------------------------------------------------------------- */
+.animate-fade-in :is(h1, h2, h3, h4, h5) {
+  color: #2d2735;
+}
+.animate-fade-in strong,
+.animate-fade-in b {
+  color: #0b0b0d;
+}
+
+/* Keep the live README document and its code pane true to the chosen
+   template theme — never force the dark-purple/black treatment there. */
+.animate-fade-in ._readmeDocument :is(h1, h2, h3, h4, h5),
+.animate-fade-in ._readmeDocument strong,
+.animate-fade-in ._readmeDocument b {
+  color: inherit;
+}
+.animate-fade-in ._readmeDocumentCode {
+  color: inherit;
+}

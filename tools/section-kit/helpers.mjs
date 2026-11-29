@@ -1,6 +1,11 @@
 /**
  * Section-kit building blocks: pure helpers shared by the five beat builders.
  *
+ * Part of the section kit derived from the GitSkins README template system
+ * (gitskins.com) conventions. Independent implementation, not a copy of
+ * GitSkins source. See readme rules.md for the measured conventions.
+ * SPDX-License-Identifier: MIT
+ *
  * Everything here is browser-safe (no Node or DOM APIs) except the numeric
  * formatting, which uses Intl and is available in both. Text "measurement" is a
  * conservative character-width estimate so builders produce predictable layouts

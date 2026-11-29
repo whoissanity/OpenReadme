@@ -1,0 +1,198 @@
+{
+  "slug": "community-jose-guilherme-paes-rodrigues-9v2b",
+  "label": "José Guilherme Paes Rodrigues",
+  "username": "whoissanity",
+  "captured": "2026-11-29T10:10:40.520Z",
+  "markdownSource": "template-payload:community-jose-guilherme-paes-rodrigues-9v2b",
+  "markdownBytes": 2247,
+  "codeTabBytes": 2247,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "community-jose-guilherme-paes-rodrigues-9v2b",
+    "label": "José Guilherme Paes Rodrigues",
+    "description": "Estudante de Análise e Desenvolvimento de Sistemas focado em construir sistemas na parte do servidor",
+    "pricing": "free",
+    "category": "creative",
+    "theme": "neon",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/media/template-covers/jose-guilherme-paes-rodrigues-9v2b/1795654846355-card.webp",
+    "sections": [
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-header",
+        "type": "header"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-about",
+        "type": "about"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-skills",
+        "type": "skills"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-stats",
+        "type": "stats"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-projects",
+        "type": "projects"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-connect",
+        "type": "connect"
+      },
+      {
+        "id": "community-jose-guilherme-paes-rodrigues-9v2b-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 11,
+    "likes": 2
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-hero-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/hero?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14452,
+      "alt": "whoissanity hero visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 1,
+      "name": "02-python-3776ab-base-dark.svg",
+      "src": "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1854,
+      "alt": "Python",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "python",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 2,
+      "name": "03-html5-e34f26-base-dark.svg",
+      "src": "https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 980,
+      "alt": "HTML",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "html5",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 3,
+      "name": "04-typescript-007acc-base-dark.svg",
+      "src": "https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 2280,
+      "alt": "TypeScript",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "typescript",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 4,
+      "name": "05-javascript-f7df1e-base-dark.svg",
+      "src": "https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1864,
+      "alt": "JavaScript",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "javascript",
+        "logoColor": "black"
+      }
+    },
+    {
+      "index": 5,
+      "name": "06-shell-4eaa25-base-dark.svg",
+      "src": "https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 3252,
+      "alt": "Shell",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "gnubash",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 6,
+      "name": "07-css3-1572b6-base-dark.svg",
+      "src": "https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 433,
+      "alt": "CSS",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "css3",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 7,
+      "name": "08-c-00599c-base-dark.svg",
+      "src": "https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white",
+      "status": 200,
+      "contentType": "image/svg+xml;charset=utf-8",
+      "bytes": 1554,
+      "alt": "C++",
+      "params": {
+        "style": "for-the-badge",
+        "logo": "cplusplus",
+        "logoColor": "white"
+      }
+    },
+    {
+      "index": 8,
+      "name": "09-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9145,
+      "alt": "whoissanity projects visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    },
+    {
+      "index": 9,
+      "name": "10-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7633,
+      "alt": "whoissanity social visual",
+      "params": {
+        "username": "whoissanity",
+        "theme": "neon",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4"
+      }
+    }
+  ]
+}

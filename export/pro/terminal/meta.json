@@ -1,0 +1,175 @@
+{
+  "slug": "terminal",
+  "label": "Terminal",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:31:06.051Z",
+  "markdownSource": "template-payload:terminal",
+  "markdownBytes": 6411,
+  "codeTabBytes": 816,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "terminal",
+    "label": "Terminal",
+    "description": "Your whole profile as terminal windows",
+    "pricing": "paid",
+    "category": "technical",
+    "theme": "github-dark",
+    "previewMode": "section-stack",
+    "animated": false,
+    "previewAsset": "/template-previews/terminal-v2.webp?v=3",
+    "sections": [
+      {
+        "id": "header",
+        "type": "header"
+      },
+      {
+        "id": "about",
+        "type": "about"
+      },
+      {
+        "id": "skills",
+        "type": "skills"
+      },
+      {
+        "id": "projects",
+        "type": "projects"
+      },
+      {
+        "id": "stats",
+        "type": "stats"
+      },
+      {
+        "id": "heatmap",
+        "type": "heatmap"
+      },
+      {
+        "id": "connect",
+        "type": "connect"
+      }
+    ],
+    "saves": 14,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-portrait-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/portrait?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&color=1&v=terminal-portrait-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 136432,
+      "alt": "sanity. animated terminal portrait",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "color": "1",
+        "v": "terminal-portrait-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-portrait-base-light.svg",
+      "lightBytes": 136432
+    },
+    {
+      "index": 1,
+      "name": "02-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stack?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&v=terminal-stack-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 3617,
+      "alt": "sanity. terminal toolchain",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "v": "terminal-stack-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-stack-base-light.svg",
+      "lightBytes": 3617
+    },
+    {
+      "index": 2,
+      "name": "03-projects-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/projects?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&repos=whoissanity%2FEkta-Search&v=terminal-projects-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9451,
+      "alt": "sanity. terminal project launchpad",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "repos": "whoissanity/Ekta-Search",
+        "v": "terminal-projects-1",
+        "mode": "dark"
+      },
+      "lightName": "03-projects-base-light.svg",
+      "lightBytes": 9484
+    },
+    {
+      "index": 3,
+      "name": "04-stats-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/stats?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&style=terminal&v=terminal-stats-1&mode=dark&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 5178,
+      "alt": "sanity. terminal contribution statistics",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "style": "terminal",
+        "v": "terminal-stats-1",
+        "mode": "dark",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-stats-base-light.svg",
+      "lightBytes": 5178
+    },
+    {
+      "index": 4,
+      "name": "05-heatmap-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/heatmap?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=terminal-heatmap-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 213825,
+      "alt": "sanity. terminal contribution graph",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "terminal-heatmap-1",
+        "mode": "dark"
+      },
+      "lightName": "05-heatmap-base-light.svg",
+      "lightBytes": 213858
+    },
+    {
+      "index": 5,
+      "name": "06-social-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/social?username=whoissanity&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F238437060%3Fv%3D4&v=terminal-social-1&mode=dark",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 7934,
+      "alt": "sanity. terminal contact links",
+      "params": {
+        "username": "whoissanity",
+        "theme": "github-dark",
+        "avatar": "https://avatars.githubusercontent.com/u/238437060?v=4",
+        "v": "terminal-social-1",
+        "mode": "dark"
+      },
+      "lightName": "06-social-base-light.svg",
+      "lightBytes": 7959
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:55.731Z"
+}

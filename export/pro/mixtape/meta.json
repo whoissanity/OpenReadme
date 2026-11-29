@@ -1,0 +1,144 @@
+{
+  "slug": "mixtape",
+  "label": "Mixtape",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:26:36.250Z",
+  "markdownSource": "template-payload:mixtape",
+  "markdownBytes": 2469,
+  "codeTabBytes": 844,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "mixtape",
+    "label": "Mixtape",
+    "description": "A cassette of your greatest repos, with a 52-week equalizer",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/mixtape.webp?v=3",
+    "sections": [
+      {
+        "id": "tape-main",
+        "type": "header"
+      },
+      {
+        "id": "tape-about",
+        "type": "about"
+      },
+      {
+        "id": "tape-projects",
+        "type": "projects"
+      },
+      {
+        "id": "tape-stack",
+        "type": "skills"
+      },
+      {
+        "id": "tape-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "tape-connect",
+        "type": "connect"
+      },
+      {
+        "id": "tape-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 12,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-mix-tape-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/mix-tape?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 25398,
+      "alt": "sanity.'s repositories as a mixtape",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-mix-tape-base-light.svg",
+      "lightBytes": 25398
+    },
+    {
+      "index": 1,
+      "name": "02-tape-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tape-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6029,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-tape-about-base-light.svg",
+      "lightBytes": 6029
+    },
+    {
+      "index": 2,
+      "name": "03-tape-list-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tape-list?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 9138,
+      "alt": "sanity.'s projects by stars",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-tape-list-base-light.svg",
+      "lightBytes": 9138
+    },
+    {
+      "index": 3,
+      "name": "04-tape-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tape-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 18287,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-tape-stack-base-light.svg",
+      "lightBytes": 18287
+    },
+    {
+      "index": 4,
+      "name": "05-tape-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/tape-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6549,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-tape-log-base-light.svg",
+      "lightBytes": 6549
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:24.394Z"
+}

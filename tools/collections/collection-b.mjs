@@ -86,9 +86,8 @@ export function renderLabReport(profile, theme = "zen") {
   const repos = profile?.pinnedRepos ?? [];
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Lab report for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
-  const title = `${profile?.name ?? "Subject"} — ACADEMIC RECORD, ${new Date().getFullYear()}`;
-  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(title)}</text>`);
-  rows.push(`<text x="${pad}" y="88" font-family="${SANS}" font-size="15" fill="${c.muted}">${escapeXml(`${profile?.company ?? "independent"}${profile?.location ? " · " + profile?.location : ""}`)}</text>`);
+  rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="30" font-weight="700" fill="${c.ink}">LAB REPORT</text>`);
+  rows.push(`<text x="${pad}" y="88" font-family="${SANS}" font-size="15" fill="${c.muted}">${escapeXml(`${profile?.name ?? "Subject"} — ACADEMIC RECORD, ${new Date().getFullYear()} · ${profile?.company ?? "independent"}${profile?.location ? " · " + profile?.location : ""}`)}</text>`);
   rows.push(`<rect x="${pad}" y="102" width="120" height="3" fill="${c.accent}"/>`);
 
   // Left column: figure plates for the top languages (proportional area).
@@ -175,7 +174,7 @@ export function renderSeismograph(profile, theme = "midnight") {
       `</g>`,
     );
     // Burst magnitude marker under each lane = real contribution units.
-    rows.push(`<text x="${lx + laneW / 2}" y="${rollY + rollH - 18}" font-family="${MONO}" font-size="9" text-anchor="middle" fill="${c.muted}">${escapeXml(String(Math.round((bursts ? bursts : 0) / lanes)))}</text>`);
+    rows.push(`<text x="${lx + laneW / 2}" y="${rollY + rollH - 18}" font-family="${MONO}" font-size="11" text-anchor="middle" fill="${c.muted}">${escapeXml(String(Math.round((bursts ? bursts : 0) / lanes)))}</text>`);
   }
   rows.push(`</g>`);
 

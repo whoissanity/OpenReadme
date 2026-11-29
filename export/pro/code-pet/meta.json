@@ -1,0 +1,146 @@
+{
+  "slug": "code-pet",
+  "label": "Code Pet",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:26:11.454Z",
+  "markdownSource": "template-payload:code-pet",
+  "markdownBytes": 2483,
+  "codeTabBytes": 847,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "code-pet",
+    "label": "Code Pet",
+    "description": "A creature that grows with your commits, glows after a full year and sleeps when you stop",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/code-pet.webp?v=3",
+    "sections": [
+      {
+        "id": "pet-main",
+        "type": "header"
+      },
+      {
+        "id": "pet-about",
+        "type": "about"
+      },
+      {
+        "id": "pet-projects",
+        "type": "projects"
+      },
+      {
+        "id": "pet-stack",
+        "type": "skills"
+      },
+      {
+        "id": "pet-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "pet-connect",
+        "type": "connect"
+      },
+      {
+        "id": "pet-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 10,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-pet-device-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pet-device?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 14060,
+      "alt": "sanity.'s code pet",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-pet-device-base-light.svg",
+      "lightBytes": 14060
+    },
+    {
+      "index": 1,
+      "name": "02-pet-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pet-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6351,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-pet-about-base-light.svg",
+      "lightBytes": 6351
+    },
+    {
+      "index": 2,
+      "name": "03-pet-card-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pet-card?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1903,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-pet-card-base-light.svg",
+      "lightBytes": 1903
+    },
+    {
+      "index": 3,
+      "name": "04-pet-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pet-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 11097,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-pet-stack-base-light.svg",
+      "lightBytes": 11097
+    },
+    {
+      "index": 4,
+      "name": "05-pet-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/pet-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 26066,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-pet-log-base-light.svg",
+      "lightBytes": 26066
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:16.124Z"
+}

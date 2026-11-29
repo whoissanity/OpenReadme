@@ -1,0 +1,146 @@
+{
+  "slug": "holo-card",
+  "label": "Holo Card",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:25:21.481Z",
+  "markdownSource": "template-payload:holo-card",
+  "markdownBytes": 2314,
+  "codeTabBytes": 1220,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "holo-card",
+    "label": "Holo Card",
+    "description": "A holographic collector card of you, then the whole collection in foil",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/holo-card.webp?v=3",
+    "sections": [
+      {
+        "id": "holo-main",
+        "type": "header"
+      },
+      {
+        "id": "holo-about",
+        "type": "about"
+      },
+      {
+        "id": "holo-projects",
+        "type": "projects"
+      },
+      {
+        "id": "holo-stack",
+        "type": "skills"
+      },
+      {
+        "id": "holo-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "holo-connect",
+        "type": "connect"
+      },
+      {
+        "id": "holo-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 12,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-holo-id-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/holo-id?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 20247,
+      "alt": "sanity.'s holographic collector card",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-holo-id-base-light.svg",
+      "lightBytes": 20247
+    },
+    {
+      "index": 1,
+      "name": "02-holo-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/holo-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 6100,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-holo-about-base-light.svg",
+      "lightBytes": 6100
+    },
+    {
+      "index": 2,
+      "name": "03-holo-card-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/holo-card?username=whoissanity&i=0&r=Ekta-Search&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 1909,
+      "alt": "Ekta-Search: Search Bangladesh PC parts across 8 retailers with real-time price comparison, compatibility-aware PC builder, and community-driven insights.",
+      "params": {
+        "username": "whoissanity",
+        "i": "0",
+        "r": "Ekta-Search",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-holo-card-base-light.svg",
+      "lightBytes": 1909
+    },
+    {
+      "index": 3,
+      "name": "04-holo-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/holo-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 10827,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-holo-stack-base-light.svg",
+      "lightBytes": 10827
+    },
+    {
+      "index": 4,
+      "name": "05-holo-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/holo-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 25816,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-holo-log-base-light.svg",
+      "lightBytes": 25816
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:21.248Z"
+}

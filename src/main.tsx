@@ -23,6 +23,7 @@ import "./source/HomeMotion.DjG5WKPF.css";
 import "./source/HomeNext.BKu74Ia3.css";
 import "./source/templates.D5jWQ9n6.css";
 import "./palette.css";
+import "./site/openreadme.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

@@ -13,7 +13,10 @@
  * Built against the shared section kit (tools/section-kit) — those files are
  * owned and final; this file only imports them. Real profile fields only, no
  * invented content. All user text is escaped exactly ONCE with the shared
- * escapeXml(); we never .replace(/\"/g,'&quot;') on already-built markup.
+ * escapeXml(); we never double-escape already-built markup.
+ *
+ * License: original work for ReadmeSkins. MIT. Depends on tools/section-kit
+ * (see its header for its own license and attribution).
  */
 import { tokensFor } from "../section-kit/tokens.mjs";
 import { escapeXml, textWidth, wrapText } from "../section-kit/helpers.mjs";
@@ -369,8 +372,8 @@ export function renderTastingMenu(profile, theme = "satan") {
   const W = 1586, H = 992, pad = 72, inside = W - pad * 2;
   const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
-  rows.push(`<text x="${pad}" y="64" font-family="${SANS}" font-size="40" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name || "The menu")}</text>`);
-  rows.push(`<text x="${pad}" y="94" font-family="${SANS}" font-size="15" font-style="italic" fill="${c.muted}">${escapeXml((profile?.bio || "a career, served course by course").slice(0, 80))}</text>`);
+  rows.push(`<text x="${pad}" y="64" font-family="${SANS}" font-size="40" font-weight="700" fill="${c.ink}">TASTING MENU</text>`);
+  rows.push(`<text x="${pad}" y="94" font-family="${SANS}" font-size="15" font-style="italic" fill="${c.muted}">${escapeXml(`${profile?.name || "a career"} — ${(profile?.bio || "a career, served course by course").slice(0, 80)}`)}</text>`);
 
   // Menu card: a bordered card holding the courses.
   const cardTop = 132, cardH = 640, cardW = inside + 48;

@@ -91,9 +91,9 @@ export default function TemplateCard({
           </span>
         ) : null}
         <div className="_templateTags_81oiv_139">
-          <small className={template.pricing === "paid" ? "_paidTag_81oiv_163" : "_freeTag_81oiv_163"}>
-            {template.pricing === "paid" ? "Pro" : "Free"}
-          </small>
+          {template.pricing === "paid" ? (
+            <small className="_paidTag_81oiv_163">Pro</small>
+          ) : null}
           {template.animated ? (
             <small className="_animatedTag_81oiv_317">Animated</small>
           ) : (

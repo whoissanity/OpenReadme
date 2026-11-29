@@ -1,0 +1,144 @@
+{
+  "slug": "arcade-cabinet",
+  "label": "Arcade Cabinet",
+  "username": "whoissanity",
+  "captured": "2026-11-27T18:27:38.946Z",
+  "markdownSource": "template-payload:arcade",
+  "markdownBytes": 2529,
+  "codeTabBytes": 801,
+  "notes": [
+    "download skipped: gated behind sign-in"
+  ],
+  "template": {
+    "id": "arcade",
+    "label": "Arcade Cabinet",
+    "description": "Your contribution graph as an arcade level, repos as high scores",
+    "pricing": "paid",
+    "category": "creative",
+    "theme": "github-dark",
+    "previewMode": "full-readme",
+    "animated": true,
+    "previewAsset": "/template-previews/arcade.webp?v=3",
+    "sections": [
+      {
+        "id": "arcade-main",
+        "type": "header"
+      },
+      {
+        "id": "arcade-about",
+        "type": "about"
+      },
+      {
+        "id": "arcade-projects",
+        "type": "projects"
+      },
+      {
+        "id": "arcade-stack",
+        "type": "skills"
+      },
+      {
+        "id": "arcade-log",
+        "type": "heatmap"
+      },
+      {
+        "id": "arcade-connect",
+        "type": "connect"
+      },
+      {
+        "id": "arcade-footer",
+        "type": "custom"
+      }
+    ],
+    "saves": 7,
+    "likes": 0
+  },
+  "previewText": "",
+  "images": [
+    {
+      "index": 0,
+      "name": "01-arcade-cabinet-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/arcade-cabinet?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 72810,
+      "alt": "An arcade game played across my contribution graph",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "01-arcade-cabinet-base-light.svg",
+      "lightBytes": 72810
+    },
+    {
+      "index": 1,
+      "name": "02-arcade-about-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/arcade-about?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 56698,
+      "alt": "About sanity.: Frontend or full-stack engineer",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "02-arcade-about-base-light.svg",
+      "lightBytes": 56698
+    },
+    {
+      "index": 2,
+      "name": "03-arcade-scores-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/arcade-scores?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 44227,
+      "alt": "High scores: my most-starred repositories",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "03-arcade-scores-base-light.svg",
+      "lightBytes": 44227
+    },
+    {
+      "index": 3,
+      "name": "04-arcade-stack-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/arcade-stack?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 23228,
+      "alt": "Languages: Python, HTML, TypeScript, JavaScript, Shell, CSS",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "04-arcade-stack-base-light.svg",
+      "lightBytes": 23228
+    },
+    {
+      "index": 4,
+      "name": "05-arcade-log-base-dark.svg",
+      "src": "https://www.gitskins.com/api/section/arcade-log?username=whoissanity&mode=dark&v=2026-11-11&pv=wwnfoMYJ6r37pXXe",
+      "status": 200,
+      "contentType": "image/svg+xml; charset=utf-8",
+      "bytes": 31647,
+      "alt": "The last 26 weeks of contributions, the streak and the year",
+      "params": {
+        "username": "whoissanity",
+        "mode": "dark",
+        "v": "2026-11-11",
+        "pv": "wwnfoMYJ6r37pXXe"
+      },
+      "lightName": "05-arcade-log-base-light.svg",
+      "lightBytes": 31647
+    }
+  ],
+  "lightPass": "2026-11-27T18:33:09.627Z"
+}

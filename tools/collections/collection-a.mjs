@@ -7,6 +7,9 @@
  * a board has columns, a thermal print has a scale. Built against the shared
  * section kit (tools/section-kit) from real data-layer profile fields.
  *
+ * License: original work for ReadmeSkins. MIT. Depends on tools/section-kit
+ * (see its header for its own license and attribution).
+ *
  * Templates:
  *   1  Drafting Table (L)  engineering blueprint: dimensioned hero + title block
  *   2  Spec Sheet     (M)  nutrition label: ingredient stack + contribution barcode
@@ -66,8 +69,8 @@ export function renderDraftTable(profile, theme = "midnight") {
   rows.push(`<text x="${tbX + 12}" y="${tbY + 66}" font-family="${MONO}" font-size="10" fill="${c.accent}">${escapeXml("SHEET 1 OF 1 · NTS")}</text>`);
   // dimensioned hero: the name as a measured elevation on a ground line
   const heroX = PAD + 120;
-  rows.push(`<text x="${heroX}" y="180" font-family="${SANS}" font-size="64" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "Name")}</text>`);
-  rows.push(`<text x="${heroX}" y="212" font-family="${MONO}" font-size="16" fill="${c.muted}">${escapeXml(profile?.bio ?? "An open-source blueprint")}</text>`);
+  rows.push(`<text x="${heroX}" y="180" font-family="${SANS}" font-size="64" font-weight="700" fill="${c.ink}">DRAFTING TABLE</text>`);
+  rows.push(`<text x="${heroX}" y="212" font-family="${MONO}" font-size="16" fill="${c.muted}">${escapeXml(`${profile?.name ?? "Name"} · ${profile?.bio ?? "An open-source blueprint"}`)}</text>`);
   // vertical datum lines around the name + dimension
   rows.push(dimension(heroX - 40, heroX + 40 + (profile?.name?.length ?? 4) * 34, 60, 240, profile?.name?.length ? `${profile.name.length} GLYPHS` : "SIZE", c));
   // section drawings: the repos as elevation sketches (bars + measure notes)
@@ -92,8 +95,8 @@ export function renderSpecSheet(profile, theme = "zen") {
   const c = tokensFor(theme);
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} spec sheet`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   // the ingredient stack panel (languages as a horizontal ingredient bar)
-  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "Open-source")}</text>`);
-  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="14" fill="${c.muted}">${escapeXml("NUTRITION FACTS · PER REPOSITORY")}</text>`);
+  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="30" font-weight="700" fill="${c.ink}">SPEC SHEET</text>`);
+  rows.push(`<text x="${PAD}" y="92" font-family="${MONO}" font-size="14" fill="${c.muted}">${escapeXml(`${profile?.name ?? "Open-source"} · NUTRITION FACTS · PER REPOSITORY`)}</text>`);
   rows.push(`<rect x="${PAD}" y="112" width="${W - PAD * 2}" height="3" fill="${c.border}"/>`);
   rows.push(`<rect x="${PAD}" y="112" width="100" height="3" fill="${c.accent}"/>`);
   // ingredient bars (languages)
@@ -125,8 +128,8 @@ export function renderSpecSheet(profile, theme = "zen") {
 export function renderOpenLedger(profile, theme = "zen") {
   const c = tokensFor(theme);
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} ledger`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${PAD}" y="64" font-family="${MONO}" font-size="28" font-weight="700" fill="${c.ink}">${escapeXml(`ledger: ${profile?.name ?? "you"}`)}</text>`);
-  rows.push(`<text x="${PAD}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalRepos ?? 0} accounts · ${profile?.totalContributions ?? 0} transactions`)}</text>`);
+  rows.push(`<text x="${PAD}" y="64" font-family="${MONO}" font-size="28" font-weight="700" fill="${c.ink}">OPEN LEDGER</text>`);
+  rows.push(`<text x="${PAD}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.name ?? "you"} · ${profile?.totalRepos ?? 0} accounts · ${profile?.totalContributions ?? 0} transactions`)}</text>`);
   rows.push(`<rect x="${PAD}" y="104" width="100" height="3" fill="${c.accent}"/>`);
   // header row
   let y = 160;
@@ -161,8 +164,8 @@ export function renderSprintBoard(profile, theme = "aurora") {
   ];
   const colWidth = (W - PAD * 2 - 40) / 3;
   const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "You"} sprint board`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
-  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="28" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "Your"} sprint`)}</text>`);
-  rows.push(`<text x="${PAD}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`SPRINT ${profile?.totalContributions ?? 0} · ${(profile?.languages ?? []).slice(0, 3).map((l) => l.name).join(" · ")}`)}</text>`);
+  rows.push(`<text x="${PAD}" y="64" font-family="${SANS}" font-size="28" font-weight="700" fill="${c.ink}">SPRINT BOARD</text>`);
+  rows.push(`<text x="${PAD}" y="90" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.name ?? "You"} · SPRINT ${profile?.totalContributions ?? 0} · ${(profile?.languages ?? []).slice(0, 3).map((l) => l.name).join(" · ")}`)}</text>`);
   cols.forEach((col, i) => {
     const x = PAD + i * (colWidth + 20);
     rows.push(`<rect x="${x}" y="120" width="${colWidth}" height="${H - 200}" fill="${c.panel}" stroke="${c.border}" rx="10"/>`);
