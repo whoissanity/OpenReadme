@@ -71,21 +71,16 @@ export default function TemplatePanel({
     if (!grid) return;
 
     const handleWheel = (event: WheelEvent) => {
-      const horizontal = event.shiftKey || Math.abs(event.deltaX) > Math.abs(event.deltaY);
-      const axis = horizontal ? "scrollLeft" : "scrollTop";
-      const delta = horizontal ? event.deltaX || event.deltaY : event.deltaY;
+      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
       if (delta === 0) return;
 
-      const dimension = horizontal ? grid.clientWidth : grid.clientHeight;
-      const multiplier = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? dimension : 1;
-      const maxScroll = horizontal
-        ? grid.scrollWidth - grid.clientWidth
-        : grid.scrollHeight - grid.clientHeight;
-      const nextScroll = Math.max(0, Math.min(maxScroll, grid[axis] + delta * multiplier));
-      if (nextScroll === grid[axis]) return;
+      const multiplier = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? grid.clientWidth : 1;
+      const maxScroll = grid.scrollWidth - grid.clientWidth;
+      const nextScroll = Math.max(0, Math.min(maxScroll, grid.scrollLeft + delta * multiplier));
+      if (nextScroll === grid.scrollLeft) return;
 
       event.preventDefault();
-      grid[axis] = nextScroll;
+      grid.scrollLeft = nextScroll;
     };
 
     grid.addEventListener("wheel", handleWheel, { passive: false });
@@ -96,12 +91,12 @@ export default function TemplatePanel({
     <section className="_templatePanel_81oiv_109" aria-labelledby="template-list-title">
       <div className="_panelHeading_81oiv_112">
         <div>
-          <p className="_panelEyebrow_81oiv_17">Choose a starting point</p>
+          <p className="_panelEyebrow_81oiv_17">The template index</p>
           <h2 id="template-list-title">
-            Templates
+            Find your format
             <span className="_sectionIndexMicro" aria-hidden="true">
               <MicrographicMark symbol="dotted-ring" />
-              <span>01 / TEMPLATES</span>
+              <span>02 / LIBRARY</span>
             </span>
           </h2>
         </div>

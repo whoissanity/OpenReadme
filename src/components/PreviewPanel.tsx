@@ -57,13 +57,13 @@ export default function PreviewPanel({
       <div className="_previewHeading_81oiv_112">
         <div>
           <p className="_panelEyebrow_81oiv_17">
-            <span className="_liveDot_81oiv_171" /> Live preview
+            <span className="_liveDot_81oiv_171" /> Selected README
           </p>
           <h2 id="live-preview-title">
             {template.label}
             <span className="_sectionIndexMicro" aria-hidden="true">
               <MicrographicMark symbol="registration" />
-              <span>02 / PREVIEW</span>
+              <span>01 / CANVAS</span>
             </span>
             <button
               type="button"

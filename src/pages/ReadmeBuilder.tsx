@@ -131,10 +131,10 @@ export default function ReadmeBuilder() {
         <div className="_main_81oiv_15">
           <section className="_hero_81oiv_16">
             <div>
-              <p className="_eyebrow_81oiv_17">GitHub README builder</p>
-              <h1>Your next README starts here.</h1>
+              <p className="_eyebrow_81oiv_17">The profile workshop · 01</p>
+              <h1>Give your profile a front page.</h1>
               <p className="_heroCopy_81oiv_19">
-                Choose a look. Make it yours with your GitHub profile.
+                Start with a layout, then make the README feel unmistakably yours.
               </p>
               <button type="button" className="_demoLink_81oiv_280">
                 <svg width={14} height={14} viewBox="0 0 24 24" aria-hidden="true">
@@ -154,7 +154,7 @@ export default function ReadmeBuilder() {
                   : `${SOURCE}/readme-builder`;
               }}
             >
-              <label htmlFor="direct-onboarding-username">GitHub username</label>
+              <label htmlFor="direct-onboarding-username">Start with a GitHub profile</label>
               <div className="_usernameInputWrap_81oiv_22">
                 <span aria-hidden="true">@</span>
                 <input
