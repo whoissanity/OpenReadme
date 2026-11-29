@@ -2,9 +2,19 @@
 // Poster surface (flat lavender blocks, paper grain, framed captions) on a
 // strict 12-column grid with schoolbook hairlines. The hero visual is a real
 // README sample drawn from the sample profile, not a photograph.
+import { useEffect, useRef } from "react";
 import { sampleProfile, sampleUsername, templates } from "../data/readmeBuilder";
 
 const SOURCE = "https://www.gitskins.com";
+
+function templatePreview(template: (typeof templates)[number]): string | null {
+  const imageTag = /<img\b[^>]*\bsrc=["']([^"']+)["']/i.exec(template.markdown)?.[1];
+  const markdownImage = /!\[[^\]]*\]\(([^)\s]+)/.exec(template.markdown)?.[1];
+  const candidate = template.previewAsset ?? imageTag ?? markdownImage;
+  return candidate && (/^https:\/\//i.test(candidate) || (candidate.startsWith("/") && !candidate.startsWith("//")))
+    ? candidate
+    : null;
+}
 
 const exact = new Intl.NumberFormat("en");
 const compact = new Intl.NumberFormat("en", {
@@ -44,6 +54,28 @@ const steps = [
 ];
 
 export default function HomeMarkup() {
+  const worldsViewportRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const viewport = worldsViewportRef.current;
+    if (!viewport) return;
+
+    const onWheel = (event: WheelEvent) => {
+      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      if (!delta) return;
+
+      const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+      const canScroll = delta > 0 ? viewport.scrollLeft < maxScroll : viewport.scrollLeft > 0;
+      if (!canScroll) return;
+
+      event.preventDefault();
+      viewport.scrollLeft += delta;
+    };
+
+    viewport.addEventListener("wheel", onWheel, { passive: false });
+    return () => viewport.removeEventListener("wheel", onWheel);
+  }, []);
+
   return (
     <main className="or-page" id="main">
       <a className="or-skip" href="#or-hero">
@@ -254,19 +286,39 @@ export default function HomeMarkup() {
           </p>
         </div>
 
-        <div className="or-worlds-viewport" role="region" aria-label="Browse all README templates">
+        <div
+          className="or-worlds-viewport"
+          role="region"
+          aria-label="Browse all README templates"
+          tabIndex={0}
+          ref={worldsViewportRef}
+        >
           <ul className="or-worlds">
-            {templates.map((template, index) => (
-              <li key={template.id}>
-                <a href={`/readme-builder?template=${encodeURIComponent(template.id)}`}>
-                  <span className="or-world-n">{String(index + 1).padStart(2, "0")}</span>
-                  <span className="or-world-name">{template.label}</span>
-                  <span className="or-world-cat">{template.category.replace(/-/g, " ")}</span>
-                  <span className="or-world-desc">{template.description}</span>
-                  <span className="or-world-arrow" aria-hidden="true">→</span>
-                </a>
-              </li>
-            ))}
+            {templates.map((template, index) => {
+              const preview = templatePreview(template);
+              return (
+                <li key={template.id}>
+                  <a href={`/readme-builder?template=${encodeURIComponent(template.id)}`}>
+                    {preview ? (
+                      <span className="or-world-preview">
+                        <img src={preview} alt={`${template.label} README preview`} loading="lazy" decoding="async" />
+                      </span>
+                    ) : (
+                      <span className="or-world-preview or-world-preview--empty" aria-hidden="true">
+                        Preview unavailable
+                      </span>
+                    )}
+                    <span className="or-world-heading">
+                      <span className="or-world-n">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="or-world-name">{template.label}</span>
+                      <span className="or-world-arrow" aria-hidden="true">→</span>
+                    </span>
+                    <span className="or-world-cat">{template.category.replace(/-/g, " ")}</span>
+                    <span className="or-world-desc">{template.description}</span>
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </div>
         <p className="or-scroll-hint">Scroll sideways to explore all {templates.length} templates →</p>

@@ -39,6 +39,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Special Gothic Expanded One";
+  src: url("https://hebbkx1anhila5yf.public.blob.vercel-storage.com/SpecialGothicExpandedOne-Regular-7Tw4usQuFd6kweSI8kOn2VUjUJ2TP0.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 .or-page {
   --paper: #d9d6d2;
   --ink: #2d2735;
@@ -1192,4 +1200,283 @@
 }
 .animate-fade-in ._readmeDocumentCode {
   color: inherit;
+}
+
+:root {
+  --font-display: "Special Gothic Expanded One", "Space Grotesk Variable", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --accent: #7555a5;
+  --accent-light: #a185c8;
+  --accent-dark: #533778;
+  --accent-muted: #7555a526;
+  --accent-glow: #7555a559;
+  --border-accent: #7555a566;
+  --accent-gradient: linear-gradient(180deg, #9c7bc0 0%, #7555a5 100%);
+  --shadow-accent: 0 8px 22px -8px #7555a58c;
+  --mk-accent: #7555a5;
+  --mk-accent-light: #9c7bc0;
+  --mk-accent-deep: #533778;
+  --mk-focus: #68488f;
+  --mk-blue: #7555a5;
+  --mk-blue-2: #9c7bc0;
+  --mk-blue-ink: #4c306d;
+}
+
+.animate-fade-in :is([class^="_page_"], .mk) {
+  --mk-accent: #7555a5;
+  --mk-accent-light: #9c7bc0;
+  --mk-accent-deep: #533778;
+  --mk-focus: #68488f;
+  --mk-blue: #7555a5;
+  --mk-blue-2: #9c7bc0;
+  --mk-blue-ink: #4c306d;
+}
+
+.or-title,
+.or-section-title,
+.or-close-title {
+  font-family: "Special Gothic Expanded One", "Unbounded", sans-serif;
+}
+
+.or-cap {
+  max-width: 280px;
+  padding: 12px 14px;
+  color: #17141c;
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.or-worlds-viewport:focus-visible {
+  outline: 3px solid var(--lav);
+  outline-offset: 4px;
+}
+
+.or-worlds a {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  min-height: 0;
+  height: 100%;
+  padding: 12px;
+}
+
+.or-world-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.58;
+  overflow: hidden;
+  border: 1px solid var(--frame);
+  background: #e3d9f1;
+}
+
+.or-world-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.or-world-preview--empty {
+  display: grid;
+  place-items: center;
+  color: #39333f;
+  font-size: 12px;
+}
+
+.or-world-heading {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 20px;
+  align-items: center;
+  gap: 8px;
+}
+
+.or-world-cat {
+  margin-left: 38px;
+  color: #4b4352;
+}
+
+.or-world-desc {
+  margin-left: 38px;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.or-worlds-viewport:focus-visible .or-worlds li:focus-within {
+  outline: 2px solid var(--lav);
+  outline-offset: -2px;
+}
+
+.or-scroll-hint {
+  margin: 10px 0 38px;
+}
+
+.animate-fade-in :is(h1, h2) {
+  font-family: var(--font-display), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+.animate-fade-in ._page_81oiv_1 {
+  --green: #7555a5;
+  --green-bright: #9c7bc0;
+}
+
+.animate-fade-in ._overlay_1xofh_8 {
+  --accent: #7555a5;
+  --mk-shadow-blue: 0 16px 40px -14px #7555a56b;
+}
+
+.animate-fade-in :is(
+  ._usernameInputWrap_81oiv_22 > span,
+  ._profileLink_81oiv_48,
+  ._addOnOn_81oiv_62,
+  ._roastScore_81oiv_74[data-tone="good"],
+  ._readyState_81oiv_177 > span:first-child,
+  ._successMark_81oiv_215,
+  ._animatedTag_81oiv_317,
+  ._matchButton_81oiv_341,
+  ._shareOwn_81oiv_342 a,
+  ._inlineLink_81oiv_372
+) {
+  color: #68488f;
+}
+
+.animate-fade-in ._addOnOn_81oiv_62 {
+  border-color: #7555a5;
+}
+
+.animate-fade-in ._roastChecklist_81oiv_71 input {
+  accent-color: #7555a5;
+}
+
+.animate-fade-in :is(
+  ._usernameInputWrap_81oiv_22 button,
+  ._primaryAction_81oiv_25,
+  ._emptyCta_81oiv_37,
+  ._architectureForm_81oiv_92 button[type="submit"],
+  ._dialogPrimary_81oiv_191,
+  ._exportFirstButton_81oiv_205,
+  ._successUpgrade_81oiv_216 button,
+  ._addOnCount_81oiv_67,
+  ._saveButtonOn_81oiv_311,
+  ._pickPreviewLabel_81oiv_231 small,
+  ._whatsNewBadge_81oiv_349
+) {
+  background: #7555a5;
+  box-shadow: 0 12px 24px -16px #7555a58c;
+}
+
+.animate-fade-in ._architectureForm_81oiv_92 button[type="submit"] {
+  border-color: #7555a5;
+}
+
+.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128,
+.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128:hover {
+  color: #fff;
+  background: #7555a5;
+  border-color: #7555a5;
+}
+
+.animate-fade-in ._templateCardSelected_81oiv_140 {
+  border-color: #7555a5;
+  box-shadow: 0 0 0 2px #7555a52e, 0 15px 32px -25px #7555a5b3;
+}
+
+.animate-fade-in :is(
+  ._filters_81oiv_125 button:hover,
+  ._secondaryAction_81oiv_178:hover,
+  ._pickPreviewCard_81oiv_227:hover,
+  ._pickPreviewCard_81oiv_227:focus-visible
+) {
+  border-color: #7555a5;
+}
+
+.animate-fade-in ._filters_81oiv_125 button:hover,
+.animate-fade-in ._secondaryAction_81oiv_178:hover {
+  color: #68488f;
+}
+
+.animate-fade-in :is(
+  ._filters_81oiv_125 button:focus-visible,
+  ._primaryAction_81oiv_25:focus-visible,
+  ._secondaryAction_81oiv_178:focus-visible,
+  ._pickPreviewCard_81oiv_227:focus-visible
+) {
+  outline-color: #7555a5;
+}
+
+.animate-fade-in ._cardSelect_81oiv_135:focus-visible:after {
+  outline-color: #7555a5b3;
+}
+
+.animate-fade-in ._spinner_81oiv_214 {
+  border-color: #7555a52e;
+  border-top-color: #7555a5;
+}
+
+.animate-fade-in ._emptyIcon_81oiv_33 {
+  color: #68488f;
+  background: #7555a514;
+  border-color: #7555a538;
+}
+
+.animate-fade-in ._readyState_81oiv_177 > span:first-child,
+.animate-fade-in ._successMark_81oiv_215 {
+  border-color: #7555a573;
+}
+
+.animate-fade-in ._animatedTag_81oiv_317 {
+  background: #7555a51a;
+}
+
+.animate-fade-in ._demoLink_81oiv_280 {
+  color: #68488f;
+  background: #7555a514;
+  border-color: #7555a559;
+}
+
+.animate-fade-in ._demoLink_81oiv_280:hover {
+  background: #7555a529;
+}
+
+.animate-fade-in ._saveInline_81oiv_305._saveButtonOn_81oiv_311 {
+  border-color: #7555a5;
+}
+
+.animate-fade-in ._whatsNewActions_81oiv_350 button:hover {
+  background: #7555a514;
+  border-color: #7555a5;
+}
+
+.animate-fade-in :is(
+  ._submitTemplateLink_81oiv_116,
+  ._templateAuthor_81oiv_114 a,
+  ._saveInline_81oiv_305
+) {
+  color: #68488f;
+}
+
+.animate-fade-in ._saveInline_81oiv_305 {
+  border-color: #c9b8dc;
+}
+
+.animate-fade-in ._liveDot_81oiv_171 {
+  background: #7555a5;
+  box-shadow: 0 0 0 3px #7555a51a;
+}
+
+@media (max-width: 900px) {
+  .animate-fade-in ._workspace_81oiv_108 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .animate-fade-in ._previewPanel_81oiv_109 {
+    order: -1;
+  }
 }
