@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import {
   CATEGORY_FILTERS,
   COLOURS,
@@ -9,6 +10,7 @@ import {
   type SortId,
 } from "../data/readmeBuilder";
 import TemplateCard from "./TemplateCard";
+import { MicrographicMark } from "./Micrographics";
 
 type Props = {
   templates: ReadmeTemplate[];
@@ -62,13 +64,41 @@ export default function TemplatePanel({
   onToggleLike,
 }: Props) {
   const swatches = COLOURS.filter((colour) => availableColours.includes(colour.id));
+  const gridRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid) return;
+
+    const handleWheel = (event: WheelEvent) => {
+      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      if (delta === 0) return;
+
+      const multiplier = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? grid.clientWidth : 1;
+      const maxScroll = grid.scrollWidth - grid.clientWidth;
+      const nextScroll = Math.max(0, Math.min(maxScroll, grid.scrollLeft + delta * multiplier));
+      if (nextScroll === grid.scrollLeft) return;
+
+      event.preventDefault();
+      grid.scrollLeft = nextScroll;
+    };
+
+    grid.addEventListener("wheel", handleWheel, { passive: false });
+    return () => grid.removeEventListener("wheel", handleWheel);
+  }, []);
 
   return (
     <section className="_templatePanel_81oiv_109" aria-labelledby="template-list-title">
       <div className="_panelHeading_81oiv_112">
         <div>
-          <p className="_panelEyebrow_81oiv_17">Choose a starting point</p>
-          <h2 id="template-list-title">Templates</h2>
+          <p className="_panelEyebrow_81oiv_17">The template index</p>
+          <h2 id="template-list-title">
+            Find your format
+            <span className="_sectionIndexMicro" aria-hidden="true">
+              <MicrographicMark symbol="dotted-ring" />
+              <span>02 / LIBRARY</span>
+            </span>
+          </h2>
         </div>
         <span className="_templateCount_81oiv_117">
           {visible.length} of {templates.length} ·{" "}
@@ -155,7 +185,7 @@ export default function TemplatePanel({
         </p>
       </div>
 
-      <div className="_templateGrid_81oiv_131">
+      <div ref={gridRef} className="_templateGrid_81oiv_131">
         {visible.map((template) => (
           <TemplateCard
             key={template.id}

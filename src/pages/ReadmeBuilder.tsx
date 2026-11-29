@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import PreviewPanel from "../components/PreviewPanel";
 import SiteNav from "../components/SiteNav";
 import TemplatePanel from "../components/TemplatePanel";
+import { MicrographicMark, MicrographicSprite } from "../components/Micrographics";
 import {
   CATEGORY_FILTERS,
   COLOURS,
@@ -44,8 +45,13 @@ export default function ReadmeBuilder() {
   const [saved, setSaved] = useState<Set<string>>(loadSaved);
   const [liked, setLiked] = useState<Set<string>>(new Set());
   const [likes, setLikes] = useState<Record<string, number>>({});
-  // The page opens on the first card in the grid, so the preview matches what you see.
-  const [selectedId, setSelectedId] = useState<string>("foil-pass");
+  // Keep gallery links focused on their chosen template; fall back to the first featured card.
+  const [selectedId, setSelectedId] = useState<string>(() => {
+    const requested = new URLSearchParams(window.location.search).get("template");
+    return requested && templates.some((template) => template.id === requested)
+      ? requested
+      : "foil-pass";
+  });
 
   useEffect(() => {
     try {
@@ -119,15 +125,16 @@ export default function ReadmeBuilder() {
 
   return (
     <main className="animate-fade-in">
+      <MicrographicSprite />
       <div className="_page_81oiv_1">
         <SiteNav />
         <div className="_main_81oiv_15">
           <section className="_hero_81oiv_16">
             <div>
-              <p className="_eyebrow_81oiv_17">GitHub README builder</p>
-              <h1>Your next README starts here.</h1>
+              <p className="_eyebrow_81oiv_17">The profile workshop · 01</p>
+              <h1>Give your profile a front page.</h1>
               <p className="_heroCopy_81oiv_19">
-                Choose a look. Make it yours with your GitHub profile.
+                Start with a layout, then make the README feel unmistakably yours.
               </p>
               <button type="button" className="_demoLink_81oiv_280">
                 <svg width={14} height={14} viewBox="0 0 24 24" aria-hidden="true">
@@ -147,7 +154,7 @@ export default function ReadmeBuilder() {
                   : `${SOURCE}/readme-builder`;
               }}
             >
-              <label htmlFor="direct-onboarding-username">GitHub username</label>
+              <label htmlFor="direct-onboarding-username">Start with a GitHub profile</label>
               <div className="_usernameInputWrap_81oiv_22">
                 <span aria-hidden="true">@</span>
                 <input
@@ -160,6 +167,11 @@ export default function ReadmeBuilder() {
               </div>
               <small>Uses public GitHub profile data. No sign-in required to preview.</small>
             </form>
+            <span className="_heroMicrographic" aria-hidden="true">
+              <MicrographicMark symbol="registration" />
+              <span>FORMAT / README.md</span>
+              <MicrographicMark symbol="crosshair" />
+            </span>
           </section>
 
           <section className="_profileBar_81oiv_41" aria-label="GitHub profile">
@@ -257,8 +269,7 @@ export default function ReadmeBuilder() {
               A GitHub profile README generator that uses your real profile
             </h2>
             <p className="_lede_1ma6o_10">
-              README Studio turns a GitHub username into a finished profile README. Choose from
-              108 GitHub profile README templates, free and Pro, see each one with your own
+              README Studio turns a GitHub username into a finished profile README. Choose from {templates.length} GitHub profile README templates, free and Pro, see each one with your own
               repositories and stats, then publish it to your profile or copy the Markdown.
             </p>
           </section>
@@ -334,6 +345,10 @@ export default function ReadmeBuilder() {
               .
             </p>
           </section>
+          <footer className="_micrographicFooter" aria-hidden="true">
+            <MicrographicMark symbol="barcode" />
+            <span>INDEX / {templates.length} TEMPLATES · README.md</span>
+          </footer>
         </div>
       </div>
     </main>

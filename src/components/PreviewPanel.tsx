@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { themeInfo, type ReadmeTemplate, type SampleProfile } from "../data/readmeBuilder";
 import { renderReadme } from "../lib/markdown";
+import { MicrographicMark } from "./Micrographics";
 
 type Props = {
   template: ReadmeTemplate;
@@ -56,10 +57,14 @@ export default function PreviewPanel({
       <div className="_previewHeading_81oiv_112">
         <div>
           <p className="_panelEyebrow_81oiv_17">
-            <span className="_liveDot_81oiv_171" /> Live preview
+            <span className="_liveDot_81oiv_171" /> Selected README
           </p>
           <h2 id="live-preview-title">
             {template.label}
+            <span className="_sectionIndexMicro" aria-hidden="true">
+              <MicrographicMark symbol="registration" />
+              <span>01 / CANVAS</span>
+            </span>
             <button
               type="button"
               className="_saveInline_81oiv_305 "
@@ -86,62 +91,68 @@ export default function PreviewPanel({
         </button>
       </div>
 
-      <div className="_previewFrame_81oiv_172">
-        <div
-          className={`_profilePreview_1e818_1573${
-            theme.surface === "dark" ? " _profilePreviewDark_1e818_1672" : ""
-          }`}
-        >
-          <div className="_profilePreviewBar_1e818_1596">
-            <span className="_profilePreviewDots_1e818_1597" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
-            <span className="_profilePreviewRepoMark_1e818_1602" aria-hidden="true">
-              {REPO_MARK}
-            </span>
-            <img
-              className="_profilePreviewAvatarMini_1e818_1604"
-              alt=""
-              width={24}
-              height={24}
-              src={profile.avatarUrl}
-            />
-            <span className="_profilePreviewPath_1e818_1605">
-              {username} <b>/</b> README.md
-            </span>
-            <span className="_profilePreviewTabs_1e818_1608">
-              <button
-                type="button"
-                className={tab === "preview" ? "_profilePreviewTabActive_1e818_1611" : undefined}
-                aria-pressed={tab === "preview"}
-                onClick={() => setTab("preview")}
-              >
-                Preview
-              </button>
-              <button
-                type="button"
-                aria-pressed={tab === "code"}
-                onClick={() => setTab("code")}
-              >
-                Code
-              </button>
-              <span aria-hidden="true">•••</span>
-            </span>
-          </div>
-          <div className="_readmeDocumentViewport_1e818_1590">
-            {tab === "preview" ? (
-              <article
-                className="_readmeDocument_1e818_1590"
-                aria-label={`${username} README preview`}
-                dangerouslySetInnerHTML={{ __html: html }}
+      <div className="_captionFrameWrap">
+        <div className="_captionCornerTag" aria-hidden="true">
+          <span>THEME / {template.theme}</span>
+          <MicrographicMark symbol="bracket" />
+        </div>
+        <div className="_previewFrame_81oiv_172">
+          <div
+            className={`_profilePreview_1e818_1573${
+              theme.surface === "dark" ? " _profilePreviewDark_1e818_1672" : ""
+            }`}
+          >
+            <div className="_profilePreviewBar_1e818_1596">
+              <span className="_profilePreviewDots_1e818_1597" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+              </span>
+              <span className="_profilePreviewRepoMark_1e818_1602" aria-hidden="true">
+                {REPO_MARK}
+              </span>
+              <img
+                className="_profilePreviewAvatarMini_1e818_1604"
+                alt=""
+                width={24}
+                height={24}
+                src={profile.avatarUrl}
               />
-            ) : (
-              <pre className="_readmeDocumentCode_1e818_1666" aria-label={`${username} README.md source`}>
-                <code>{template.markdown}</code>
-              </pre>
-            )}
+              <span className="_profilePreviewPath_1e818_1605">
+                {username} <b>/</b> README.md
+              </span>
+              <span className="_profilePreviewTabs_1e818_1608">
+                <button
+                  type="button"
+                  className={tab === "preview" ? "_profilePreviewTabActive_1e818_1611" : undefined}
+                  aria-pressed={tab === "preview"}
+                  onClick={() => setTab("preview")}
+                >
+                  Preview
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={tab === "code"}
+                  onClick={() => setTab("code")}
+                >
+                  Code
+                </button>
+                <span aria-hidden="true">•••</span>
+              </span>
+            </div>
+            <div className="_readmeDocumentViewport_1e818_1590">
+              {tab === "preview" ? (
+                <article
+                  className="_readmeDocument_1e818_1590"
+                  aria-label={`${username} README preview`}
+                  dangerouslySetInnerHTML={{ __html: html }}
+                />
+              ) : (
+                <pre className="_readmeDocumentCode_1e818_1666" aria-label={`${username} README.md source`}>
+                  <code>{template.markdown}</code>
+                </pre>
+              )}
+            </div>
           </div>
         </div>
       </div>

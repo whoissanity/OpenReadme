@@ -10,9 +10,9 @@ export default function SiteNav() {
       aria-label="Primary navigation"
     >
       <div className="_bar_rcbuc_37">
-        <a href="/" className="_brand_rcbuc_39" aria-label="GitSkins home">
+        <a href="/" className="_brand_rcbuc_39" aria-label="BetterReadme home">
           <img src="/logo-no-bg.png" alt="" width={30} height={30} />
-          GitSkins
+          BetterReadme
         </a>
         <div className="_links_rcbuc_42">
           <div className="_megaWrap_rcbuc_89">

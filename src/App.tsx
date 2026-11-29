@@ -10,9 +10,8 @@ const SOURCE = "https://www.gitskins.com";
 const LOCAL_ROUTES = new Set(["/", "/readme-builder"]);
 
 const TITLES: Record<string, string> = {
-  "/": "OpenReadme — GitHub profile READMEs in themed styles",
-  "/readme-builder":
-    "README Studio: build your GitHub profile README from a template | GitSkins",
+  "/": "BetterReadme — GitHub profile READMEs, beautifully made",
+  "/readme-builder": "BetterReadme Studio — Build your GitHub profile README",
 };
 
 function normalize(pathname: string): string {
