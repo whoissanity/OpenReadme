@@ -2128,3 +2128,128 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   }
 }
+
+._micrographicsSprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+._micrographicMark {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  overflow: visible;
+  color: #68488f;
+  opacity: 0.62;
+}
+
+._heroMicrographic {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  right: clamp(22px, 3vw, 52px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #68488f;
+  font-family: "Archivo", sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.7;
+}
+
+._heroMicrographic ._micrographicMark:first-child {
+  width: 13px;
+  height: 13px;
+}
+
+._sectionIndexMicro {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 9px;
+  color: #68488f;
+  font-family: "Archivo", sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: 0.7;
+}
+
+._sectionIndexMicro ._micrographicMark {
+  width: 13px;
+  height: 13px;
+}
+
+._captionFrameWrap {
+  position: relative;
+  padding-top: 19px;
+}
+
+._captionCornerTag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #68488f;
+  font-family: "Archivo", sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  opacity: 0.7;
+}
+
+._captionCornerTag ._micrographicMark {
+  width: 13px;
+  height: 13px;
+}
+
+._micrographicFooter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 11px;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid #fdacdf;
+  color: #68488f;
+  font-family: "Archivo", sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+._micrographicFooter ._micrographicMark {
+  width: 32px;
+  height: 16px;
+}
+
+@media (max-width: 760px) {
+  ._heroMicrographic,
+  ._sectionIndexMicro,
+  ._captionCornerTag,
+  ._micrographicFooter {
+    display: none;
+  }
+
+  ._captionFrameWrap {
+    padding-top: 0;
+  }
+}

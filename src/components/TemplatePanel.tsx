@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import {
   CATEGORY_FILTERS,
   COLOURS,
@@ -9,6 +10,7 @@ import {
   type SortId,
 } from "../data/readmeBuilder";
 import TemplateCard from "./TemplateCard";
+import { MicrographicMark } from "./Micrographics";
 
 type Props = {
   templates: ReadmeTemplate[];
@@ -62,13 +64,46 @@ export default function TemplatePanel({
   onToggleLike,
 }: Props) {
   const swatches = COLOURS.filter((colour) => availableColours.includes(colour.id));
+  const gridRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!grid) return;
+
+    const handleWheel = (event: WheelEvent) => {
+      const horizontal = event.shiftKey || Math.abs(event.deltaX) > Math.abs(event.deltaY);
+      const axis = horizontal ? "scrollLeft" : "scrollTop";
+      const delta = horizontal ? event.deltaX || event.deltaY : event.deltaY;
+      if (delta === 0) return;
+
+      const dimension = horizontal ? grid.clientWidth : grid.clientHeight;
+      const multiplier = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? dimension : 1;
+      const maxScroll = horizontal
+        ? grid.scrollWidth - grid.clientWidth
+        : grid.scrollHeight - grid.clientHeight;
+      const nextScroll = Math.max(0, Math.min(maxScroll, grid[axis] + delta * multiplier));
+      if (nextScroll === grid[axis]) return;
+
+      event.preventDefault();
+      grid[axis] = nextScroll;
+    };
+
+    grid.addEventListener("wheel", handleWheel, { passive: false });
+    return () => grid.removeEventListener("wheel", handleWheel);
+  }, []);
 
   return (
     <section className="_templatePanel_81oiv_109" aria-labelledby="template-list-title">
       <div className="_panelHeading_81oiv_112">
         <div>
           <p className="_panelEyebrow_81oiv_17">Choose a starting point</p>
-          <h2 id="template-list-title">Templates</h2>
+          <h2 id="template-list-title">
+            Templates
+            <span className="_sectionIndexMicro" aria-hidden="true">
+              <MicrographicMark symbol="dotted-ring" />
+              <span>01 / TEMPLATES</span>
+            </span>
+          </h2>
         </div>
         <span className="_templateCount_81oiv_117">
           {visible.length} of {templates.length} ·{" "}
@@ -155,7 +190,7 @@ export default function TemplatePanel({
         </p>
       </div>
 
-      <div className="_templateGrid_81oiv_131">
+      <div ref={gridRef} className="_templateGrid_81oiv_131">
         {visible.map((template) => (
           <TemplateCard
             key={template.id}

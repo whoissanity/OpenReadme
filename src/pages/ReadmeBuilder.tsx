@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import PreviewPanel from "../components/PreviewPanel";
 import SiteNav from "../components/SiteNav";
 import TemplatePanel from "../components/TemplatePanel";
+import { MicrographicMark, MicrographicSprite } from "../components/Micrographics";
 import {
   CATEGORY_FILTERS,
   COLOURS,
@@ -124,6 +125,7 @@ export default function ReadmeBuilder() {
 
   return (
     <main className="animate-fade-in">
+      <MicrographicSprite />
       <div className="_page_81oiv_1">
         <SiteNav />
         <div className="_main_81oiv_15">
@@ -165,6 +167,11 @@ export default function ReadmeBuilder() {
               </div>
               <small>Uses public GitHub profile data. No sign-in required to preview.</small>
             </form>
+            <span className="_heroMicrographic" aria-hidden="true">
+              <MicrographicMark symbol="registration" />
+              <span>FORMAT / README.md</span>
+              <MicrographicMark symbol="crosshair" />
+            </span>
           </section>
 
           <section className="_profileBar_81oiv_41" aria-label="GitHub profile">
@@ -262,8 +269,7 @@ export default function ReadmeBuilder() {
               A GitHub profile README generator that uses your real profile
             </h2>
             <p className="_lede_1ma6o_10">
-              README Studio turns a GitHub username into a finished profile README. Choose from
-              108 GitHub profile README templates, free and Pro, see each one with your own
+              README Studio turns a GitHub username into a finished profile README. Choose from {templates.length} GitHub profile README templates, free and Pro, see each one with your own
               repositories and stats, then publish it to your profile or copy the Markdown.
             </p>
           </section>
@@ -339,6 +345,10 @@ export default function ReadmeBuilder() {
               .
             </p>
           </section>
+          <footer className="_micrographicFooter" aria-hidden="true">
+            <MicrographicMark symbol="barcode" />
+            <span>INDEX / {templates.length} TEMPLATES · README.md</span>
+          </footer>
         </div>
       </div>
     </main>
