@@ -6,8 +6,10 @@ const FAILURES: Record<string, string> = {
   state: "That sign-in link didn’t match this browser. Try again.",
   expired: "That sign-in link expired. Try again.",
   busy: "Too many sign-in attempts from here. Wait a few minutes.",
-  denied: "GitHub didn’t allow the sign-in.",
+  denied: "The sign-in was cancelled or refused.",
   github: "GitHub couldn’t be reached right now. Try again in a moment.",
+  google: "Google couldn’t be reached right now. Try again in a moment.",
+  off: "That sign-in option isn’t set up yet.",
 };
 
 export default function AuthPage() {
@@ -97,19 +99,24 @@ export default function AuthPage() {
           ) : (
             <section className="au-card">
               <p className="au-label">Account</p>
-              <h1 className="au-title">Sign in with GitHub</h1>
+              <h1 className="au-title">Sign in or sign up</h1>
               <p className="au-lede">
-                No password, no email: GitHub confirms who you are and BetterReadme keeps only your
-                public handle and avatar.
+                No password: GitHub or Google confirms who you are, and BetterReadme keeps only your
+                name, handle and avatar.
               </p>
               {failure ? (
                 <p className="au-failure" role="alert">
                   {failure}
                 </p>
               ) : null}
-              <a className="or-cta au-submit" href="/auth/login">
-                Continue with GitHub
-              </a>
+              <div className="au-providers">
+                <a className="or-cta au-submit" href="/auth/login">
+                  Continue with GitHub
+                </a>
+                <a className="or-cta au-submit" href="/auth/google">
+                  Continue with Google
+                </a>
+              </div>
               <p className="au-alt">
                 Your configs stay with your account. The builder still works without signing in.
               </p>
@@ -118,7 +125,8 @@ export default function AuthPage() {
         </div>
 
         <p className="au-terms">
-          Signing in asks GitHub for your public profile only — no email, no repositories.
+          GitHub shares your public profile only. Google shares your name, avatar and address — no
+          repositories, no contacts.
         </p>
       </main>
     </div>

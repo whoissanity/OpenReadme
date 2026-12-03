@@ -108,6 +108,10 @@
 }
 .au-submit:disabled { cursor: progress; opacity: 0.7; }
 
+/* Both providers sit full width in the card, one under the other. */
+.au-providers { display: grid; gap: 10px; margin-top: 3px; }
+.au-providers .au-submit { margin-top: 0; }
+
 .au-alt {
   margin: 2px 0 0;
   color: var(--muted);

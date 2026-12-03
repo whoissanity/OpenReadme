@@ -41,8 +41,8 @@ export default function SiteNav() {
               @{user.login}
             </a>
           ) : (
-            <a href="/auth/login" className="_btn_rcbuc_64 _btnSolid_rcbuc_68">
-              Sign in with GitHub
+            <a href="/login" className="_btn_rcbuc_64 _btnSolid_rcbuc_68">
+              Sign in
             </a>
           )}
         </div>
