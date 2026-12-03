@@ -7,9 +7,15 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "worker": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "db:local": "wrangler d1 execute betterreadme --local --file=migrations/0001_init.sql",
+    "db:remote": "wrangler d1 execute betterreadme --remote --file=migrations/0001_init.sql",
+    "typecheck": "tsc --noEmit",
+    "test": "node tools/collections/collection-b.test.mjs && node tools/collections/collection-e.test.mjs && node tools/collections/test-all.mjs"
   },
   "dependencies": {
+    "dompurify": "^3.5.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
@@ -19,6 +25,7 @@
     "@vitejs/plugin-react": "^4.3.4",
     "playwright": "^1.65.1",
     "typescript": "^5.6.3",
-    "vite": "^6.0.7"
+    "vite": "^6.0.7",
+    "wrangler": "^4.170.0"
   }
 }

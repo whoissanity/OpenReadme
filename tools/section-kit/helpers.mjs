@@ -95,7 +95,7 @@ export function formatCompact(n, digits = 1) {
  */
 export function avatarClip({ x, y, size, src, r = size / 4, id = "avatarClip" }) {
   const clip = `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${size}" height="${size}" rx="${r}"/></clipPath>`;
-  const image = `<image x="${x}" y="${y}" width="${size}" height="${size}" href="${src}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid slice"/>`;
+  const image = `<image x="${x}" y="${y}" width="${size}" height="${size}" href="${escapeXml(src)}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid slice"/>`;
   return { clip, image };
 }
 

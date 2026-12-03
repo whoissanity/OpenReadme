@@ -1,0 +1,17 @@
+# Copy to .dev.vars for `npx wrangler dev`. Never commit the filled file.
+# GitHub OAuth app: https://github.com/settings/developers
+# Callback URL: http://localhost:8787/auth/callback
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+# Google OAuth client (type: Web application), callback URL below.
+# https://console.cloud.google.com/apis/credentials
+# Callback URL: http://localhost:8787/auth/google/callback
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+# Any long random string: salts the IP hash in the throttle table.
+THROTTLE_SALT=
+# Local dev only (no trailing slash). Leave unset on a deployed Worker so it
+# falls back to the request origin.
+APP_ORIGIN=http://localhost:8787
+# Optional: raises the profile proxy's GitHub quota above the anonymous limit.
+GITHUB_TOKEN=

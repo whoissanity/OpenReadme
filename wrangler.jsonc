@@ -1,0 +1,26 @@
+{
+  "name": "betterreadme",
+  "main": "src/server/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Without this the SPA fallback would answer /api/* and /auth/* with index.html.
+    "run_worker_first": ["/api/*", "/auth/*"]
+  },
+  // Replace the id after: npx wrangler d1 create betterreadme
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "betterreadme",
+      "database_id": "91494c5e-15c7-42ec-aaff-3cfeb44b2f65"
+    }
+  ],
+  "vars": {
+    // Empty: the Worker falls back to the request's own origin. Set a value
+    // only for local dev (in .dev.vars), never here, or deploys break OAuth
+    // redirect_uri and the Origin check.
+    "APP_ORIGIN": "https://betterreadme.mdsowadabbus.workers.dev"
+  }
+}

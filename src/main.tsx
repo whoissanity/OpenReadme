@@ -24,6 +24,16 @@ import "./source/HomeNext.BKu74Ia3.css";
 import "./source/templates.D5jWQ9n6.css";
 import "./palette.css";
 import "./site/openreadme.css";
+import "./builder.css";
+
+// The old accounts were browser-only and unverifiable: drop them for good.
+for (const key of ["gitskins_accounts", "gitskins_session"]) {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    /* storage blocked: nothing stored to remove */
+  }
+}
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

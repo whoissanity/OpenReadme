@@ -3,7 +3,8 @@
 // strict 12-column grid with schoolbook hairlines. The hero visual is a real
 // README sample drawn from the sample profile, not a photograph.
 import { useEffect, useRef } from "react";
-import { sampleProfile, sampleUsername, templates } from "../data/readmeBuilder";
+import { templates } from "../data/readmeBuilder";
+import HeroDeck, { type DeckWorld } from "./HeroDeck";
 
 const SOURCE = "https://www.gitskins.com";
 
@@ -16,24 +17,12 @@ function templatePreview(template: (typeof templates)[number]): string | null {
     : null;
 }
 
-const exact = new Intl.NumberFormat("en");
-const compact = new Intl.NumberFormat("en", {
-  notation: "compact",
-  maximumFractionDigits: 1,
-});
-
-const languages = sampleProfile.languages
-  .filter((language) => language.percentage > 0)
-  .slice(0, 4);
-
-const pinned = sampleProfile.pinnedRepos.slice(0, 2);
-
-const monogram = sampleProfile.name
-  .split(/\s+/)
-  .map((part) => part[0])
-  .join("")
-  .slice(0, 2)
-  .toUpperCase();
+const deckWorlds: DeckWorld[] = templates
+  .flatMap((t) => {
+    const preview = templatePreview(t);
+    return preview ? [{ id: t.id, label: t.label, category: t.category, description: t.description, preview }] : [];
+  })
+  .slice(0, 8);
 
 const steps = [
   {
@@ -60,20 +49,47 @@ export default function HomeMarkup() {
     const viewport = worldsViewportRef.current;
     if (!viewport) return;
 
+    // Eased wheel glide: vertical wheel / trackpad drives the strip sideways.
+    let target = viewport.scrollLeft;
+    let raf = 0;
+    let idle = 0;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const tick = () => {
+      const diff = target - viewport.scrollLeft;
+      if (Math.abs(diff) < 0.5) {
+        viewport.scrollLeft = target;
+        raf = 0;
+        window.clearTimeout(idle);
+        idle = window.setTimeout(() => viewport.classList.remove("is-gliding"), 140);
+        return;
+      }
+      viewport.scrollLeft += diff * 0.16;
+      raf = requestAnimationFrame(tick);
+    };
     const onWheel = (event: WheelEvent) => {
-      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
-      if (!delta) return;
-
+      const raw = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      const delta = raw * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 100 : 1);
+      if (!delta || event.ctrlKey) return;
       const maxScroll = viewport.scrollWidth - viewport.clientWidth;
-      const canScroll = delta > 0 ? viewport.scrollLeft < maxScroll : viewport.scrollLeft > 0;
-      if (!canScroll) return;
-
+      if (!raf) target = viewport.scrollLeft;
+      const atEdge = delta > 0 ? target >= maxScroll - 1 : target <= 1;
+      if (atEdge) return; // let the page keep scrolling past the strip
       event.preventDefault();
-      viewport.scrollLeft += delta;
+      target = Math.max(0, Math.min(maxScroll, target + delta * 1.2));
+      viewport.classList.add("is-gliding");
+      if (reduce) {
+        viewport.scrollLeft = target;
+        return;
+      }
+      if (!raf) raf = requestAnimationFrame(tick);
     };
 
     viewport.addEventListener("wheel", onWheel, { passive: false });
-    return () => viewport.removeEventListener("wheel", onWheel);
+    return () => {
+      viewport.removeEventListener("wheel", onWheel);
+      cancelAnimationFrame(raf);
+      window.clearTimeout(idle);
+    };
   }, []);
 
   return (
@@ -142,6 +158,21 @@ export default function HomeMarkup() {
           >
             GitHub
           </a>
+          <a className="or-account" href="/login" aria-label="Sign in" title="Sign in">
+            <svg
+              width={15}
+              height={15}
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={1.8}
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              <circle cx={12} cy={8} r={3.6} />
+              <path d="M4.6 20a7.4 7.4 0 0 1 14.8 0" />
+            </svg>
+          </a>
         </nav>
       </header>
 
@@ -176,101 +207,8 @@ export default function HomeMarkup() {
           <div className="or-stage">
             <div className="or-block" aria-hidden="true" />
 
-            <figure className="or-sheet-fig">
-              <article
-                className="or-sheet"
-                aria-label={`Sample README preview built from the sample profile, ${sampleProfile.name}`}
-              >
-                <div className="or-sheet-band">
-                  <span className="or-monogram" aria-hidden="true">
-                    {monogram}
-                  </span>
-                  <span className="or-band-cut or-band-cut--a" aria-hidden="true" />
-                  <span className="or-band-cut or-band-cut--b" aria-hidden="true" />
-                  <svg className="or-halftone" aria-hidden="true">
-                    <defs>
-                      <pattern
-                        id="or-halftone-dots"
-                        width="9"
-                        height="9"
-                        patternUnits="userSpaceOnUse"
-                      >
-                        <circle cx="2.5" cy="2.5" r="1.9" fill="currentColor" />
-                      </pattern>
-                    </defs>
-                    <rect width="100%" height="100%" fill="url(#or-halftone-dots)" />
-                  </svg>
-                </div>
+            <HeroDeck worlds={deckWorlds} />
 
-                <div className="or-sheet-body">
-                  <div className="or-sheet-head">
-                    <h2>{sampleProfile.name}</h2>
-                    <p>
-                      @{sampleUsername} · {sampleProfile.location}
-                    </p>
-                  </div>
-
-                  <p className="or-bio">{sampleProfile.bio}</p>
-
-                  <ul className="or-stats" aria-label="Sample profile figures">
-                    <li>
-                      <b>{exact.format(sampleProfile.totalRepos)}</b>
-                      <span>Repositories</span>
-                    </li>
-                    <li>
-                      <b>{exact.format(sampleProfile.totalStars)}</b>
-                      <span>Stars</span>
-                    </li>
-                    <li>
-                      <b>{exact.format(sampleProfile.followers)}</b>
-                      <span>Followers</span>
-                    </li>
-                    <li>
-                      <b>{exact.format(sampleProfile.totalContributions)}</b>
-                      <span>Contributions</span>
-                    </li>
-                  </ul>
-
-                  <ul className="or-langs" aria-label="Top languages">
-                    {languages.map((language) => (
-                      <li key={language.name}>
-                        <span className="or-lang-name">{language.name}</span>
-                        <span className="or-lang-pct">{language.percentage}%</span>
-                        <span
-                          className="or-lang-bar"
-                          aria-hidden="true"
-                          style={{ width: `${language.percentage}%` }}
-                        />
-                      </li>
-                    ))}
-                  </ul>
-
-                  <ul className="or-pins" aria-label="Pinned repositories">
-                    {pinned.map((repo) => (
-                      <li key={repo.name}>
-                        <span className="or-pin-name">{repo.name}</span>
-                        <span className="or-pin-desc">{repo.description}</span>
-                        <span className="or-pin-meta">
-                          ★ {compact.format(repo.stars)} · {repo.language}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <p className="or-sheet-foot">
-                    Generated with BetterReadme · sample profile @antfu
-                  </p>
-                </div>
-              </article>
-
-              <figcaption className="or-cap or-cap--a">
-                Fig. 01 — The rendered README, set from the sample profile.
-              </figcaption>
-            </figure>
-
-            <p className="or-cap or-cap--b">
-              Fig. 02 — Duotone on paper, halftone in the dark.
-            </p>
           </div>
         </div>
       </section>
@@ -321,7 +259,7 @@ export default function HomeMarkup() {
             })}
           </ul>
         </div>
-        <p className="or-scroll-hint">Scroll sideways to explore all {templates.length} templates →</p>
+        <p className="or-scroll-hint">Scroll your mouse wheel over the strip to explore all {templates.length} templates →</p>
       </section>
 
       <section className="or-steps-band" aria-labelledby="or-how">

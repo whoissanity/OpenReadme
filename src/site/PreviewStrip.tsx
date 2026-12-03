@@ -27,7 +27,7 @@ const EASE = 0.001; // frame-rate-independent easing base
 export default function PreviewStrip({ items }: PreviewStripProps) {
   const stripRef = useRef<HTMLDivElement>(null);
   const scrollerRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);  
   const listRef = useRef(items);
 
   useEffect(() => {

@@ -33,7 +33,6 @@
  * the per-theme accent and accent-2 colour dropped in on top. A deep WCAG check
  * in test.mjs verifies ink/panel contrast on every one of the 40 variants.
  */
-import { fileURLToPath } from "node:url";
 
 /**
  * @typedef {{
@@ -241,7 +240,8 @@ export function allVariants() {
   return out;
 }
 
-/** Real filesystem path of the section-kit folder (platform-safe). */
+/** Real filesystem path of the section-kit folder (platform-safe, browser-safe). */
+const fileURLToPath = (url) => decodeURIComponent(url.pathname).replace(/^\/([A-Za-z]:)/, "$1");
 export const SECTION_KIT_ROOT = fileURLToPath(new URL("./", import.meta.url));
 
 /** Cache location for rendered SVG previews (used by the demo/preview script). */

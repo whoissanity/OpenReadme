@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { themeInfo, type ReadmeTemplate, type SampleProfile } from "../data/readmeBuilder";
+import type { SavedConfig } from "../lib/configs";
 import { renderReadme } from "../lib/markdown";
 import { MicrographicMark } from "./Micrographics";
 
@@ -8,9 +9,14 @@ type Props = {
   related: ReadmeTemplate[];
   profile: SampleProfile;
   username: string;
+  /** Live panel SVGs for this template, once a real profile is loaded. */
+  sections?: Record<string, string>;
   saved: boolean;
   onToggleSave: () => void;
   onSelect: (id: string) => void;
+  /** The signed-in account's configs, already filtered to known templates. */
+  configs: SavedConfig[];
+  onOpenConfig: (config: SavedConfig) => void;
 };
 
 const ARROW = (
@@ -47,6 +53,8 @@ export default function PreviewPanel({
   saved,
   onToggleSave,
   onSelect,
+  configs,
+  onOpenConfig,
 }: Props) {
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const html = useMemo(() => renderReadme(template.markdown), [template.markdown]);
@@ -160,6 +168,19 @@ export default function PreviewPanel({
       <p className="_previewHint_81oiv_179">
         This is a sample, not your profile. Enter your username to personalize it before exporting.
       </p>
+
+      {configs.length ? (
+        <section className="_related_81oiv_305" aria-labelledby="saved-configs-title">
+          <h3 id="saved-configs-title">Your saved configs</h3>
+          <div className="_relatedList_81oiv_305">
+            {configs.map((config) => (
+              <button key={config.id} type="button" onClick={() => onOpenConfig(config)}>
+                <b>{config.name}</b>
+              </button>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="_related_81oiv_305" aria-labelledby="more-like-this">
         <h3 id="more-like-this">More like this</h3>

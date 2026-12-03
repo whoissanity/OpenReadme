@@ -80,7 +80,7 @@ export const sampleProfile = payload.profile;
 const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
 
 /**
- * Pixel Room — a ReadmeSkins world ported from a reference template.
+ * Pixel Den — a ReadmeSkins world ported from a reference template.
  *
  * Six panels drawn by `tools/collections/collection-h.mjs` and rendered to
  * `public/sections/pixel-room/` by `tools/collections/render-pixel-studio.mjs`:
@@ -91,7 +91,7 @@ const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFracti
  */
 const pixelRoom: ReadmeTemplate = {
   id: "pixel-room",
-  label: "Pixel Room",
+  label: "Pixel Den",
   description:
     "A pixel-art studio built from your profile: a lit room, an about strip, a stats row, repo cards and an activity heatmap.",
   source: "readmeskins",
@@ -137,7 +137,7 @@ const pixelRoom: ReadmeTemplate = {
   <img src="/sections/pixel-room/log-dark.svg?v=1" width="100%" alt="The last 26 weeks of contributions: a 4-day streak, best 27 days, 4,032 this year" />
 </picture>
 
-<sub>Pixel Room · a studio built from one profile · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
+<sub>Pixel Den · a studio built from one profile · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
   sections: [
     { id: "pixel-room-room", type: "header" },
     { id: "pixel-room-about", type: "about" },
@@ -149,7 +149,7 @@ const pixelRoom: ReadmeTemplate = {
 };
 
 /**
- * Foil Pass — a laminated collector card, ported in structure from a Pro
+ * Laminate Card — a laminated collector card, ported in structure from a Pro
  * reference (its five panels: card, identity strip, ledger, season grid).
  *
  * Eight panels drawn by `tools/collections/collection-j.mjs` and rendered to
@@ -159,7 +159,7 @@ const pixelRoom: ReadmeTemplate = {
  */
 const foilPass: ReadmeTemplate = {
   id: "foil-pass",
-  label: "Foil Pass",
+  label: "Laminate Card",
   description:
     "A laminated collector pass: foil-edged photo card, cardholder strip, four repo tickets, a language ledger and a season grid.",
   source: "readmeskins",
@@ -212,7 +212,7 @@ const foilPass: ReadmeTemplate = {
   <img src="/sections/foil-pass/season-dark.svg?v=1" width="100%" alt="The last 26 weeks of contributions: a 4-day current streak, 27-day best, 4,032 this year" />
 </picture>
 
-<sub>Foil Pass · every punch is a day I showed up · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
+<sub>Laminate Card · every punch is a day I showed up · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
   sections: [
     { id: "foil-pass-pass", type: "header" },
     { id: "foil-pass-cardholder", type: "about" },
@@ -286,12 +286,12 @@ function redrawnWorld(cfg: RedrawnWorld): ReadmeTemplate {
 }
 
 /**
- * Night Line — a night transit map: one line per language, length set by its
+ * Night Route — a night transit map: one line per language, length set by its
  * real share, pinned repositories as named stations, weekly ridership log.
  */
 const nightLine = redrawnWorld({
   id: "night-line",
-  label: "Night Line",
+  label: "Night Route",
   description: "A night transit map where each line is a language and each station a pinned repository, with a weekly ridership log.",
   category: "technical",
   theme: "forest",
@@ -310,13 +310,13 @@ const nightLine = redrawnWorld({
   skills: ["frequency", "Service frequency: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["ridership", "Ridership: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "One interchange, five lines, every stop a project I actually pushed.",
-  footer: 'Night Line · the map is the profile · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Night Route · the map is the profile · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Quest Sheet — a parchment RPG sheet with real figures in every attribute. */
+/** Quest Ledger — a parchment RPG sheet with real figures in every attribute. */
 const questSheet = redrawnWorld({
   id: "quest-sheet",
-  label: "Quest Sheet",
+  label: "Quest Ledger",
   description: "An RPG character sheet on parchment: portrait, attribute table of real figures, four item cards and an adventure log.",
   category: "creative",
   theme: "autumn",
@@ -335,13 +335,13 @@ const questSheet = redrawnWorld({
   skills: ["inventory", "Inventory: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["log", "Adventure log: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Rolled from public numbers; nothing on this sheet is invented.",
-  footer: 'Quest Sheet · a character built from commits · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Quest Ledger · a character built from commits · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Reef Tank — pinned repos as fish, sized by stars, over a gravel-bed year. */
+/** Tide Pool — pinned repos as fish, sized by stars, over a gravel-bed year. */
 const reefTank = redrawnWorld({
   id: "reef-tank",
-  label: "Reef Tank",
+  label: "Tide Pool",
   description: "An aquarium built from your profile: pinned repositories as fish sized by stars, language test tubes and a gravel-bed year.",
   category: "creative",
   theme: "ocean",
@@ -360,13 +360,13 @@ const reefTank = redrawnWorld({
   skills: ["chemistry", "Water chemistry: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["gravel", "Gravel bed: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Every fish is a pinned repository; the big ones carry the most stars.",
-  footer: 'Reef Tank · the year, kept alive in water · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Tide Pool · the year, kept alive in water · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Tape Deck — a cassette whose reels, labels and holes are all profile data. */
+/** Cassette Shelf — a cassette whose reels, labels and holes are all profile data. */
 const tapeDeck = redrawnWorld({
   id: "tape-deck",
-  label: "Tape Deck",
+  label: "Cassette Shelf",
   description: "A cassette mixtape: turning reels, four track cards, a language tracklist and a sprocket-hole contribution counter.",
   category: "creative",
   theme: "summer",
@@ -385,20 +385,20 @@ const tapeDeck = redrawnWorld({
   skills: ["tracklist", "Tracklist: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["counter", "Tape counter: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Side A is everything public; the counter only moves when I do.",
-  footer: 'Tape Deck · six languages, one tape · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Cassette Shelf · six languages, one tape · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Data Broadsheet — the year set as a one-page newspaper. */
+/** Data Folio — the year set as a one-page newspaper. */
 const dataBroadsheet = redrawnWorld({
   id: "data-broadsheet",
-  label: "Data Broadsheet",
+  label: "Data Folio",
   description: "A newspaper front page for your year: serif masthead with a lead chart, profile page, clippings and a printed activity grid.",
   category: "technical",
   theme: "satan",
   animated: false,
   hero: [
     "masthead",
-    "Data Broadsheet for Anthony Fu: 4,032 contributions, 242 repositories, 62.9k stars, weekly contribution chart",
+    "Data Folio for Anthony Fu: 4,032 contributions, 242 repositories, 62.9k stars, weekly contribution chart",
   ],
   about: [
     "profile",
@@ -413,13 +413,13 @@ const dataBroadsheet = redrawnWorld({
   skills: ["rhythm", "Language rhythm: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["ledger", "The year in cells: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Set from the public record, printed once a year.",
-  footer: 'Data Broadsheet · the year, set in type · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Data Folio · the year, set in type · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Neon Skyline — a night city where each tower is a week and each window a day. */
+/** Neon Blocks — a night city where each tower is a week and each window a day. */
 const neonBlocks = redrawnWorld({
   id: "neon-blocks",
-  label: "Neon Skyline",
+  label: "Neon Blocks",
   description: "A night skyline: one tower per week with windows lit by real days, language billboards, four shopfronts and a lit-window year.",
   category: "creative",
   theme: "midnight",
@@ -438,13 +438,13 @@ const neonBlocks = redrawnWorld({
   skills: ["signs", "Sign inventory: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["windows", "Lit windows: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Twenty-six towers, one per week; the windows only light when I show up.",
-  footer: 'Neon Skyline · the city is the year · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Neon Blocks · the city is the year · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Orbit Chart — languages as planets, pinned repos as moons, streaks as clocks. */
+/** Orbit Sheet — languages as planets, pinned repos as moons, streaks as clocks. */
 const orbitChart = redrawnWorld({
   id: "orbit-chart",
-  label: "Orbit Chart",
+  label: "Orbit Sheet",
   description: "An orbital chart: languages as planets sized by share, pinned repositories as moons, a spectral class panel and a 26-week starfield.",
   category: "technical",
   theme: "aurora",
@@ -463,13 +463,13 @@ const orbitChart = redrawnWorld({
   skills: ["spectrum", "Spectral classes: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["starfield", "Starfield: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "The star is the profile; every planet is a language at its real size.",
-  footer: 'Orbit Chart · measured, not mapped · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Orbit Sheet · measured, not mapped · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Broadcast Set — the profile as a CRT broadcast with a real schedule. */
+/** Broadcast Desk — the profile as a CRT broadcast with a real schedule. */
 const broadcastSet = redrawnWorld({
   id: "broadcast-set",
-  label: "Broadcast Set",
+  label: "Broadcast Desk",
   description: "A CRT television: the streak is the channel, the pinned work is tonight's schedule, and four channel cards carry real stars.",
   category: "creative",
   theme: "retro",
@@ -488,13 +488,13 @@ const broadcastSet = redrawnWorld({
   skills: ["signal", "Signal strength: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["transmission", "Transmissions: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Six signals, one set; the schedule is what I actually shipped.",
-  footer: 'Broadcast Set · still on air · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Broadcast Desk · still on air · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Market Tape — the year priced as weekly contribution candles. */
+/** Ticker Ledger — the year priced as weekly contribution candles. */
 const marketTape = redrawnWorld({
   id: "market-tape",
-  label: "Market Tape",
+  label: "Ticker Ledger",
   description: "A trading floor for your year: candles drawn from weekly contribution totals, a holdings strip, four listings and a scrolling tape.",
   category: "technical",
   theme: "matrix",
@@ -513,13 +513,13 @@ const marketTape = redrawnWorld({
   skills: ["sectors", "Sector allocation: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["tape-log", "Trading log: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "No projections: every candle is a week that already closed.",
-  footer: 'Market Tape · past weeks only · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Ticker Ledger · past weeks only · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Credit Roll — a film title card, billing block and 26-frame strip. */
+/** End Credits — a film title card, billing block and 26-frame strip. */
 const creditRoll = redrawnWorld({
   id: "credit-roll",
-  label: "Credit Roll",
+  label: "End Credits",
   description: "A widescreen title card with a billing block, four scene cards, end credits for languages and a 26-frame film strip.",
   category: "creative",
   theme: "minimal",
@@ -538,13 +538,13 @@ const creditRoll = redrawnWorld({
   skills: ["credits", "End credits: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["strip", "Film strip: 26 frames of weekly contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "A year in five acts, printed one frame per week.",
-  footer: 'Credit Roll · no extras, just commits · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'End Credits · no extras, just commits · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Hatchling — a handheld pet fed by real contributions. */
+/** Fledgling — a handheld pet fed by real contributions. */
 const hatchling = redrawnWorld({
   id: "hatchling",
-  label: "Hatchling",
+  label: "Fledgling",
   description: "A handheld code pet: mood set by the current streak against its best, four treat cards and an appetite panel of real languages.",
   category: "creative",
   theme: "spring",
@@ -563,13 +563,13 @@ const hatchling = redrawnWorld({
   skills: ["appetite", "Appetite: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["growth", "Growth log: 26 weeks of contributions as seedlings, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Fed by the year's commits; no levels bought, only earned.",
-  footer: 'Hatchling · one seed per day · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Fledgling · one seed per day · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** High Score — an arcade cabinet course built from weekly totals. */
+/** Top Score — an arcade cabinet course built from weekly totals. */
 const highScore = redrawnWorld({
   id: "high-score",
-  label: "High Score",
+  label: "Top Score",
   description: "An arcade cabinet: a course of 26 weekly platforms, coins for pinned repos, four ranked score rows and a power-up panel.",
   category: "creative",
   theme: "neon",
@@ -588,13 +588,13 @@ const highScore = redrawnWorld({
   skills: ["power", "Power-ups: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["level", "Level map: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "The course is the last 26 weeks; no continues were used.",
-  footer: 'High Score · insert a commit · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Top Score · insert a commit · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Deck of Weeks — a still slide deck, one slide per figure. */
+/** Week Deck — a still slide deck, one slide per figure. */
 const deckOfWeeks = redrawnWorld({
   id: "deck-of-weeks",
-  label: "Deck of Weeks",
+  label: "Week Deck",
   description: "A presentation deck: a title slide with the year's total, an agenda of three numbers, four slide cards, a chart slide and a sorter.",
   category: "recruiter",
   theme: "zen",
@@ -613,13 +613,13 @@ const deckOfWeeks = redrawnWorld({
   skills: ["chart-slide", "Chart slide: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["sorter", "Slide sorter: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "Five slides, no speaker notes; the numbers carry the deck.",
-  footer: 'Deck of Weeks · a still deck for a moving year · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Week Deck · a still deck for a moving year · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Openings — a chess position where each piece is a language. */
+/** First Move — a chess position where each piece is a language. */
 const openings = redrawnWorld({
   id: "openings",
-  label: "Openings",
+  label: "First Move",
   description: "A chess position: languages as pieces placed by real share, a score sheet, four piece cards, an opening tree and an endgame log.",
   category: "technical",
   theme: "winter",
@@ -638,13 +638,13 @@ const openings = redrawnWorld({
   skills: ["tree", "Opening tree: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["endgame", "Endgame log: 26 weeks of contributions, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "One position, no invented moves; the clocks are real streaks.",
-  footer: 'Openings · white to play, always · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'First Move · white to play, always · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
-/** Weather Window — a drawn sky with a real garden on the sill. */
+/** Forecast Window — a drawn sky with a real garden on the sill. */
 const weatherWindow = redrawnWorld({
   id: "weather-window",
-  label: "Weather Window",
+  label: "Forecast Window",
   description: "A window onto a drawn sky, a sill of language plants at their real share, four seed packets and a 26-week plot log.",
   category: "creative",
   theme: "pastel",
@@ -663,7 +663,7 @@ const weatherWindow = redrawnWorld({
   skills: ["bed", "Garden bed: TypeScript 42%, JavaScript 30%, Vue 19%, Markdown 6%, HTML 3%, CSS 2%"],
   activity: ["plot", "Plot log: 26 weeks of contributions as seedlings, 4-day current streak, 27-day best, 4,032 this year"],
   caption: "The sky is drawn, not fetched; every plant is a measured share.",
-  footer: 'Weather Window · daylight, drawn honestly · made with <a href="/readme-builder">ReadmeSkins</a>',
+  footer: 'Forecast Window · daylight, drawn honestly · made with <a href="/readme-builder">ReadmeSkins</a>',
 });
 
 /**
@@ -717,29 +717,29 @@ function batch4World(cfg: {
 }
 
 const batch4: ReadmeTemplate[] = [
-  ["type-in-motion", "Type in Motion", "creative", "dracula", true, ["poster", "colophon", "scale", "press"], "plate", "A profile set as a type specimen: a running poster, a colophon, four plates, a scale and a press run.", "set in real figures"],
-  ["trail-runner", "Trail Runner", "creative", "forest", true, ["trail", "hud", "lanes", "run-log"], "checkpoint", "A night trail where every checkpoint is a repository and the ground covered is a real week.", "the trail is the year"],
-  ["northern-band", "Northern Band", "creative", "aurora", true, ["sky", "field", "bands", "night-log"], "star", "A drawn aurora whose bands are languages and whose brightness follows the weekly log.", "light, drawn honestly"],
-  ["race-board", "Race Board", "technical", "sunset", true, ["race", "timing", "board", "laps"], "entrant", "A lap board: one bar per week, one entrant per repository, every split timed from real counts.", "all laps, no estimates"],
-  ["silver-frame", "Silver Frame", "creative", "minimal", false, ["frame", "credits", "print", "shoot"], "still", "A quiet cinematic frame: title card, credit block, four stills and a roll of the year.", "a still film about a moving year"],
-  ["grid-district", "Grid District", "technical", "midnight", true, ["district", "plan", "zoning", "blocks"], "block", "A city block plan where buildings are weeks, windows are days and the census is the language split.", "the district is the profile"],
-  ["set-page", "Set Page", "creative", "pastel", false, ["page", "now", "index", "dated"], "feature", "An editorial spread: a typeset masthead, four features and a folio that counts the year.", "typeset, not templated"],
-  ["parlour", "Parlour", "creative", "halloween", false, ["table", "pad", "hand", "board-log"], "hand", "A table set for a game night: seats are languages, hands are repositories and the scorecard is the year.", "pull up a chair"],
-  ["issue-one", "Issue One", "creative", "autumn", false, ["cover", "masthead", "contents", "issues"], "story", "A printed issue: cover lines, a contents page, four stories and a year index.", "issue one of one"],
-  ["the-commons", "The Commons", "open-source", "zen", false, ["shelves", "borrower", "index", "ledger"], "plot", "A shared garden: a charter, four plots, a harvest total and a plain list of what is open.", "everything here is open"],
-  ["proof-sheet", "Proof Sheet", "open-source", "minimal", false, ["document", "verify", "audit", "stamp"], "frame", "A contact sheet of the work: a slate, four frames, frame numbers and a count of the year.", "the proof is in the pushes"],
-  ["build-log", "Build Log", "open-source", "matrix", false, ["elevation", "spec", "materials", "schedule"], "entry", "A changelog of a person: dated entries, four releases and a summary of what shipped.", "shipped, not planned"],
-  ["loop-station", "Loop Station", "creative", "retro", true, ["sequencer", "session", "mixer", "step-log"], "track", "A loop station: a running transport, four tracks, a routing panel and a take log for the year.", "press play on the year"],
-  ["atlas-plate", "Atlas Plate", "technical", "winter", false, ["sheet", "legend", "contours", "survey"], "region", "An engraved map plate: a legend, four regions, a scale bar and a survey of real counts.", "every border is measured"],
-  ["deep-field", "Deep Field", "technical", "midnight", true, ["field", "observe", "magnitude", "star-log"], "object", "A long exposure: a star field of weeks, four objects, a spectrum panel and an exposure log.", "one exposure, twenty-six weeks"],
-  ["spotlight", "Spotlight", "open-source", "sunset", true, ["stage", "playbill", "cast", "stage-log"], "programme", "A one-night show: a lit stage, a playbill, four programme entries and a stage log.", "one night only"],
-  ["relay", "Relay", "technical", "matrix", true, ["relay", "splits", "splits-panel", "lap-log"], "leg", "A baton relay: a leg per week, a split strip, six runners and a lap log at the finish.", "pass it on"],
-  ["cap-tip", "Cap Tip", "recruiter", "zen", false, ["signature", "thanks", "short-list", "quiet"], "note", "A small signature card: a drawn cap, a thanks note, four notes and a quiet log of the year.", "a small signature"],
-  ["serpentine", "Serpentine", "creative", "matrix", true, ["trail", "score", "growth", "trail-log"], "snack", "A grid snake whose body is the last 26 weeks, with pickups for repositories and a growth panel.", "the snake is the streak"],
-  ["star-run", "Star Run", "creative", "neon", true, ["formation", "pilot", "weapons", "formation-log"], "ship", "A wave shooter drawn from the year: a formation of weeks, a pilot card, four ships and a wave log.", "one run, no continues"],
-  ["shell-session", "Shell Session", "technical", "matrix", true, ["transcript", "output", "disk", "calendar"], "process", "A shell transcript of a profile: typed commands, printed output, disk usage and a calendar.", "exit zero"],
-  ["marquee-profile", "Marquee Profile", "recruiter", "dracula", false, ["display", "band", "type-list", "grid"], "tile", "Oversized display type: a two-line name, a marquee band, four tiles and the year on a grid.", "just type"],
-  ["fetch-card", "Fetch Card", "technical", "matrix", true, ["fetch", "system", "disk", "fetch-log"], "package", "A fetch-style spec card: a baked portrait, key/value rows, four packages and a calendar.", "one card, every value real"],
+  ["type-in-motion", "Motion Type", "creative", "dracula", true, ["poster", "colophon", "scale", "press"], "plate", "A profile set as a type specimen: a running poster, a colophon, four plates, a scale and a press run.", "set in real figures"],
+  ["trail-runner", "Night Trail", "creative", "forest", true, ["trail", "hud", "lanes", "run-log"], "checkpoint", "A night trail where every checkpoint is a repository and the ground covered is a real week.", "the trail is the year"],
+  ["northern-band", "Aurora Band", "creative", "aurora", true, ["sky", "field", "bands", "night-log"], "star", "A drawn aurora whose bands are languages and whose brightness follows the weekly log.", "light, drawn honestly"],
+  ["race-board", "Lap Board", "technical", "sunset", true, ["race", "timing", "board", "laps"], "entrant", "A lap board: one bar per week, one entrant per repository, every split timed from real counts.", "all laps, no estimates"],
+  ["silver-frame", "Silver Still", "creative", "minimal", false, ["frame", "credits", "print", "shoot"], "still", "A quiet cinematic frame: title card, credit block, four stills and a roll of the year.", "a still film about a moving year"],
+  ["grid-district", "Block Census", "technical", "midnight", true, ["district", "plan", "zoning", "blocks"], "block", "A city block plan where buildings are weeks, windows are days and the census is the language split.", "the district is the profile"],
+  ["set-page", "Editorial Spread", "creative", "pastel", false, ["page", "now", "index", "dated"], "feature", "An editorial spread: a typeset masthead, four features and a folio that counts the year.", "typeset, not templated"],
+  ["parlour", "Card Table", "creative", "halloween", false, ["table", "pad", "hand", "board-log"], "hand", "A table set for a game night: seats are languages, hands are repositories and the scorecard is the year.", "pull up a chair"],
+  ["issue-one", "First Issue", "creative", "autumn", false, ["cover", "masthead", "contents", "issues"], "story", "A printed issue: cover lines, a contents page, four stories and a year index.", "issue one of one"],
+  ["the-commons", "Open Garden", "open-source", "zen", false, ["shelves", "borrower", "index", "ledger"], "plot", "A shared garden: a charter, four plots, a harvest total and a plain list of what is open.", "everything here is open"],
+  ["proof-sheet", "Proof Strip", "open-source", "minimal", false, ["document", "verify", "audit", "stamp"], "frame", "A contact sheet of the work: a slate, four frames, frame numbers and a count of the year.", "the proof is in the pushes"],
+  ["build-log", "Ship Log", "open-source", "matrix", false, ["elevation", "spec", "materials", "schedule"], "entry", "A changelog of a person: dated entries, four releases and a summary of what shipped.", "shipped, not planned"],
+  ["loop-station", "Loop Take", "creative", "retro", true, ["sequencer", "session", "mixer", "step-log"], "track", "A loop station: a running transport, four tracks, a routing panel and a take log for the year.", "press play on the year"],
+  ["atlas-plate", "Atlas Sheet", "technical", "winter", false, ["sheet", "legend", "contours", "survey"], "region", "An engraved map plate: a legend, four regions, a scale bar and a survey of real counts.", "every border is measured"],
+  ["deep-field", "Long Exposure", "technical", "midnight", true, ["field", "observe", "magnitude", "star-log"], "object", "A long exposure: a star field of weeks, four objects, a spectrum panel and an exposure log.", "one exposure, twenty-six weeks"],
+  ["spotlight", "Stage Light", "open-source", "sunset", true, ["stage", "playbill", "cast", "stage-log"], "programme", "A one-night show: a lit stage, a playbill, four programme entries and a stage log.", "one night only"],
+  ["relay", "Baton Leg", "technical", "matrix", true, ["relay", "splits", "splits-panel", "lap-log"], "leg", "A baton relay: a leg per week, a split strip, six runners and a lap log at the finish.", "pass it on"],
+  ["cap-tip", "Cap Toss", "recruiter", "zen", false, ["signature", "thanks", "short-list", "quiet"], "note", "A small signature card: a drawn cap, a thanks note, four notes and a quiet log of the year.", "a small signature"],
+  ["serpentine", "Snake Grid", "creative", "matrix", true, ["trail", "score", "growth", "trail-log"], "snack", "A grid snake whose body is the last 26 weeks, with pickups for repositories and a growth panel.", "the snake is the streak"],
+  ["star-run", "Wave Run", "creative", "neon", true, ["formation", "pilot", "weapons", "formation-log"], "ship", "A wave shooter drawn from the year: a formation of weeks, a pilot card, four ships and a wave log.", "one run, no continues"],
+  ["shell-session", "Transcript", "technical", "matrix", true, ["transcript", "output", "disk", "calendar"], "process", "A shell transcript of a profile: typed commands, printed output, disk usage and a calendar.", "exit zero"],
+  ["marquee-profile", "Marquee Type", "recruiter", "dracula", false, ["display", "band", "type-list", "grid"], "tile", "Oversized display type: a two-line name, a marquee band, four tiles and the year on a grid.", "just type"],
+  ["fetch-card", "Spec Card", "technical", "matrix", true, ["fetch", "system", "disk", "fetch-log"], "package", "A fetch-style spec card: a baked portrait, key/value rows, four packages and a calendar.", "one card, every value real"],
 ].map(([id, label, category, theme, animated, panels, cardNoun, caption, tagline]) =>
   batch4World({
     id: id as string,
@@ -755,13 +755,13 @@ const batch4: ReadmeTemplate[] = [
 );
 
 /**
- * Signal Portrait — the second ported world: eight dot-grid panels drawn by
+ * Signal Study — the second ported world: eight dot-grid panels drawn by
  * `tools/collections/collection-i.mjs` and rendered to
  * `public/sections/signal-portrait/`.
  */
 const signalPortrait: ReadmeTemplate = {
   id: "signal-portrait",
-  label: "Signal Portrait",
+  label: "Signal Study",
   description:
     "A dotted-signal profile: dot-matrix portrait, current focus, language spectrum, project constellation and a contribution field.",
   source: "readmeskins",
@@ -817,7 +817,7 @@ const signalPortrait: ReadmeTemplate = {
   <img src="/sections/signal-portrait/channel-dark.svg?v=1" width="100%" alt="Open channel: GitHub @antfu" />
 </picture>
 
-<sub>Signal Portrait · one profile, eight signals · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
+<sub>Signal Study · one profile, eight signals · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
   sections: [
     { id: "signal-portrait-identity", type: "header" },
     { id: "signal-portrait-focus", type: "highlights" },
@@ -919,7 +919,11 @@ export const templates: ReadmeTemplate[] = [
   pixelRoom,
   ...batch4,
   ...freeTemplates,
-  ...payload.templates.filter((template) => !freeIds.has(template.id)).map((template) => ({ ...template })),
+  // GitSkins-sourced templates are excluded — the site shows only our redrawn
+  // ReadmeSkins worlds, free worlds, and the community templates we host.
+  ...payload.templates
+    .filter((template) => !freeIds.has(template.id) && template.source !== "gitskins")
+    .map((template) => ({ ...template })),
 ];
 export const recommendation = payload.recommendation;
 
@@ -940,7 +944,6 @@ export type CategoryFilterId =
 export const CATEGORY_FILTERS: { id: CategoryFilterId; label: string }[] = [
   { id: "all", label: "All templates" },
   { id: "animated", label: "Animated" },
-  { id: "gitskins", label: "Gitskins" },
   { id: "readmeskins", label: "ReadmeSkins" },
   { id: "pro", label: "Pro" },
   { id: "recruiter", label: "Hiring" },

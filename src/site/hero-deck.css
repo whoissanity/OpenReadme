@@ -1,0 +1,135 @@
+/* HeroDeck — interactive world switcher in the hero stage. */
+.hd { position: relative; z-index: 1; }
+/* No clipping: the sticker and offset block are meant to hang off the deck. */
+.or-stage { min-width: 0; max-width: 100%; overflow: visible; }
+.hd-deck {
+  --rx: 0deg; --ry: 0deg; --gx: 50%; --gy: 30%;
+  position: relative;
+  aspect-ratio: 16 / 10.5;
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+.hd-card {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border: 1px solid var(--frame);
+  background: #0d1117;
+  overflow: hidden;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.hd-card img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.hd-card--back { opacity: 0.9; pointer-events: none; }
+.hd-card--b1 { transform: rotateX(var(--rx)) rotateY(var(--ry)) translate3d(22px, -20px, -60px) rotate(2.5deg); }
+.hd-card--b2 { transform: rotateX(var(--rx)) rotateY(var(--ry)) translate3d(44px, -40px, -120px) rotate(5deg); opacity: 0.6; }
+.hd-card--front {
+  display: flex;
+  flex-direction: column;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.25s ease-out;
+  box-shadow: 18px 22px 0 -2px color-mix(in srgb, var(--frame) 85%, transparent);
+  animation: hd-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.hd-card--front:focus-visible { outline: 3px solid var(--lav); outline-offset: 4px; }
+.hd-chrome {
+  display: flex; align-items: center; gap: 6px;
+  padding: 9px 12px;
+  background: #161b22;
+  color: #c9d1d9;
+  font: 600 11px/1 "Archivo", sans-serif;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #30363d;
+}
+.hd-chrome i { width: 9px; height: 9px; border-radius: 50%; background: #ff5f56; }
+.hd-chrome i:nth-child(2) { background: #ffbd2e; }
+.hd-chrome i:nth-child(3) { background: #27c93f; margin-right: 8px; }
+.hd-path { opacity: 0.75; }
+.hd-world-tag {
+  margin-left: auto;
+  padding: 4px 8px;
+  background: var(--lav);
+  color: #1d1a24;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+}
+.hd-screen { position: relative; flex: 1; min-height: 0; background: #0d1117; }
+.hd-screen img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: contain; object-position: top center;
+  opacity: 0;
+  transform: scale(1.03);
+  filter: blur(6px);
+  transition: opacity 0.5s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.5s ease;
+}
+.hd-screen img.is-on { opacity: 1; transform: none; filter: none; }
+.hd-glare {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at var(--gx) var(--gy), rgb(255 255 255 / 0.16), transparent 45%);
+  mix-blend-mode: screen;
+}
+.hd-sticker {
+  --tx: -50%;
+  position: absolute;
+  left: 0; bottom: -30px;
+  z-index: 3;
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 12px 16px;
+  background: var(--cta-bg);
+  color: var(--cta-fg);
+  border: 1px solid var(--frame);
+  transform: translateX(var(--tx)) rotate(-4deg);
+  font: 500 12px/1.3 "Archivo", sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  animation: hd-pop 0.7s 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+.hd-sticker b { font-family: "Unbounded", sans-serif; font-size: 15px; letter-spacing: 0; margin-right: 4px; }
+.hd-controls { margin-top: 48px; display: grid; gap: 14px; }
+.hd-now { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 14px; align-items: baseline; }
+.hd-now-n { font: 600 12px/1 "Archivo", sans-serif; letter-spacing: 0.12em; }
+.hd-now-name { font: 900 clamp(1.2rem, 2vw, 1.7rem)/1 "Unbounded", sans-serif; text-transform: uppercase; }
+.hd-now-desc {
+  grid-column: 2;
+  font: italic 16px/1.35 "Instrument Serif", Georgia, serif;
+  max-width: 52ch;
+}
+.hd-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.hd-chip {
+  padding: 8px 12px;
+  border: 1px solid var(--frame);
+  background: transparent;
+  color: inherit;
+  font: 700 11px/1 "Archivo", sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+.hd-chip:hover { transform: translateY(-2px); }
+.hd-chip[aria-selected="true"] { background: var(--lav); border-color: var(--lav); color: #1d1a24; }
+.hd-chip--shuffle { background: var(--cta-bg); color: var(--cta-fg); border-color: var(--cta-bg); }
+@keyframes hd-in { from { opacity: 0; transform: translate3d(0, 40px, 0) rotate(-2deg); } }
+@keyframes hd-pop { from { opacity: 0; transform: translateX(var(--tx)) rotate(-12deg) scale(0.6); } }
+
+/* Title entrance + gentle motion so the page feels alive */
+.or-title span { animation: hd-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.or-title span:last-child { animation-delay: 0.12s; }
+.or-block { animation: hd-slide 1.1s 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes hd-rise { from { opacity: 0; transform: translateY(0.35em); } }
+@keyframes hd-slide { from { transform: translateX(30px); opacity: 0; } }
+
+/* Template strip: snap off while the wheel glides it */
+.or-worlds-viewport.is-gliding { scroll-snap-type: none; }
+.or-worlds li { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.or-worlds li:hover { transform: translateY(-6px); box-shadow: 8px 8px 0 var(--lav); }
+
+@media (prefers-reduced-motion: reduce) {
+  .hd *, .or-title span, .or-block { animation: none !important; transition: none !important; }
+}
+/* Single column from 1000px down: no room for the sticker to hang off the left. */
+@media (max-width: 1000px) {
+  .hd-sticker { --tx: 0; left: 12px; bottom: -34px; }
+}

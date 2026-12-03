@@ -1,0 +1,152 @@
+/* Auth page — the landing poster: paper sheet, lavender offset block,
+   ink hairlines, no rounded corners. Tokens come from `.or-page`. */
+.au {
+  display: flex;
+  flex-direction: column;
+  --alert: #b03a5b;
+}
+@media (prefers-color-scheme: dark) {
+  .au { --alert: #ff9db0; }
+}
+
+.au-main {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(18px, 3vw, 30px);
+  width: 100%;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding: clamp(32px, 6vw, 72px) var(--gutter) clamp(36px, 6vw, 80px);
+}
+
+/* A second sheet of lavender sitting just behind and off the card. */
+.au-stage { position: relative; width: min(100%, 460px); }
+.au-block {
+  position: absolute;
+  inset: 16px -14px -14px 16px;
+  background: var(--lav);
+  z-index: 0;
+}
+
+.au-card {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 15px;
+  padding: clamp(22px, 4vw, 34px);
+  background: var(--paper);
+  border: 1px solid var(--frame);
+}
+
+.au-label {
+  margin: 0;
+  color: var(--muted);
+  font: 500 11px/1 var(--mono);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.au-title {
+  margin: 0;
+  font: 900 clamp(1.7rem, 6vw, 2.3rem) / 0.95 var(--display);
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+.au-lede {
+  margin: -4px 0 4px;
+  color: var(--muted);
+  font: italic 400 clamp(1rem, 1.4vw, 1.12rem) / 1.45 "Instrument Serif", Georgia, serif;
+}
+
+.au-field { display: grid; gap: 7px; }
+.au-field > span {
+  font: 700 11px/1 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.au-field input {
+  width: 100%;
+  padding: 13px 14px;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--frame);
+  border-radius: 0;
+  font: 500 15px/1.2 var(--sans);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.au-field input::placeholder { color: var(--muted); opacity: 0.8; }
+.au-field input:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 var(--lav);
+}
+.au-field input:focus-visible { outline: 2px solid var(--lav); outline-offset: 2px; }
+.au-field input[aria-invalid="true"] { border-color: var(--alert); }
+
+.au-error {
+  color: var(--alert);
+  font: 500 12px/1.35 var(--sans);
+  font-style: normal;
+}
+.au-failure {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--alert);
+  color: var(--alert);
+  font: 500 13px/1.4 var(--sans);
+}
+
+/* `.or-page a.or-cta` colours the label; a button needs the same treatment. */
+.au-submit {
+  width: 100%;
+  justify-content: center;
+  margin-top: 3px;
+  border-radius: 0;
+  font-family: var(--sans);
+  cursor: pointer;
+}
+.au-submit:disabled { cursor: progress; opacity: 0.7; }
+
+.au-alt {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font: 400 13.5px/1.5 var(--body);
+  text-align: center;
+}
+.au-alt a,
+.au-link {
+  color: var(--ink);
+  border-bottom: 1px solid var(--lav);
+}
+/* A destructive action reads as a link but stays a real button for the keyboard. */
+.au-link {
+  padding: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.au-link:disabled { cursor: progress; opacity: 0.6; }
+
+.au-done { gap: 14px; }
+.au-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.au-actions .or-ghost {
+  background: transparent;
+  border-radius: 0;
+  font-family: var(--sans);
+  cursor: pointer;
+}
+
+.au-terms {
+  margin: 0;
+  max-width: 46ch;
+  text-align: center;
+  color: var(--muted);
+  font: 400 11.5px/1.7 var(--mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 520px) {
+  .au-block { inset: 12px -10px -10px 12px; }
+}

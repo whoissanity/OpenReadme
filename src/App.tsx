@@ -1,17 +1,19 @@
 import { useEffect, useState } from "react";
 import CommandPalette from "./CommandPalette";
 import { catalog } from "./data/catalog";
+import { carrySavedTemplates } from "./lib/configs";
+import AuthPage from "./pages/AuthPage";
 import ReadmeBuilder from "./pages/ReadmeBuilder";
 import HomeMarkup from "./site/HomeMarkup";
 
-const SOURCE = "https://www.gitskins.com";
-
 /** Routes cloned locally; everything else is handed to the source site. */
-const LOCAL_ROUTES = new Set(["/", "/readme-builder"]);
+const LOCAL_ROUTES = new Set(["/", "/readme-builder", "/login", "/signup"]);
 
 const TITLES: Record<string, string> = {
   "/": "BetterReadme — GitHub profile READMEs, beautifully made",
   "/readme-builder": "BetterReadme Studio — Build your GitHub profile README",
+  "/login": "Sign in — BetterReadme",
+  "/signup": "Create your account — BetterReadme",
 };
 
 function normalize(pathname: string): string {
@@ -21,7 +23,13 @@ function normalize(pathname: string): string {
 
 export default function App() {
   const [open, setOpen] = useState(false);
+  const [comingSoon, setComingSoon] = useState<string | null>(null);
   const [route, setRoute] = useState(() => normalize(window.location.pathname));
+
+  // First load after signing in: move the browser's saved templates into configs.
+  useEffect(() => {
+    void carrySavedTemplates();
+  }, []);
 
   // Ctrl+K / Cmd+K, plus the page's own search button, as on the source.
   useEffect(() => {
@@ -55,6 +63,8 @@ export default function App() {
       const href = anchor?.getAttribute("href");
       if (!href || !href.startsWith("/") || href.startsWith("//")) return;
       const path = normalize(href.split("?")[0].split("#")[0]);
+      // Server routes and downloads leave the SPA router alone.
+      if (path.startsWith("/api/") || path.startsWith("/auth/")) return;
       if (LOCAL_ROUTES.has(path)) {
         event.preventDefault();
         window.history.pushState({}, "", href);
@@ -62,7 +72,7 @@ export default function App() {
         window.scrollTo(0, 0);
       } else {
         event.preventDefault();
-        window.location.href = `${SOURCE}${href}`;
+        setComingSoon(path);
       }
     }
     function onPopState() {
@@ -75,7 +85,7 @@ export default function App() {
       // Forms that target a cloned route submit here; the rest go to the source.
       if (LOCAL_ROUTES.has(normalize(action.split("?")[0]))) return;
       event.preventDefault();
-      window.location.href = `${SOURCE}${action}`;
+      setComingSoon(normalize(action.split("?")[0]));
     }
     document.addEventListener("click", onClick);
     window.addEventListener("popstate", onPopState);
@@ -93,15 +103,70 @@ export default function App() {
 
   const localRoute = LOCAL_ROUTES.has(route) ? route : "/";
 
+  const page =
+    localRoute === "/readme-builder" ? (
+      <ReadmeBuilder />
+    ) : localRoute === "/login" || localRoute === "/signup" ? (
+      <AuthPage />
+    ) : (
+      <HomeMarkup />
+    );
+
   return (
     <>
-      {localRoute === "/readme-builder" ? <ReadmeBuilder /> : <HomeMarkup />}
+      {page}
+      {comingSoon ? (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="coming-soon-title"
+          style={{
+            position: "fixed",
+            inset: 0,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            background: "rgba(45, 39, 53, 0.45)",
+            zIndex: 1000,
+          }}
+          onClick={() => setComingSoon(null)}
+        >
+          <div
+            style={{
+              background: "#fff",
+              color: "#2D2735",
+              padding: "24px 28px",
+              borderRadius: 8,
+              maxWidth: 420,
+              width: "90%",
+            }}
+            onClick={(event) => event.stopPropagation()}
+          >
+            <h2 id="coming-soon-title" style={{ margin: "0 0 8px", fontSize: 20 }}>
+              Coming soon
+            </h2>
+            <p style={{ margin: "0 0 16px", lineHeight: 1.5 }}>
+              {comingSoon} isn't built yet — this page is still being put together.
+            </p>
+            <button type="button" onClick={() => setComingSoon(null)}>
+              Got it
+            </button>
+          </div>
+        </div>
+      ) : null}
       {open ? (
         <CommandPalette
           entries={catalog}
           onSelect={(entry) => {
             setOpen(false);
-            window.location.href = entry.href.startsWith("/") ? `${SOURCE}${entry.href}` : entry.href;
+            const path = entry.href.split("?")[0].split("#")[0];
+            if (entry.href.startsWith("/") && LOCAL_ROUTES.has(normalize(path))) {
+              window.history.pushState({}, "", entry.href);
+              setRoute(normalize(path));
+              window.scrollTo(0, 0);
+            } else {
+              setComingSoon(normalize(path));
+            }
           }}
           onClose={() => setOpen(false)}
         />
