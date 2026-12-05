@@ -13,13 +13,15 @@
  */
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { panelsFor, panelFor, themeFor, PRO_WORLDS } from "../collections/panels-registry.mjs";
+import { panelsFor, panelFor, themeFor, ALL_WORLD_IDS } from "../collections/panels-registry.mjs";
 import { PLACEHOLDER } from "../collections/_placeholder.mjs";
 
 const ROOT = process.cwd();
 const COLLECTIONS = join(ROOT, "tools", "collections");
 const BUILDER = join(ROOT, "src", "data", "readmeBuilder.ts");
 const SIZE_CAP = 250 * 1024;
+/** Two palettes far enough apart that a theme-blind renderer cannot pass by luck. */
+const THEMES = ["github-dark", "neon"];
 
 const CANVAS_FILES = readdirSync(COLLECTIONS)
   .filter((file) => /^collection-[a-z]+\.mjs$/.test(file))
@@ -234,6 +236,18 @@ async function check(id) {
   add("size:budget", biggest <= SIZE_CAP, `${(biggest / 1024).toFixed(1)} KB of ${SIZE_CAP / 1024} KB`);
 
   if (target.shape === "multi-panel") {
+    // A world that ignores the theme it is asked for renders the right structure in
+    // the wrong palette — free-kit did exactly that until the theme was threaded
+    // through, so this asserts the palette actually moves, not just that it renders.
+    const themed = (theme) => worldPanels(id, theme).map((unit) => unit.run(PLACEHOLDER, "dark")).join("\n");
+    let swapBad = null;
+    try {
+      if (themed(THEMES[0]) === themed(THEMES[1])) swapBad = `identical output under ${THEMES[0]} and ${THEMES[1]}`;
+    } catch (error) {
+      swapBad = `threw ${error.message}`;
+    }
+    add("theme:swap", !swapBad, swapBad ?? `${THEMES[0]} differs from ${THEMES[1]}`);
+
     const assembly = assemblyCheck(id);
     add("assembly:picture", assembly.ok, assembly.detail);
   }
@@ -245,7 +259,7 @@ async function check(id) {
 const args = process.argv.slice(2);
 const json = args.includes("--json");
 const ids = args.includes("--all")
-  ? [...Object.keys(PRO_WORLDS), ...canvasIds()]
+  ? [...ALL_WORLD_IDS, ...canvasIds()]
   : args.filter((arg) => !arg.startsWith("--"));
 
 function canvasIds() {

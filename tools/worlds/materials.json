@@ -1,6 +1,6 @@
 {
-  "generatedFrom": "tools/collections/collection-*.mjs",
-  "count": 72,
+  "generatedFrom": "tools/collections/collection-*.mjs + tools/collections/free-worlds.mjs",
+  "count": 109,
   "rows": [
     {
       "id": "atlas-plate",
@@ -16,6 +16,22 @@
         "marker",
         "contours",
         "survey"
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "Server Rack",
+      "category": "technical",
+      "theme": "satan",
+      "material": "Systems thinking drawn as hardware: every light is a pinned service.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "rack",
+        "readme",
+        "card",
+        "stack",
+        "uptime"
       ]
     },
     {
@@ -67,6 +83,422 @@
       ]
     },
     {
+      "id": "case-file",
+      "label": "Case File",
+      "category": "recruiter",
+      "theme": "github-dark",
+      "material": "No portrait, no poster: a filed case with the facts where the pictures would be.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "file",
+        "dossier",
+        "card",
+        "evidence",
+        "timeline"
+      ]
+    },
+    {
+      "id": "community-abhishek-s-a7r4",
+      "label": "Tea Room",
+      "category": "technical",
+      "theme": "zen",
+      "material": "A calm grid of small tools, drawn the way a tea room is arranged.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "room",
+        "identity",
+        "card",
+        "tools",
+        "days"
+      ]
+    },
+    {
+      "id": "community-akshay-kumar-k-887g",
+      "label": "Neon Skyline",
+      "category": "creative",
+      "theme": "neon",
+      "material": "A skyline of weekly towers, every window a day that actually happened.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "skyline",
+        "street",
+        "card",
+        "signs",
+        "windows"
+      ]
+    },
+    {
+      "id": "community-ashish-singh-chauhan-vfvk",
+      "label": "Route Map",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "The stack as a five-stop route, with the year drawn as the ground covered.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "route",
+        "ticket",
+        "card",
+        "fares",
+        "legs"
+      ]
+    },
+    {
+      "id": "community-cat-fullstack-read-me-4a6c",
+      "label": "Tile Wall",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "Every tile is a language at its measured share; nothing is decorative.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "tiles",
+        "identity",
+        "card",
+        "layers",
+        "days"
+      ]
+    },
+    {
+      "id": "community-creative-dev-rt3x",
+      "label": "Contact Sheet",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "A contact sheet of the work: four frames, one roll, no retouching.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "contact",
+        "slate",
+        "card",
+        "stops",
+        "roll"
+      ]
+    },
+    {
+      "id": "community-cyberpunk-purple-mlgp",
+      "label": "Night Circuit",
+      "category": "open-source",
+      "theme": "minimal",
+      "material": "A circuit diagram for the profile, drawn in one accent and a lot of air.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "circuit",
+        "jack",
+        "card",
+        "wiring",
+        "cycles"
+      ]
+    },
+    {
+      "id": "community-data-forge-fg9f",
+      "label": "Data Forge",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "A forge that prints its output instead of decorating it.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "forge",
+        "brief",
+        "card",
+        "materials",
+        "output"
+      ]
+    },
+    {
+      "id": "community-data-science-5h56",
+      "label": "Scatter Lab",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "Points, axes, and a fitted line: the profile as a small study.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "scatter",
+        "notebook",
+        "card",
+        "features",
+        "fit"
+      ]
+    },
+    {
+      "id": "community-devops-remix-7hq3",
+      "label": "Pipeline",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "A pipeline view where each node is a language and each run a real day.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "pipeline",
+        "status",
+        "card",
+        "stages",
+        "runs"
+      ]
+    },
+    {
+      "id": "community-devops-remix-c5sl",
+      "label": "Cold Aisle",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "Cold aisle thinking: everything labelled, everything accounted for.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "aisle",
+        "plate",
+        "card",
+        "units",
+        "load"
+      ]
+    },
+    {
+      "id": "community-devops-remix-s4kg",
+      "label": "Deploy Line",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "One line, five stations, a year of throughput drawn honestly.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "line",
+        "manifest",
+        "card",
+        "rails",
+        "throughput"
+      ]
+    },
+    {
+      "id": "community-jose-guilherme-paes-rodrigues-9v2b",
+      "label": "Moon Phase",
+      "category": "creative",
+      "theme": "neon",
+      "material": "The month and the year in one image: a moon, a tide, a streak.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "moon",
+        "phase",
+        "card",
+        "tides",
+        "lunation"
+      ]
+    },
+    {
+      "id": "community-light-one-vkwm",
+      "label": "Light One",
+      "category": "creative",
+      "theme": "neon",
+      "material": "A single spark, sized by the work that keeps it lit.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "spark",
+        "wick",
+        "card",
+        "fuels",
+        "burn"
+      ]
+    },
+    {
+      "id": "community-mani-developer-portfolio-pz5g",
+      "label": "Mosaic",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "A mosaic whose colours come from the language split, not from taste.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "mosaic",
+        "identity",
+        "card",
+        "shards",
+        "tessera"
+      ]
+    },
+    {
+      "id": "community-neon-shift-ox1c",
+      "label": "Orbit Shift",
+      "category": "creative",
+      "theme": "neon",
+      "material": "Repositories as moons: the bigger the work, the bigger the circle.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "orbit",
+        "shift",
+        "card",
+        "moons",
+        "cycles"
+      ]
+    },
+    {
+      "id": "community-night-shift-zckz",
+      "label": "Night Shift",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "The quiet shift: a moon, a roster of tools, a year of nights.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "night",
+        "shift",
+        "card",
+        "rounds",
+        "hours"
+      ]
+    },
+    {
+      "id": "community-not-your-average-readme-40hi",
+      "label": "Prompt Deck",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "The README as a session: what was typed, what came back.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "prompt",
+        "session",
+        "card",
+        "aliases",
+        "log"
+      ]
+    },
+    {
+      "id": "community-quietly-technical-3w63",
+      "label": "Quiet Line",
+      "category": "open-source",
+      "theme": "github-dark",
+      "material": "Almost nothing on the page, and all of it true.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "quiet",
+        "note",
+        "card",
+        "tools",
+        "days"
+      ]
+    },
+    {
+      "id": "community-recruiter-ready-danv",
+      "label": "Short List",
+      "category": "recruiter",
+      "theme": "github-dark",
+      "material": "A short list with the numbers already filled in, ready to forward.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "shortlist",
+        "summary",
+        "card",
+        "strengths",
+        "record"
+      ]
+    },
+    {
+      "id": "community-recruiter-ready-remix-ck3z",
+      "label": "Short List II",
+      "category": "recruiter",
+      "theme": "github-dark",
+      "material": "The same short list, reset as a poster with the year underneath.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "list",
+        "brief",
+        "card",
+        "marks",
+        "terms"
+      ]
+    },
+    {
+      "id": "community-recruiter-ready-remix-dl0a",
+      "label": "Short List III",
+      "category": "recruiter",
+      "theme": "github-dark",
+      "material": "A dossier view: proof first, then the year as a trend line.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "dossier",
+        "note",
+        "card",
+        "proof",
+        "stretch"
+      ]
+    },
+    {
+      "id": "community-sachit-9ki0",
+      "label": "Arcade Board",
+      "category": "open-source",
+      "theme": "github-dark",
+      "material": "An arcade board for the year: runs, boosters, and a score that only moves up.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "board",
+        "player",
+        "card",
+        "boosters",
+        "runs"
+      ]
+    },
+    {
+      "id": "community-sri-charan-machabhakthuni-eeip",
+      "label": "Honeycomb",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "A comb of cells where each cell is a repository and each storey a week.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "comb",
+        "cell",
+        "card",
+        "wax",
+        "brood"
+      ]
+    },
+    {
+      "id": "community-student-remix-xzws",
+      "label": "Term Paper",
+      "category": "technical",
+      "theme": "zen",
+      "material": "A term paper with the abstract already written and the sources pinned.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "paper",
+        "abstract",
+        "card",
+        "sources",
+        "term"
+      ]
+    },
+    {
+      "id": "creative-portfolio",
+      "label": "Gallery Wall",
+      "category": "creative",
+      "theme": "neon",
+      "material": "Four frames on the wall, each one a repository rather than a mood board.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "gallery",
+        "wall",
+        "card",
+        "media",
+        "opening"
+      ]
+    },
+    {
       "id": "credit-roll",
       "label": "End Credits",
       "category": "creative",
@@ -96,6 +528,22 @@
         "clipping",
         "rhythm",
         "ledger"
+      ]
+    },
+    {
+      "id": "data-lab",
+      "label": "Data Lab",
+      "category": "technical",
+      "theme": "neon",
+      "material": "A bench with four samples on it, each one a repository with real numbers.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "lab",
+        "notes",
+        "card",
+        "reagents",
+        "trials"
       ]
     },
     {
@@ -131,6 +579,38 @@
       ]
     },
     {
+      "id": "devops",
+      "label": "Runbook",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "The profile as a pipeline: every stage real, every deploy counted.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "pipeline",
+        "runbook",
+        "card",
+        "services",
+        "deploys"
+      ]
+    },
+    {
+      "id": "everything-hub",
+      "label": "Everything Hub",
+      "category": "recruiter",
+      "theme": "neon",
+      "material": "Everything is one hop from the hub: work, stack, activity, contact.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "hub",
+        "console",
+        "card",
+        "spokes",
+        "uptime"
+      ]
+    },
+    {
       "id": "fetch-card",
       "label": "Fetch Card",
       "category": null,
@@ -160,6 +640,54 @@
         "ledger",
         "season",
         "card"
+      ]
+    },
+    {
+      "id": "founder",
+      "label": "Founder Deck",
+      "category": "creative",
+      "theme": "satan",
+      "material": "A founder page with the traction drawn in: stars, streak, and the year so far.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "launch",
+        "deck",
+        "card",
+        "bets",
+        "runway"
+      ]
+    },
+    {
+      "id": "front-page",
+      "label": "Front Page",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "A front page for the profile: masthead, columns, and a year set in type.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "front",
+        "editorial",
+        "card",
+        "typeset",
+        "forecast"
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "Viewport",
+      "category": "technical",
+      "theme": "neon",
+      "material": "Two windows, one profile: the front end is the work, not the wrapper.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "viewport",
+        "readme",
+        "card",
+        "stack",
+        "sessions"
       ]
     },
     {
@@ -208,6 +736,22 @@
         "score-row",
         "power",
         "level"
+      ]
+    },
+    {
+      "id": "indie-hacker",
+      "label": "Small Ship",
+      "category": "creative",
+      "theme": "satan",
+      "material": "A small boat with a real cargo: pinned builds, measured water, no manifesto.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "ship",
+        "log",
+        "card",
+        "cargo",
+        "voyage"
       ]
     },
     {
@@ -388,6 +932,22 @@
       ]
     },
     {
+      "id": "plain-terminal",
+      "label": "Plain Terminal",
+      "category": "technical",
+      "theme": "github-dark",
+      "material": "No panels beyond the ones a terminal would actually print.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "prompt",
+        "readme",
+        "card",
+        "path",
+        "history"
+      ]
+    },
+    {
       "id": "proof-sheet",
       "label": "Proof Sheet",
       "category": null,
@@ -433,6 +993,22 @@
         "entrant",
         "board",
         "laps"
+      ]
+    },
+    {
+      "id": "recruiter",
+      "label": "Hiring Desk",
+      "category": "recruiter",
+      "theme": "github-dark",
+      "material": "A hiring desk, not a landing page: the short version first, then the evidence.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "resume",
+        "brief",
+        "card",
+        "skills",
+        "term"
       ]
     },
     {
@@ -580,6 +1156,22 @@
         "ship",
         "weapons",
         "formation-log"
+      ]
+    },
+    {
+      "id": "student",
+      "label": "Notebook",
+      "category": "recruiter",
+      "theme": "neon",
+      "material": "A working notebook: ruled lines, real projects, a term's worth of days.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "notebook",
+        "semester",
+        "card",
+        "courses",
+        "term"
       ]
     },
     {

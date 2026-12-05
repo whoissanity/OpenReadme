@@ -140,7 +140,7 @@ function hexCenter(col, row, r, originX, originY) {
 export function renderScoreboard(profile, theme = "neon") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 64, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Scoreboard for ${profile?.name ?? "this profile"}: ${profile?.totalStars ?? 0} stars, ${profile?.totalRepos ?? 0} repositories`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes fBlink { 0%,60% { opacity: 1 } 70%,100% { opacity: .1 } }.fBlink { animation: fBlink 1.1s steps(1) infinite }@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>`];
 
   // Marquee header — authentic 5×7 dot-matrix (full A–Z + 0–9 bitmap).
   const title = String(profile?.name || "SCORE");
@@ -175,7 +175,7 @@ export function renderScoreboard(profile, theme = "neon") {
   rows.push(`<text x="${pad}" y="428" font-family="${MONO}" font-size="15" fill="${c.ink}">${escapeXml(names || "— no repos on the board —")}</text>`);
 
   // Blinking LED dot as a "live" indicator (subtle animate).
-  rows.push(`<circle cx="${pad + 10}" cy="36" r="5" fill="${c.accent}"><animate attributeName="opacity" values="1;0.1;1" dur="1.1s" repeatCount="indefinite"/></circle>`);
+  rows.push(`<circle cx="${pad + 10}" cy="36" r="5" class="fBlink" fill="${c.accent}"/>`);
   rows.push(`</svg>`);
   return rows.join("\n");
 }
@@ -186,7 +186,7 @@ export function renderScoreboard(profile, theme = "neon") {
 export function renderCampaign(profile, theme = "aurora") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 64, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`${profile?.name ?? "this profile"} campaign map: ${profile?.totalRepos ?? 0} territories explored`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
   rows.push(`<text x="${pad}" y="58" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml("CAMPAIGN MAP")}</text>`);
   rows.push(`<text x="${pad}" y="84" font-family="${SANS}" font-size="14" fill="${c.muted}">${escapeXml(`${profile?.name || "adventurer"} — ${profile?.totalRepos ?? 0} territories explored`)}</text>`);
@@ -245,7 +245,7 @@ export function renderCampaign(profile, theme = "aurora") {
 export function renderSpeedrun(profile, theme = "satan") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 64, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Speedrun splits for ${profile?.name ?? "this profile"}: ${profile?.totalContributions ?? 0} contributions`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
   rows.push(`<text x="${pad}" y="58" font-family="${MONO}" font-size="24" font-weight="700" fill="${c.ink}">${escapeXml("SPEEDRUN // " + (profile?.name || "you"))}</text>`);
   rows.push(`<text x="${pad}" y="84" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} commits logged · ${profile?.totalRepos ?? 0} worlds beaten`)}</text>`);
@@ -303,7 +303,7 @@ export function renderSpeedrun(profile, theme = "satan") {
 export function renderViewport(profile, theme = "matrix") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 64;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Wireframe viewport for ${profile?.name ?? "this profile"}: ${profile?.totalRepos ?? 0} repositories on axis`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
   rows.push(`<text x="${pad}" y="58" font-family="${MONO}" font-size="24" font-weight="700" fill="${c.ink}">${escapeXml("VIEWPORT — " + (profile?.name || "you"))}</text>`);
   rows.push(`<text x="${pad}" y="84" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalRepos ?? 0} meshes · ${(profile?.languages || []).map((l) => l.name).join(", ")}`)}</text>`);
@@ -370,7 +370,7 @@ export function renderViewport(profile, theme = "matrix") {
 export function renderTastingMenu(profile, theme = "satan") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 72, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Tasting menu for ${profile?.name ?? "this profile"}: ${(profile?.languages ?? []).length} courses of language`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
 
   rows.push(`<text x="${pad}" y="64" font-family="${SANS}" font-size="40" font-weight="700" fill="${c.ink}">TASTING MENU</text>`);
   rows.push(`<text x="${pad}" y="94" font-family="${SANS}" font-size="15" font-style="italic" fill="${c.muted}">${escapeXml(`${profile?.name || "a career"} — ${(profile?.bio || "a career, served course by course").slice(0, 80)}`)}</text>`);

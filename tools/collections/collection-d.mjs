@@ -101,7 +101,7 @@ export function erdTable(x, y, width, title, columns, colors) {
 export function renderPullRequest(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Pull request diff for ${profile?.name ?? "this profile"}: ${profile?.totalRepos ?? 0} repositories changed`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   rows.push(`<rect x="${pad}" y="40" width="${inside}" height="64" rx="10" fill="${c.panel}" stroke="${c.border}"/>`);
   rows.push(`<circle cx="${pad + 32}" cy="72" r="10" fill="${c.panel}" stroke="${c.accent}"/>` +
     `<text x="${pad + 32}" y="76" font-family="${SANS}" font-size="13" text-anchor="middle" fill="${c.accent}">${escapeXml((profile?.name?.[0] ?? "A"))}</text>`);
@@ -132,7 +132,7 @@ export function renderPullRequest(profile, theme = "github-dark") {
 export function renderRunbook(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`On-call runbook for ${profile?.name ?? "this profile"}: ${profile?.totalRepos ?? 0} repositories`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   rows.push(`<text x="${pad}" y="60" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(`${profile?.name ?? "your"}/repos`)}</text>`);
   rows.push(`<text x="${pad}" y="86" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`on-call document · ${profile?.totalRepos ?? 0} repos · ${profile?.followers ?? 0} followers · page-me budget: n/a`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
@@ -167,7 +167,7 @@ export function renderRunbook(profile, theme = "github-dark") {
 export function renderSchema(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Schema diagram for ${profile?.name ?? "this profile"}: ${profile?.totalRepos ?? 0} relations`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "you")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalRepos ?? 0} relations · ${profile?.totalContributions ?? 0} tuples`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
@@ -214,7 +214,7 @@ function tableCard(x, y, width, title, columns, c) {
 export function renderBranching(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Git branch graph for ${profile?.name ?? "this profile"}: ${profile?.totalContributions ?? 0} commits`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "you")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} commits · ${(profile?.languages ?? []).map((l) => l.name).join(" · ")}`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);
@@ -241,7 +241,7 @@ export function renderBranching(profile, theme = "github-dark") {
 export function renderPostmortem(profile, theme = "github-dark") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Incident postmortem for ${profile?.name ?? "this profile"}: ${profile?.followers ?? 0} stargazers`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`];
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="26" font-weight="700" fill="${c.ink}">${escapeXml(profile?.name ?? "your career")}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(`severity: household-name FOSS · witness: ${profile?.followers ?? 0} stargazers`)}</text>`);
   rows.push(`<rect x="${pad}" y="104" width="120" height="3" fill="${c.accent}"/>`);

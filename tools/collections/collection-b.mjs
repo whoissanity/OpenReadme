@@ -145,7 +145,7 @@ export function renderLabReport(profile, theme = "zen") {
 export function renderSeismograph(profile, theme = "midnight") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
-  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Seismograph of activity for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bSeis { 0%,100% { transform: translateY(0) } 50% { transform: translateY(14px) } }</style>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Seismograph of activity for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bSeis { 0%,100% { transform: translateY(0) } 50% { transform: translateY(14px) } }@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>`];
 
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(`SEISMOGRAPH — ${profile?.name ?? "subject"}`)}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${SANS}" font-size="15" fill="${c.muted}">${escapeXml(`${profile?.totalContributions ?? 0} events / 12mo · instrument: drum recorder, damped`)}</text>`);
@@ -252,7 +252,7 @@ export function renderRadiograph(profile, theme = "matrix") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
   const langs = profile?.languages ?? [];
-  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Radiograph of the stack for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bScan { 0% { opacity:.15 } 50% { opacity:.6 } 100% { opacity:.15 } }</style>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Radiograph of the stack for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bScan { 0% { opacity:.15 } 50% { opacity:.6 } 100% { opacity:.15 } }@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>`];
 
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(`RADIOGRAPH — ${profile?.name ?? "subject"}`)}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${SANS}" font-size="15" fill="${c.muted}">${escapeXml(`scanning ${profile?.totalRepos ?? 0} repositories · ${profile?.totalContributions ?? 0} events · phosphor ${c.accent}`)}</text>`);
@@ -271,9 +271,9 @@ export function renderRadiograph(profile, theme = "matrix") {
   langs.slice(0, 8).forEach((l, i) => {
     const share = (l.percentage ?? 0) / totalP;
     const glowW = Math.max((inside - 80) * share, 24);
-    rows.push(`<text x="${pad + 24}" y="${ry + rowH / 2 + 5}" font-family="${MONO}" font-size="13" fill="${l.color || c.accent}">${escapeXml(l.name)}</text>`);
+    rows.push(`<text x="${pad + 24}" y="${ry + rowH / 2 + 5}" font-family="${MONO}" font-size="13" fill="${escapeXml(l.color || c.accent)}">${escapeXml(l.name)}</text>`);
     rows.push(`<g style="animation:bScan 2s ease-in-out ${(i % 4) * 0.4}s infinite">`);
-    rows.push(`<rect x="${pad + 220}" y="${ry}" width="${glowW}" height="${rowH - 12}" rx="3" fill="none" stroke="${l.color || c.accent}" stroke-width="1.5"/>`);
+    rows.push(`<rect x="${pad + 220}" y="${ry}" width="${glowW}" height="${rowH - 12}" rx="3" fill="none" stroke="${escapeXml(l.color || c.accent)}" stroke-width="1.5"/>`);
     rows.push(`</g>`);
     rows.push(`<text x="${pad + 220 + glowW + 14}" y="${ry + rowH / 2 + 5}" font-family="${MONO}" font-size="13" fill="${c.muted}">${escapeXml(Math.round(share * 100) + "%")}</text>`);
     ry += rowH;
@@ -296,7 +296,7 @@ export function renderSpectrogram(profile, theme = "neon") {
   const c = tokensFor(theme);
   const W = 1586, H = 992, pad = 56, inside = W - pad * 2;
   const langs = profile?.languages ?? [];
-  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Spectrogram of languages for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bFreq { 0%,100% { transform: scaleY(0.55) } 50% { transform: scaleY(1) } }@keyframes bFreqL { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(0.5) } }</style>`];
+  const rows = [`<svg ${vb(W, H)} role="img" aria-label="${escapeXml(`Spectrogram of languages for ${profile?.name ?? "profile"}`)}">`, `<rect width="${W}" height="${H}" fill="${c.surface}"/>`, `<style>@keyframes bFreq { 0%,100% { transform: scaleY(0.55) } 50% { transform: scaleY(1) } }@keyframes bFreqL { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(0.5) } }@media (prefers-reduced-motion: reduce) { * { animation: none !important } }</style>`];
 
   rows.push(`<text x="${pad}" y="64" font-family="${MONO}" font-size="30" font-weight="700" fill="${c.ink}">${escapeXml(`SPECTROGRAM — ${profile?.name ?? "subject"}`)}</text>`);
   rows.push(`<text x="${pad}" y="88" font-family="${SANS}" font-size="15" fill="${c.muted}">${escapeXml(`frequency domain of ${(profile?.languages ?? []).length || "n/a"} signals · span = language mix`)}</text>`);
@@ -313,7 +313,7 @@ export function renderSpectrogram(profile, theme = "neon") {
     const lx = startX + si * sigW;
     const amp = 90 + ((l.percentage ?? 0) / total(langs)) * 220;
     const lanes = Math.floor(sigW / (barW + gap));
-    rows.push(`<text x="${lx}" y="${baseY + 60}" font-family="${MONO}" font-size="13" fill="${l.color || c.accent}">${escapeXml(l.name)}</text>`);
+    rows.push(`<text x="${lx}" y="${baseY + 60}" font-family="${MONO}" font-size="13" fill="${escapeXml(l.color || c.accent)}">${escapeXml(l.name)}</text>`);
     rows.push(`<text x="${lx}" y="${baseY + 82}" font-family="${MONO}" font-size="11" fill="${c.muted}">${escapeXml(`${l.percentage ?? 0}%`)}</text>`);
     for (let b = 0; b < lanes; b++) {
       const bx = lx + b * (barW + gap);
@@ -321,7 +321,7 @@ export function renderSpectrogram(profile, theme = "neon") {
       const anim = si % 2 === 0 ? "bFreq" : "bFreqL";
       rows.push(
         `<g style="transform-origin:${bx + barW / 2}px ${baseY}px;animation:${anim} 1.4s ease-in-out ${(b % 6) * 0.15}s infinite">` +
-        `<rect x="${bx}" y="${baseY - bh}" width="${barW}" height="${bh}" rx="2" fill="${l.color || c.accent}" opacity="0.9"/>` +
+        `<rect x="${bx}" y="${baseY - bh}" width="${barW}" height="${bh}" rx="2" fill="${escapeXml(l.color || c.accent)}" opacity="0.9"/>` +
         `</g>`,
       );
     }

@@ -102,7 +102,7 @@ export function renderSpecSheet(profile, theme = "zen") {
   // ingredient bars (languages)
   let y = 150;
   (profile?.languages ?? []).slice(0, 5).forEach((l) => {
-    rows.push(`<rect x="${PAD}" y="${y - 12}" width="${(l?.percentage ?? 0) * 1.2}" height="16" fill="${l?.color ?? c.accent}"/>`);
+    rows.push(`<rect x="${PAD}" y="${y - 12}" width="${(l?.percentage ?? 0) * 1.2}" height="16" fill="${escapeXml(l?.color ?? c.accent)}"/>`);
     rows.push(`<text x="${PAD + 12}" y="${y}" font-family="${MONO}" font-size="12" fill="${c.surface}">${escapeXml(l?.name ?? "")}</text>`);
     rows.push(`<text x="${PAD + 300}" y="${y}" font-family="${MONO}" font-size="12" fill="${c.muted}">${escapeXml(`${l?.percentage ?? 0}%`)}</text>`);
     y += 34;

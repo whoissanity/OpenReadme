@@ -24,12 +24,17 @@ export const ACT = 288;
 /* ------------------------------------------------------------------ *
  * Palette — the theme tokens with a world-specific paper tint
  * ------------------------------------------------------------------ */
-export function paletteOf(spec, variant) {
-  const c = tokensFor(spec.theme, variant);
+export function paletteOf(spec, variant, theme) {
+  // The caller's theme wins; spec.theme is only the world's own default. Without
+  // this, a request for any other theme silently drew in the spec's palette.
+  const c = tokensFor(theme ?? spec.theme, variant);
   const light = variant === "light";
   return {
     light,
-    paper: light ? mix(c.surface, spec.paper ?? "#f7f4ee", 0.9) : mix(c.surface, spec.paper ?? "#0b0b0d", 0.9),
+    // The paper tint is a dark ground: applied in the light variant it mixed the
+    // theme's white surface 10% toward a near-black hex, so light renders stayed
+    // dark. Light takes the theme's own surface instead.
+    paper: !light && spec.paper ? mix(c.surface, spec.paper, 0.9) : c.surface,
     panel: light ? mix(c.panel, "#ffffff", 0.45) : mix(c.panel, "#15131a", 0.4),
     ink: c.ink,
     muted: c.muted,
@@ -381,8 +386,8 @@ function heroBox(spec) {
   return spec.side === "right" ? { x: PAD, y: 78, w: 388, h: 224 } : { x: 452, y: 78, w: 396, h: 224 };
 }
 
-export function heroPanel(spec, profile, variant) {
-  const p = paletteOf(spec, variant);
+export function heroPanel(spec, profile, variant, theme) {
+  const p = paletteOf(spec, variant, theme);
   const box = heroBox(spec);
   const langs = langsOf(profile);
   const ctx = { profile, langs, repos: reposOf(profile), handle: handleOf(profile), p };
@@ -426,8 +431,8 @@ export function heroPanel(spec, profile, variant) {
   return `${open(W, HERO, `${name}: ${spec.label} — ${num(profile, "totalRepos")} repositories, ${num(profile, "totalStars")} stars, ${yearTotal(profile)} contributions this year, ${langs.length} languages, ${num(profile, "followers")} followers`)}${body.join("")}</svg>`;
 }
 
-export function aboutPanel(spec, profile, variant) {
-  const p = paletteOf(spec, variant);
+export function aboutPanel(spec, profile, variant, theme) {
+  const p = paletteOf(spec, variant, theme);
   const langs = langsOf(profile);
   const repos = reposOf(profile);
   const lead = repos[0] || {};
@@ -452,8 +457,8 @@ export function aboutPanel(spec, profile, variant) {
   return `${open(W, ABOUT, `${nameOf(profile)} briefing: ${clean(profile.bio, "no bio")}, ${clean(profile.location, "unlisted")}, ${num(profile, "followers")} followers, ${num(profile, "following")} following, ${langs.length} languages, lead repository ${clean(lead.name, "none")}`)}${body.join("")}</svg>`;
 }
 
-export function cardPanel(spec, repo, index, variant) {
-  const p = paletteOf(spec, variant);
+export function cardPanel(spec, repo, index, variant, theme) {
+  const p = paletteOf(spec, variant, theme);
   const name = clean(repo.name, "untitled");
   const lines = clampLines(clean(repo.description, "No description on this repository."), 330, 9.5, 2);
   const stars = Number(repo.stars) || 0;
@@ -474,8 +479,8 @@ export function cardPanel(spec, repo, index, variant) {
   return `${open(CARD_W, CARD_H, `${name}: ${spec.noun} ${index + 1}, ${clean(repo.language, "mixed")}, ${stars} stars, ${Number(repo.forks) || 0} forks, last push ${clean(repo.pushedAt).slice(0, 10) || "undated"}`)}${body.join("")}</svg>`;
 }
 
-export function skillsPanel(spec, profile, variant) {
-  const p = paletteOf(spec, variant);
+export function skillsPanel(spec, profile, variant, theme) {
+  const p = paletteOf(spec, variant, theme);
   const all = langsOf(profile);
   const langs = all.slice(0, 6);
   const motion = spec.motion.skills ? `<style>${skillsMotion(spec.motion.skills).css}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>` : "";
@@ -522,8 +527,8 @@ export function skillsPanel(spec, profile, variant) {
   return `${open(W, SKILLS, `${spec.label} stack: ${langs.length ? langs.map((l) => `${l.name} ${pctOf(l, all)}%`).join(", ") : "no languages"}, ${yearTotal(profile)} contributions this year`)}${body.join("")}</svg>`;
 }
 
-export function activityPanel(spec, profile, variant) {
-  const p = paletteOf(spec, variant);
+export function activityPanel(spec, profile, variant, theme) {
+  const p = paletteOf(spec, variant, theme);
   const weeks = weekRows(profile);
   const totals = weekTotals(profile);
   const box = { x: 44, y: 92, w: 700, h: 150 };
@@ -577,10 +582,10 @@ export function activityPanel(spec, profile, variant) {
 export function worldPanels(spec) {
   const legend = spec.panels;
   return [
-    [legend.hero, (profile, theme, variant) => heroPanel(spec, profile, variant), W, HERO],
-    [legend.about, (profile, theme, variant) => aboutPanel(spec, profile, variant), W, ABOUT],
-    ["card", (repo, index, theme, variant) => cardPanel(spec, repo, index, variant), CARD_W, CARD_H, true],
-    [legend.skills, (profile, theme, variant) => skillsPanel(spec, profile, variant), W, SKILLS],
-    [legend.activity, (profile, theme, variant) => activityPanel(spec, profile, variant), W, ACT],
+    [legend.hero, (profile, theme, variant) => heroPanel(spec, profile, variant, theme), W, HERO],
+    [legend.about, (profile, theme, variant) => aboutPanel(spec, profile, variant, theme), W, ABOUT],
+    ["card", (repo, index, theme, variant) => cardPanel(spec, repo, index, variant, theme), CARD_W, CARD_H, true],
+    [legend.skills, (profile, theme, variant) => skillsPanel(spec, profile, variant, theme), W, SKILLS],
+    [legend.activity, (profile, theme, variant) => activityPanel(spec, profile, variant, theme), W, ACT],
   ];
 }
