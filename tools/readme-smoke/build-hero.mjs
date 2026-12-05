@@ -59,7 +59,7 @@ function hero(mode) {
 </g>
 
 <!-- eyebrow + name -->
-<text class="m" x="56" y="86" fill="${t.muted}" font-size="11" letter-spacing="3.2">GITSKINS / README WORLD 01</text>
+<text class="m" x="56" y="86" fill="${t.muted}" font-size="11" letter-spacing="3.2">BETTERREADME / README WORLD 01</text>
 <text class="t" x="54" y="158" fill="${t.ink}" font-size="64" font-weight="700" letter-spacing="-1.5">ANTHONY FU</text>
 <text class="m" x="56" y="186" fill="${t.accent}" font-size="13" letter-spacing="1.4">ENGINEERING · DRAWING NO. 001</text>
 

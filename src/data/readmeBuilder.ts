@@ -919,10 +919,15 @@ export const templates: ReadmeTemplate[] = [
   pixelRoom,
   ...batch4,
   ...freeTemplates,
-  // GitSkins-sourced templates are excluded — the site shows only our redrawn
-  // ReadmeSkins worlds, free worlds, and the community templates we host.
+  // Upstream captures are excluded — the site shows only our redrawn worlds,
+  // free worlds, and community templates that carry no upstream credits.
   ...payload.templates
-    .filter((template) => !freeIds.has(template.id) && template.source !== "gitskins")
+    .filter(
+      (template) =>
+        !freeIds.has(template.id) &&
+        template.source !== "gitskins" &&
+        !/gitskins/i.test(template.markdown ?? ""),
+    )
     .map((template) => ({ ...template })),
 ];
 export const recommendation = payload.recommendation;

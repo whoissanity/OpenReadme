@@ -1,8 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import PreviewPanel from "../components/PreviewPanel";
-import SiteNav from "../components/SiteNav";
 import TemplatePanel from "../components/TemplatePanel";
-import { MicrographicMark, MicrographicSprite } from "../components/Micrographics";
 import { me, useAccount } from "../lib/auth";
 import {
   carrySavedTemplates,
@@ -252,218 +250,200 @@ export default function ReadmeBuilder() {
   }, [live, selectedTemplate]);
 
   return (
-    <main className="animate-fade-in">
-      <MicrographicSprite />
-      <div className="_page_81oiv_1">
-        <SiteNav />
-        <div className="_main_81oiv_15">
-          <section className="_hero_81oiv_16">
-            <div>
-              <p className="_eyebrow_81oiv_17">The profile workshop · 01</p>
-              <h1>Give your profile a front page.</h1>
-              <p className="_heroCopy_81oiv_19">
-                Start with a layout, then make the README feel unmistakably yours.
-              </p>
-            </div>
-            <form
-              className="_usernameForm_81oiv_20"
-              onSubmit={handlePersonalise}
-            >
-              <label htmlFor="direct-onboarding-username">Start with a GitHub profile</label>
-              <div className="_usernameInputWrap_81oiv_22">
-                <span aria-hidden="true">@</span>
-                <input
-                  id="direct-onboarding-username"
-                  placeholder="your-username"
-                  autoComplete="username"
-                  spellCheck={false}
-                />
-                <button type="submit" disabled={personalising}>
-                  {personalising ? "Loading profile…" : "Personalize previews"}
-                </button>
+    <div className="or-page rb-page">
+      <a className="or-skip" href="#rb-hero">
+        Skip to content
+      </a>
+
+      <div className="or-grain or-grain--dark" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg">
+          <filter id="or-grain-builder">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.85"
+              numOctaves="2"
+              stitchTiles="stitch"
+            />
+            <feColorMatrix
+              type="matrix"
+              values="0 0 0 0 0.804 0 0 0 0 0.722 0 0 0 0 0.902 0 0 0 0.9 0"
+            />
+          </filter>
+          <rect width="100%" height="100%" filter="url(#or-grain-builder)" />
+        </svg>
+      </div>
+
+      <div className="or-grid rb-grid" aria-hidden="true">
+        {Array.from({ length: 11 }, (_, i) => (
+          <span key={i} style={{ left: `${((i + 1) * 100) / 12}%` }} />
+        ))}
+      </div>
+
+      <header className="or-head rb-head">
+        <a className="or-brand" href="/">
+          BetterReadme
+        </a>
+        <p className="or-head-note">README Studio · {templates.length} templates</p>
+        <nav className="or-nav" aria-label="Site">
+          <button
+            type="button"
+            className="rb-nav-search"
+            aria-label="Search templates and pages"
+          >
+            <span>Search</span>
+            <kbd>⌘K</kbd>
+          </button>
+          <a href="/">Home</a>
+          {account ? (
+            <a className="or-nav-account-handle" href="/login">
+              @{account.login}
+            </a>
+          ) : (
+            <a className="or-account" href="/login" aria-label="Sign in" title="Sign in">
+              <svg
+                width={15}
+                height={15}
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={1.8}
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                <circle cx={12} cy={8} r={3.6} />
+                <path d="M4.6 20a7.4 7.4 0 0 1 14.8 0" />
+              </svg>
+            </a>
+          )}
+        </nav>
+      </header>
+
+      <main className="rb-main" id="rb-hero">
+        <div className="_page_81oiv_1">
+          <div className="_main_81oiv_15">
+            <section className="_hero_81oiv_16">
+              <div>
+                <h1>Give your profile a front page.</h1>
+                <p className="_heroCopy_81oiv_19">
+                  Pick a layout and preview it with your public GitHub repositories, languages, and contribution graph.
+                </p>
               </div>
-              <small>{personalising ? "Reading public GitHub data…" : "Uses public GitHub profile data. No sign-in required to preview."}</small>
-              {error && <small className="_personaliseError">{error}</small>}
-            </form>
-            <span className="_heroMicrographic" aria-hidden="true">
-              <MicrographicMark symbol="registration" />
-              <span>FORMAT / README.md</span>
-              <MicrographicMark symbol="crosshair" />
-            </span>
-          </section>
+              <form
+                className="_usernameForm_81oiv_20"
+                onSubmit={handlePersonalise}
+              >
+                <label htmlFor="direct-onboarding-username">GitHub username</label>
+                <div className="_usernameInputWrap_81oiv_22">
+                  <span aria-hidden="true">@</span>
+                  <input
+                    id="direct-onboarding-username"
+                    placeholder="your-username"
+                    autoComplete="username"
+                    spellCheck={false}
+                  />
+                  <button type="submit" disabled={personalising}>
+                    {personalising ? "Loading…" : "Personalize"}
+                  </button>
+                </div>
+                <small>{personalising ? "Reading public GitHub data…" : "Uses public GitHub profile data. No sign-in required."}</small>
+                {error && <small className="_personaliseError" role="alert">{error}</small>}
+              </form>
+            </section>
 
-          <section className="_profileBar_81oiv_41" aria-label="GitHub profile">
-            <img alt="" width={52} height={52} src={profile.avatarUrl} />
-            <div className="_profileIdentity_81oiv_43">
-              <strong>{live ? profile.name : `Sample profile · ${profile.name}`}</strong>
-              <span>
-                @{username}
-                {profile.location ? ` · ${profile.location}` : ""} ·{" "}
-                <a
-                  className="_profileLink_81oiv_48"
-                  href={`https://github.com/${username}`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  GitHub{" "}
-                  <svg
-                    aria-hidden="true"
-                    focusable="false"
-                    width="1em"
-                    height="1em"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth={2.1}
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    style={{ display: "inline-block", verticalAlign: "middle", flexShrink: 0 }}
+            <section className="_profileBar_81oiv_41" aria-label="GitHub profile">
+              <img alt="" width={52} height={52} src={profile.avatarUrl} />
+              <div className="_profileIdentity_81oiv_43">
+                <strong>{live ? profile.name : `Sample profile · ${profile.name}`}</strong>
+                <span>
+                  @{username}
+                  {profile.location ? ` · ${profile.location}` : ""} ·{" "}
+                  <a
+                    className="_profileLink_81oiv_48"
+                    href={`https://github.com/${username}`}
+                    target="_blank"
+                    rel="noreferrer"
                   >
-                    <path d="M5 19 19 5" />
-                    <path d="M9 5h10v10" />
-                  </svg>
-                </a>
-              </span>
-            </div>
-            <div className="_profileFacts_81oiv_46">
-              <span>
-                <b>{formatCompact(profile.totalRepos)}</b> repositories
-              </span>
-              <span>
-                <b>{formatCompact(profile.followers)}</b> followers
-              </span>
-              <span>
-                <b>{formatCompact(profile.totalContributions)}</b> contributions
-              </span>
-            </div>
-          </section>
+                    GitHub{" "}
+                    <svg
+                      aria-hidden="true"
+                      focusable="false"
+                      width="1em"
+                      height="1em"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth={2.1}
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      style={{ display: "inline-block", verticalAlign: "middle", flexShrink: 0 }}
+                    >
+                      <path d="M5 19 19 5" />
+                      <path d="M9 5h10v10" />
+                    </svg>
+                  </a>
+                </span>
+              </div>
+              <div className="_profileFacts_81oiv_46">
+                <span>
+                  <b>{formatCompact(profile.totalRepos)}</b> repositories
+                </span>
+                <span>
+                  <b>{formatCompact(profile.followers)}</b> followers
+                </span>
+                <span>
+                  <b>{formatCompact(profile.totalContributions)}</b> contributions
+                </span>
+              </div>
+            </section>
 
-          <div className="_workspace_81oiv_108">
-            <PreviewPanel
-              template={selected}
-              related={related}
-              profile={profile}
-              username={username}
-              sections={drawn?.id === selected.id ? drawn.panels : undefined}
-              saved={saved.has(selected.id)}
-              onToggleSave={() => toggleSave(selected.id)}
-              onSelect={setSelectedId}
-              configs={configs.filter((config) =>
-                templates.some((entry) => entry.id === config.templateId),
-              )}
-              onOpenConfig={openConfig}
-            />
-            <TemplatePanel
-              templates={templates}
-              visible={visible}
-              category={category}
-              looks={looks}
-              colours={colours}
-              query={query}
-              sort={sort}
-              selectedId={selected.id}
-              saved={saved}
-              liked={liked}
-              likes={likes}
-              availableColours={availableColours}
-              onCategory={(id) => setCategory(id === category ? CATEGORY_FILTERS[0].id : id)}
-              onLook={toggleLook}
-              onColour={toggleColour}
-              onQuery={setQuery}
-              onSort={setSort}
-              onSelect={setSelectedId}
-              onToggleSave={toggleSave}
-              onToggleLike={toggleLike}
-            />
+            <div className="_workspace_81oiv_108">
+              <PreviewPanel
+                template={selected}
+                related={related}
+                profile={profile}
+                username={username}
+                sections={drawn?.id === selected.id ? drawn.panels : undefined}
+                saved={saved.has(selected.id)}
+                onToggleSave={() => toggleSave(selected.id)}
+                onSelect={setSelectedId}
+                configs={configs.filter((config) =>
+                  templates.some((entry) => entry.id === config.templateId),
+                )}
+                onOpenConfig={openConfig}
+              />
+              <TemplatePanel
+                templates={templates}
+                visible={visible}
+                category={category}
+                looks={looks}
+                colours={colours}
+                query={query}
+                sort={sort}
+                selectedId={selected.id}
+                saved={saved}
+                liked={liked}
+                likes={likes}
+                availableColours={availableColours}
+                onCategory={(id) => setCategory(id === category ? CATEGORY_FILTERS[0].id : id)}
+                onLook={toggleLook}
+                onColour={toggleColour}
+                onQuery={setQuery}
+                onSort={setSort}
+                onSelect={setSelectedId}
+                onToggleSave={toggleSave}
+                onToggleLike={toggleLike}
+              />
+            </div>
           </div>
         </div>
-      </div>
+      </main>
 
-      <div className="mk _page_1ma6o_1" style={{ minHeight: 0 }}>
-        <div className="_shell_1ma6o_2">
-          <section className="_block_1ma6o_24" aria-labelledby="studio-what">
-            <h2 id="studio-what">
-              A GitHub profile README generator that uses your real profile
-            </h2>
-            <p className="_lede_1ma6o_10">
-              README Studio turns a GitHub username into a finished profile README. Choose from {templates.length} GitHub profile README templates, free and Pro, see each one with your own
-              repositories and stats, then publish it to your profile or copy the Markdown.
-            </p>
-          </section>
-          <section className="_block_1ma6o_24" aria-labelledby="studio-how">
-            <h2 id="studio-how">How it works</h2>
-            <ol className="_howTo_1ma6o_57">
-              <li>
-                <b>Type your GitHub username</b>
-                <span>
-                  README Studio reads your public profile: name, bio, pinned and top repositories,
-                  languages, stars and your contribution calendar. No sign-in is needed to preview.
-                </span>
-              </li>
-              <li>
-                <b>Pick a template</b>
-                <span>
-                  Every template fills in with your own data, so you compare real versions of your
-                  profile, from recruiter-ready layouts to animated ones like Night Route or
-                  Fledgling.
-                </span>
-              </li>
-              <li>
-                <b>Publish or copy the Markdown</b>
-                <span>
-                  Publish to your username/username repository in one click, or copy the README.md.
-                  Cards and stats are images that refresh from your GitHub data after you publish.
-                </span>
-              </li>
-            </ol>
-          </section>
-          <section className="_block_1ma6o_24" aria-labelledby="studio-faq">
-            <h2 id="studio-faq">Questions</h2>
-            <div className="_faqs_1ma6o_61">
-              <details className="mk-card">
-                <summary>Is this GitHub profile README generator free?</summary>
-                <p>
-                  Yes, for the free templates. Free templates can be previewed, copied and
-                  published at no cost. Pro templates need a ReadmeSkins Pro plan or a one-time
-                  README export, and every template can be previewed with your own profile first.
-                </p>
-              </details>
-              <details className="mk-card">
-                <summary>Do I have to write Markdown?</summary>
-                <p>
-                  No. The generator writes the README.md for you. You can edit any section before
-                  publishing, or copy the Markdown and change it by hand.
-                </p>
-              </details>
-              <details className="mk-card">
-                <summary>Can a GitHub profile README be animated?</summary>
-                <p>
-                  Yes, with animated SVG images. Templates tagged Animated use them, for example a
-                  3D contribution city or a ship flying across your contribution graph. GitHub does
-                  not run JavaScript in a README.
-                </p>
-              </details>
-              <details className="mk-card">
-                <summary>Where does my profile README go?</summary>
-                <p>
-                  In a public repository named exactly like your GitHub username. GitHub shows its
-                  README.md at the top of your profile. BetterReadme can create that repository
-                  for you when you publish.
-                </p>
-              </details>
-            </div>
-            <p className="_related_1ma6o_65">
-              More: <a href="/readme-builder">browse every template</a>,{" "}
-              <a href="#studio-how">see how it works</a>, and{" "}
-              <a href="/">read about the project</a>.
-            </p>
-          </section>
-          <footer className="_micrographicFooter" aria-hidden="true">
-            <MicrographicMark symbol="barcode" />
-            <span>INDEX / {templates.length} TEMPLATES · README.md</span>
-          </footer>
-        </div>
-      </div>
-    </main>
+      <footer className="or-foot">
+        <span>© 2026 BetterReadme</span>
+        <span className="or-foot-links">
+          <a href="/">Home</a>
+        </span>
+      </footer>
+    </div>
   );
 }

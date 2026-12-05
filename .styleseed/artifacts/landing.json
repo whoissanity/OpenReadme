@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "landing",
+  "target": { "kind": "route", "locator": "/" },
+  "selection": {
+    "grammar": "expressive-marketing",
+    "adapter": "product-ui",
+    "domain": "developer-tools",
+    "page": "landing",
+    "recipe": "expressive-brand",
+    "palette": "nocturne-violet",
+    "profile": "swiss",
+    "fallback": null
+  },
+  "decisions": {
+    "primaryDecision": "believe that a README can be a designed poster, then try the builder",
+    "primaryAction": "Open the builder and pick a template",
+    "signatureMove": "Swiss twelve-column poster on near-black paper: pale-lavender block fills, hairline rules, Unbounded caps, square corners, no shadows except a 4px offset on hover"
+  },
+  "implementation": {
+    "sourceRoots": ["src"],
+    "tokenFiles": ["src/site/openreadme.css", "src/builder.css"]
+  },
+  "validation": {
+    "scoreFloor": 80,
+    "requiredRenders": [
+      { "id": "landing-desktop", "state": "loaded", "viewport": { "width": 1440, "height": 900 } },
+      { "id": "landing-mobile", "state": "loaded", "viewport": { "width": 390, "height": 844 } }
+    ],
+    "temporal": { "required": false, "scenarios": [] },
+    "humanAcceptance": true
+  }
+}

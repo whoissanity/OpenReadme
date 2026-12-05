@@ -12,7 +12,8 @@
     "db:local": "wrangler d1 execute betterreadme --local --file=migrations/0001_init.sql",
     "db:remote": "wrangler d1 execute betterreadme --remote --file=migrations/0001_init.sql",
     "typecheck": "tsc --noEmit",
-    "test": "node tools/collections/collection-b.test.mjs && node tools/collections/collection-e.test.mjs && node tools/collections/test-all.mjs"
+    "test": "node tools/collections/collection-b.test.mjs && node tools/collections/collection-e.test.mjs && node tools/collections/test-all.mjs",
+    "test:svg": "node tools/svg-api/test.mjs"
   },
   "dependencies": {
     "dompurify": "^3.5.0",

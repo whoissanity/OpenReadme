@@ -240,13 +240,25 @@ export function allVariants() {
   return out;
 }
 
-/** Real filesystem path of the section-kit folder (platform-safe, browser-safe). */
+/**
+ * Real filesystem path of the section-kit folder, resolved on first call.
+ *
+ * Only the preview script reads this. Resolving lazily keeps `import.meta.url`
+ * out of module load: workerd leaves it empty, so an eager `new URL("./", …)`
+ * would throw before any renderer importing the theme tokens could start.
+ */
 const fileURLToPath = (url) => decodeURIComponent(url.pathname).replace(/^\/([A-Za-z]:)/, "$1");
-export const SECTION_KIT_ROOT = fileURLToPath(new URL("./", import.meta.url));
+export function sectionKitRoot() {
+  try {
+    return fileURLToPath(new URL("./", import.meta.url));
+  } catch {
+    return "";
+  }
+}
 
 /** Cache location for rendered SVG previews (used by the demo/preview script). */
 export function previewDir() {
-  return `${SECTION_KIT_ROOT}previews`;
+  return `${sectionKitRoot()}previews`;
 }
 
 // Keep a no-op default export so bundlers treat this as side-effect free.

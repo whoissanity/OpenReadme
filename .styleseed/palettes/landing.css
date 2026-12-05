@@ -1,0 +1,20 @@
+:root {
+  --ss-background: #0B0A0E; /* semantic.bg.base */
+  --ss-surface: #15121B; /* semantic.bg.subtle */
+  --ss-chrome: #1B1724; /* semantic.bg.muted */
+  --ss-foreground: #F4F1EA; /* semantic.fg.base */
+  --ss-muted-foreground: #A29AAD; /* semantic.fg.muted */
+  --ss-chrome-foreground: #F4F1EA; /* semantic.fg.base */
+  --ss-border: #2E2839; /* semantic.bd.base */
+  --ss-primary: #C9C1F4; /* semantic.bg.brand.base */
+  --ss-primary-foreground: #1D1A24; /* semantic.fg.inverse */
+  --ss-accent: #C9C1F4; /* semantic.bg.brand.base */
+  --ss-accent-foreground: #1D1A24; /* semantic.fg.inverse */
+  --ss-focus: #C9C1F4; /* semantic.bd.brand.base */
+  --ss-success: #65D6A2; /* semantic.bg.success.emphasis */
+  --ss-success-foreground: #1D1A24; /* semantic.fg.inverse */
+  --ss-warning: #F4BF55; /* semantic.bg.warning.emphasis */
+  --ss-warning-foreground: #1D1A24; /* semantic.fg.inverse */
+  --ss-danger: #FF8F7A; /* semantic.bg.danger.emphasis */
+  --ss-danger-foreground: #1D1A24; /* semantic.fg.inverse */
+}

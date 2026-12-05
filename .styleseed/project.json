@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "projectId": "betterreadme",
+  "defaults": {
+    "agent": "claude",
+    "domain": "developer-tools",
+    "adapter": "product-ui",
+    "recipe": "expressive-brand",
+    "palette": "nocturne-violet",
+    "profile": "swiss",
+    "fallback": null
+  },
+  "tokens": {
+    "source": "src/site/tokens.json",
+    "format": "dtcg",
+    "roles": {
+      "accent": "semantic.bg.brand.base",
+      "accentForeground": "semantic.fg.inverse"
+    }
+  },
+  "brand": {
+    "keyColor": "#c9c1f4",
+    "paletteCharacter": "balanced",
+    "paletteMode": "dark",
+    "paletteHarmony": "auto",
+    "surfaceTemperature": "neutral",
+    "fontFamilies": ["Unbounded", "Archivo", "Geist", "Geist Mono"],
+    "radius": "sharp",
+    "elevation": "flat",
+    "density": "comfortable",
+    "motion": { "seed": "snap", "intensity": "restrained" },
+    "imageryRole": "product-proof-first"
+  }
+}

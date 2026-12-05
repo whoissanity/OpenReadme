@@ -2,7 +2,7 @@
  * Card metrics from the live builder (captured at 1440×1000).
  *
  * Every card's thumbnail height is a per-template value; the card height is
- * that value plus a fixed metadata band (82px for GitSkins templates, 96px
+ * that value plus a fixed metadata band (82px for section-kit templates, 96px
  * for community ones, which also carry an author line and like button).
  */
 export const CARD_THUMBNAILS: Record<string, number> = {

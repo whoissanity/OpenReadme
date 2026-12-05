@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "builder",
+  "target": { "kind": "route", "locator": "/builder" },
+  "selection": {
+    "grammar": "operations-console",
+    "adapter": "product-ui",
+    "domain": "developer-tools",
+    "page": "dashboard",
+    "recipe": "expressive-brand",
+    "palette": "nocturne-violet",
+    "profile": "swiss",
+    "fallback": null
+  },
+  "decisions": {
+    "primaryDecision": "pick a template and see the rendered README before saving",
+    "primaryAction": "Personalise the README from a GitHub handle, then save or export",
+    "signatureMove": "The landing poster translated into a workspace: near-black paper, hairline panels, lavender fills for selection and primary action, square corners"
+  },
+  "implementation": {
+    "sourceRoots": ["src"],
+    "tokenFiles": ["src/builder.css", "src/site/openreadme.css"]
+  },
+  "validation": {
+    "scoreFloor": 80,
+    "requiredRenders": [
+      { "id": "builder-desktop", "state": "loaded", "viewport": { "width": 1440, "height": 900 } }
+    ],
+    "temporal": { "required": false, "scenarios": [] },
+    "humanAcceptance": true
+  }
+}

@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Recent work: devtools 2026-11-24, vitest 2026-11-25, unocss 2026-11-25">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Recent work: project-two 2026-01-04, project-three 2026-01-04, project-four 2026-01-04">
 <style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<rect x="0.5" y="0.5" width="999" height="489" fill="#090e18" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#373d43"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#8b949e">PROJECT LAUNCH SEQUENCE</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Recent launches, in order</text><line x1="36" y1="112" x2="964" y2="112" stroke="#373d43" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#8b949e">github.com/antfu</text>
+<rect x="0.5" y="0.5" width="999" height="489" fill="#090e18" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#373d43"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#8b949e">PROJECT LAUNCH SEQUENCE</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Recent launches, in order</text><line x1="36" y1="112" x2="964" y2="112" stroke="#373d43" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#8b949e">github.com/your-handle</text>
 <line x1="140" y1="320" x2="930" y2="320" stroke="#373d43" stroke-width="1" stroke-dasharray="3 6"/>
 <circle cx="930" cy="320" r="4" fill="#58a6ff" opacity="0.5"/>
 <circle cx="930" cy="320" r="9" fill="none" stroke="#373d43"/>
-<text x="100" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">01 / Nov 2026</text>
-<text x="100" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">devtools</text>
-<text x="100" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">Unleash Nuxt Developer Experience</text>
-<text x="100" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">TypeScript · 3.3K stars</text>
+<text x="100" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">01 / Jan 2026</text>
+<text x="100" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">project-two</text>
+<text x="100" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">A small tool that does one thing well.</text>
+<text x="100" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">TypeScript · 33 stars</text>
 <circle cx="210" cy="320" r="12" fill="#58a6ff" opacity="0.12"/>
 <circle cx="210" cy="320" r="7" fill="#58a6ff" opacity="0.9"/>
 <circle cx="210" cy="320" r="3" fill="#111824"/>
-<text x="400" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">02 / Nov 2026</text>
-<text x="400" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">vitest</text>
-<text x="400" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">Next generation testing framework powered by…</text>
-<text x="400" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">TypeScript · 17.4K stars</text>
+<text x="400" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">02 / Jan 2026</text>
+<text x="400" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">project-three</text>
+<text x="400" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">A small tool that does one thing well.</text>
+<text x="400" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">JavaScript · 24 stars</text>
 <circle cx="510" cy="320" r="12" fill="#58a6ff" opacity="0.12"/>
 <circle cx="510" cy="320" r="7" fill="#58a6ff" opacity="0.9"/>
 <circle cx="510" cy="320" r="3" fill="#111824"/>
-<text x="700" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">03 / Nov 2026</text>
-<text x="700" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">unocss</text>
-<text x="700" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">The instant on-demand atomic CSS engine.</text>
-<text x="700" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">TypeScript · 19K stars</text>
+<text x="700" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#8b949e">03 / Jan 2026</text>
+<text x="700" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e6edf3">project-four</text>
+<text x="700" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8b949e">A small tool that does one thing well.</text>
+<text x="700" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4" fill="#58a6ff">JavaScript · 15 stars</text>
 <circle cx="810" cy="320" r="12" fill="#58a6ff" opacity="0.12"/>
 <circle cx="810" cy="320" r="7" fill="#58a6ff" opacity="0.9"/>
 <circle cx="810" cy="320" r="3" fill="#111824"/>

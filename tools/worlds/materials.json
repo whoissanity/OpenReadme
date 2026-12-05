@@ -1,0 +1,1038 @@
+{
+  "generatedFrom": "tools/collections/collection-*.mjs",
+  "count": 72,
+  "rows": [
+    {
+      "id": "atlas-plate",
+      "label": "Atlas Plate",
+      "category": null,
+      "theme": "ocean",
+      "material": "Structure from the project-map reference: a topographic map hero, a legend",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-am.mjs",
+      "panels": [
+        "sheet",
+        "legend",
+        "marker",
+        "contours",
+        "survey"
+      ]
+    },
+    {
+      "id": "broadcast-set",
+      "label": "Broadcast Desk",
+      "category": "creative",
+      "theme": "retro",
+      "material": "Structure ported from the Retro TV reference: a CRT hero, a channel identity",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-r.mjs",
+      "panels": [
+        "set",
+        "schedule",
+        "channel",
+        "signal",
+        "transmission"
+      ]
+    },
+    {
+      "id": "build-log",
+      "label": "Build Log",
+      "category": null,
+      "theme": "ocean",
+      "material": "Structure from the oss-builder reference: a blueprint elevation hero, a spec",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ak.mjs",
+      "panels": [
+        "elevation",
+        "spec",
+        "part",
+        "materials",
+        "schedule"
+      ]
+    },
+    {
+      "id": "cap-tip",
+      "label": "Cap Tip",
+      "category": null,
+      "theme": "zen",
+      "material": "Structure from the signature-cap-tip reference: a small signature card, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-aq.mjs",
+      "panels": [
+        "signature",
+        "thanks",
+        "note",
+        "short-list",
+        "quiet"
+      ]
+    },
+    {
+      "id": "credit-roll",
+      "label": "End Credits",
+      "category": "creative",
+      "theme": "minimal",
+      "material": "Structure ported from the Title Sequence reference: a widescreen title card,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-t.mjs",
+      "panels": [
+        "title",
+        "billing",
+        "scene",
+        "credits",
+        "strip"
+      ]
+    },
+    {
+      "id": "data-broadsheet",
+      "label": "Data Folio",
+      "category": "technical",
+      "theme": "satan",
+      "material": "Structure ported from the Data Story reference: a masthead with a lead chart,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-o.mjs",
+      "panels": [
+        "masthead",
+        "profile",
+        "clipping",
+        "rhythm",
+        "ledger"
+      ]
+    },
+    {
+      "id": "deck-of-weeks",
+      "label": "Week Deck",
+      "category": "recruiter",
+      "theme": "zen",
+      "material": "Structure ported from the Year in Slides reference: a title-slide hero, an",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-w.mjs",
+      "panels": [
+        "deck",
+        "agenda",
+        "slide-card",
+        "chart-slide",
+        "sorter"
+      ]
+    },
+    {
+      "id": "deep-field",
+      "label": "Deep Field",
+      "category": null,
+      "theme": "midnight",
+      "material": "Structure from the repo-galaxy reference: a spiral-field hero, an observation",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-an.mjs",
+      "panels": [
+        "field",
+        "observe",
+        "nebula",
+        "magnitude",
+        "star-log"
+      ]
+    },
+    {
+      "id": "fetch-card",
+      "label": "Fetch Card",
+      "category": null,
+      "theme": "matrix",
+      "material": "Structure from the neofetch reference: a spec card with a baked portrait,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-av.mjs",
+      "panels": [
+        "fetch",
+        "system",
+        "package",
+        "disk",
+        "fetch-log"
+      ]
+    },
+    {
+      "id": "foil-pass",
+      "label": "Laminate Card",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "Built against the shared section kit (tools/section-kit). MIT.",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-j.mjs",
+      "panels": [
+        "pass",
+        "cardholder",
+        "ledger",
+        "season",
+        "card"
+      ]
+    },
+    {
+      "id": "grid-district",
+      "label": "Grid District",
+      "category": null,
+      "theme": "midnight",
+      "material": "Structure from the contribution-city reference: isometric district hero,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ae.mjs",
+      "panels": [
+        "district",
+        "plan",
+        "parcel",
+        "zoning",
+        "blocks"
+      ]
+    },
+    {
+      "id": "hatchling",
+      "label": "Fledgling",
+      "category": "creative",
+      "theme": "spring",
+      "material": "Structure ported from the Code Pet reference: a handheld device hero, a care",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-u.mjs",
+      "panels": [
+        "device",
+        "care",
+        "treat",
+        "appetite",
+        "growth"
+      ]
+    },
+    {
+      "id": "high-score",
+      "label": "Top Score",
+      "category": "creative",
+      "theme": "neon",
+      "material": "Structure ported from the Arcade Cabinet reference: a cabinet screen hero, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-v.mjs",
+      "panels": [
+        "cabinet",
+        "player",
+        "score-row",
+        "power",
+        "level"
+      ]
+    },
+    {
+      "id": "issue-one",
+      "label": "Issue One",
+      "category": null,
+      "theme": "satan",
+      "material": "Structure from the magazine reference: a magazine cover hero, a masthead",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ah.mjs",
+      "panels": [
+        "cover",
+        "masthead",
+        "article",
+        "contents",
+        "issues"
+      ]
+    },
+    {
+      "id": "loop-station",
+      "label": "Loop Station",
+      "category": null,
+      "theme": "neon",
+      "material": "Structure from the playable-signal reference: a sequencer hero, a session",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-al.mjs",
+      "panels": [
+        "sequencer",
+        "session",
+        "sample",
+        "mixer",
+        "step-log"
+      ]
+    },
+    {
+      "id": "market-tape",
+      "label": "Ticker Ledger",
+      "category": "technical",
+      "theme": "matrix",
+      "material": "Structure ported from the Stock Ticker reference: a chart hero, a holdings",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-s.mjs",
+      "panels": [
+        "chart",
+        "holdings",
+        "listing",
+        "sectors",
+        "tape-log"
+      ]
+    },
+    {
+      "id": "marquee-profile",
+      "label": "Marquee Profile",
+      "category": null,
+      "theme": "dracula",
+      "material": "Structure from the wow-profile reference: oversized display type, a band,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-au.mjs",
+      "panels": [
+        "display",
+        "band",
+        "tile",
+        "type-list",
+        "grid"
+      ]
+    },
+    {
+      "id": "neon-blocks",
+      "label": "Neon Blocks",
+      "category": "creative",
+      "theme": "midnight",
+      "material": "Structure ported from the Neon Skyline reference: a night-city hero, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-p.mjs",
+      "panels": [
+        "skyline",
+        "street",
+        "shopfront",
+        "signs",
+        "windows"
+      ]
+    },
+    {
+      "id": "night-line",
+      "label": "Night Route",
+      "category": "technical",
+      "theme": "forest",
+      "material": "Structure ported from the Commit Metro reference: a service map hero, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-k.mjs",
+      "panels": [
+        "map",
+        "board",
+        "station",
+        "frequency",
+        "ridership"
+      ]
+    },
+    {
+      "id": "northern-band",
+      "label": "Northern Band",
+      "category": null,
+      "theme": "aurora",
+      "material": "Structure from the aurora-signal reference: sky hero, field-note strip, four",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ab.mjs",
+      "panels": [
+        "sky",
+        "field",
+        "star",
+        "bands",
+        "night-log"
+      ]
+    },
+    {
+      "id": "openings",
+      "label": "First Move",
+      "category": "technical",
+      "theme": "winter",
+      "material": "Structure ported from the Chess Replay reference: a board hero, a score-sheet",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-x.mjs",
+      "panels": [
+        "board",
+        "sheet",
+        "piece",
+        "tree",
+        "endgame"
+      ]
+    },
+    {
+      "id": "orbit-chart",
+      "label": "Orbit Sheet",
+      "category": "technical",
+      "theme": "aurora",
+      "material": "Structure ported from the Solar System reference: an orbital hero, an",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-q.mjs",
+      "panels": [
+        "orbits",
+        "log",
+        "plaque",
+        "spectrum",
+        "starfield"
+      ]
+    },
+    {
+      "id": "parlour",
+      "label": "Parlour",
+      "category": null,
+      "theme": "autumn",
+      "material": "Structure from the game-night reference: a board-table hero, a score pad,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ag.mjs",
+      "panels": [
+        "table",
+        "pad",
+        "card",
+        "hand",
+        "board-log"
+      ]
+    },
+    {
+      "id": "pixel-room",
+      "label": "Pixel Den",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "Built against the shared section kit (tools/section-kit). MIT.",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-h.mjs",
+      "panels": [
+        "room",
+        "about",
+        "stats",
+        "projects",
+        "card",
+        "log"
+      ]
+    },
+    {
+      "id": "proof-sheet",
+      "label": "Proof Sheet",
+      "category": null,
+      "theme": "winter",
+      "material": "Structure from the open-source-proof reference: a verified document hero,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-aj.mjs",
+      "panels": [
+        "document",
+        "verify",
+        "proof",
+        "audit",
+        "stamp"
+      ]
+    },
+    {
+      "id": "quest-sheet",
+      "label": "Quest Ledger",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "Structure ported from the Character Sheet reference: one tall sheet, a quest",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-l.mjs",
+      "panels": [
+        "sheet",
+        "quests",
+        "item",
+        "inventory",
+        "log"
+      ]
+    },
+    {
+      "id": "race-board",
+      "label": "Race Board",
+      "category": null,
+      "theme": "summer",
+      "material": "Structure from the bar-chart-race reference: race hero, timing strip, four",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ac.mjs",
+      "panels": [
+        "race",
+        "timing",
+        "entrant",
+        "board",
+        "laps"
+      ]
+    },
+    {
+      "id": "reef-tank",
+      "label": "Tide Pool",
+      "category": "creative",
+      "theme": "ocean",
+      "material": "Structure ported from the Aquarium reference: tank hero, about plaque, four",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-m.mjs",
+      "panels": [
+        "tank",
+        "plaque",
+        "specimen",
+        "chemistry",
+        "gravel"
+      ]
+    },
+    {
+      "id": "relay",
+      "label": "Relay",
+      "category": null,
+      "theme": "matrix",
+      "material": "Structure from the signal-run reference: a baton-pass hero, a split strip,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ap.mjs",
+      "panels": [
+        "relay",
+        "splits",
+        "leg",
+        "splits-panel",
+        "lap-log"
+      ]
+    },
+    {
+      "id": "serpentine",
+      "label": "Serpentine",
+      "category": null,
+      "theme": "matrix",
+      "material": "Structure from the snake-trail reference: a grid hero with a real trail,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ar.mjs",
+      "panels": [
+        "trail",
+        "score",
+        "snack",
+        "growth",
+        "trail-log"
+      ]
+    },
+    {
+      "id": "set-page",
+      "label": "Set Page",
+      "category": null,
+      "theme": "zen",
+      "material": "Structure from the designed-page reference: a designed personal page hero,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-af.mjs",
+      "panels": [
+        "page",
+        "now",
+        "work",
+        "index",
+        "dated"
+      ]
+    },
+    {
+      "id": "shell-session",
+      "label": "Shell Session",
+      "category": null,
+      "theme": "matrix",
+      "material": "Structure from the terminal reference: a shell transcript hero, an output",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-at.mjs",
+      "panels": [
+        "transcript",
+        "output",
+        "process",
+        "disk",
+        "calendar"
+      ]
+    },
+    {
+      "id": "signal-portrait",
+      "label": "Signal Study",
+      "category": "creative",
+      "theme": "github-dark",
+      "material": "Built against the shared section kit (tools/section-kit). MIT.",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-i.mjs",
+      "panels": [
+        "identity",
+        "focus",
+        "spectrum",
+        "constellation",
+        "launch",
+        "signal",
+        "energy",
+        "channel"
+      ]
+    },
+    {
+      "id": "silver-frame",
+      "label": "Silver Frame",
+      "category": null,
+      "theme": "minimal",
+      "material": "Structure from the cinematic reference: a widescreen editorial hero, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ad.mjs",
+      "panels": [
+        "frame",
+        "credits",
+        "still",
+        "print",
+        "shoot"
+      ]
+    },
+    {
+      "id": "spotlight",
+      "label": "Spotlight",
+      "category": null,
+      "theme": "satan",
+      "material": "Structure from the showcase reference: a lit-stage hero, a playbill strip,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ao.mjs",
+      "panels": [
+        "stage",
+        "playbill",
+        "programme",
+        "cast",
+        "stage-log"
+      ]
+    },
+    {
+      "id": "star-run",
+      "label": "Star Run",
+      "category": null,
+      "theme": "neon",
+      "material": "Structure from the space-shooter reference: a formation hero, a pilot strip,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-as.mjs",
+      "panels": [
+        "formation",
+        "pilot",
+        "ship",
+        "weapons",
+        "formation-log"
+      ]
+    },
+    {
+      "id": "tape-deck",
+      "label": "Cassette Shelf",
+      "category": "creative",
+      "theme": "summer",
+      "material": "Structure ported from the Mixtape reference: cassette hero, liner strip, a",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-n.mjs",
+      "panels": [
+        "tape",
+        "liner",
+        "track",
+        "tracklist",
+        "counter"
+      ]
+    },
+    {
+      "id": "the-commons",
+      "label": "The Commons",
+      "category": null,
+      "theme": "forest",
+      "material": "Structure from the open-source reference: a library-shelf hero, a borrower",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-ai.mjs",
+      "panels": [
+        "shelves",
+        "borrower",
+        "book",
+        "index",
+        "ledger"
+      ]
+    },
+    {
+      "id": "trail-runner",
+      "label": "Trail Runner",
+      "category": null,
+      "theme": "neon",
+      "material": "Structure from the arcade-trail reference: trail hero, HUD strip, four",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-aa.mjs",
+      "panels": [
+        "trail",
+        "hud",
+        "checkpoint",
+        "lanes",
+        "run-log"
+      ]
+    },
+    {
+      "id": "type-in-motion",
+      "label": "Type in Motion",
+      "category": null,
+      "theme": "dracula",
+      "material": "Structure from the animated-frontend reference: poster hero, colophon strip,",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-z.mjs",
+      "panels": [
+        "poster",
+        "colophon",
+        "plate",
+        "scale",
+        "press"
+      ]
+    },
+    {
+      "id": "weather-window",
+      "label": "Forecast Window",
+      "category": "creative",
+      "theme": "pastel",
+      "material": "Structure ported from the Living Scene reference: a window hero, a windowsill",
+      "shape": "multi-panel",
+      "source": "tools/collections/collection-y.mjs",
+      "panels": [
+        "window",
+        "sill",
+        "packet",
+        "bed",
+        "plot"
+      ]
+    },
+    {
+      "id": "arcana",
+      "label": "Arcana",
+      "category": null,
+      "theme": "zen",
+      "material": "a hand-printed tarot card + suit-by-suit reading",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-e.mjs",
+      "panels": [
+        "arcana"
+      ]
+    },
+    {
+      "id": "branching",
+      "label": "Branching",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection D — Systems & Code (templates 16-20).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-d.mjs",
+      "panels": [
+        "branching"
+      ]
+    },
+    {
+      "id": "campaign",
+      "label": "Campaign",
+      "category": null,
+      "theme": "neon",
+      "material": "hex-tile board game map + quest log",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-f.mjs",
+      "panels": [
+        "campaign"
+      ]
+    },
+    {
+      "id": "card-catalog",
+      "label": "Card Catalog",
+      "category": null,
+      "theme": "zen",
+      "material": "library index cards with checkout dates",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-e.mjs",
+      "panels": [
+        "card-catalog"
+      ]
+    },
+    {
+      "id": "chart-room",
+      "label": "Chart Room",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection C — Places & Journeys (templates 11-15).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-c.mjs",
+      "panels": [
+        "chart-room"
+      ]
+    },
+    {
+      "id": "departures",
+      "label": "Departures",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection C — Places & Journeys (templates 11-15).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-c.mjs",
+      "panels": [
+        "departures"
+      ]
+    },
+    {
+      "id": "draft-table",
+      "label": "Draft Table",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection A — Paper & Documents (templates 1-5).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-a.mjs",
+      "panels": [
+        "draft-table"
+      ]
+    },
+    {
+      "id": "expedition-log",
+      "label": "Expedition Log",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection C — Places & Journeys (templates 11-15).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-c.mjs",
+      "panels": [
+        "expedition-log"
+      ]
+    },
+    {
+      "id": "lab-report",
+      "label": "Lab Report",
+      "category": null,
+      "theme": "zen",
+      "material": "research paper: figure plates + methods table",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-b.mjs",
+      "panels": [
+        "lab-report"
+      ]
+    },
+    {
+      "id": "neofetch",
+      "label": "Neofetch",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection G — Reanimated Pro concepts (ported from gitskins Pro references).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-g.mjs",
+      "panels": [
+        "neofetch"
+      ]
+    },
+    {
+      "id": "open-ledger",
+      "label": "Open Ledger",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection A — Paper & Documents (templates 1-5).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-a.mjs",
+      "panels": [
+        "open-ledger"
+      ]
+    },
+    {
+      "id": "passport",
+      "label": "Passport",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection C — Places & Journeys (templates 11-15).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-c.mjs",
+      "panels": [
+        "passport"
+      ]
+    },
+    {
+      "id": "patent-drawing",
+      "label": "Patent Drawing",
+      "category": null,
+      "theme": "zen",
+      "material": "patent filing: numbered figures + claims list",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-b.mjs",
+      "panels": [
+        "patent-drawing"
+      ]
+    },
+    {
+      "id": "postmortem",
+      "label": "Postmortem",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection D — Systems & Code (templates 16-20).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-d.mjs",
+      "panels": [
+        "postmortem"
+      ]
+    },
+    {
+      "id": "pull-request",
+      "label": "Pull Request",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection D — Systems & Code (templates 16-20).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-d.mjs",
+      "panels": [
+        "pull-request"
+      ]
+    },
+    {
+      "id": "radiograph",
+      "label": "Radiograph",
+      "category": null,
+      "theme": "zen",
+      "material": "x-ray: glowing scan of the stack, annotated",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-b.mjs",
+      "panels": [
+        "radiograph"
+      ]
+    },
+    {
+      "id": "runbook",
+      "label": "Runbook",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection D — Systems & Code (templates 16-20).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-d.mjs",
+      "panels": [
+        "runbook"
+      ]
+    },
+    {
+      "id": "schema",
+      "label": "Schema",
+      "category": null,
+      "theme": "github-dark",
+      "material": "Collection D — Systems & Code (templates 16-20).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-d.mjs",
+      "panels": [
+        "schema"
+      ]
+    },
+    {
+      "id": "scoreboard",
+      "label": "Scoreboard",
+      "category": null,
+      "theme": "neon",
+      "material": "LED dot-matrix scoreboard, animated readout",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-f.mjs",
+      "panels": [
+        "scoreboard"
+      ]
+    },
+    {
+      "id": "seed-catalog",
+      "label": "Seed Catalog",
+      "category": null,
+      "theme": "zen",
+      "material": "vintage seed packets + growing-zone map",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-e.mjs",
+      "panels": [
+        "seed-catalog"
+      ]
+    },
+    {
+      "id": "seismograph",
+      "label": "Seismograph",
+      "category": null,
+      "theme": "zen",
+      "material": "drum recorder: animated seismogram of commit bursts",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-b.mjs",
+      "panels": [
+        "seismograph"
+      ]
+    },
+    {
+      "id": "spec-sheet",
+      "label": "Spec Sheet",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection A — Paper & Documents (templates 1-5).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-a.mjs",
+      "panels": [
+        "spec-sheet"
+      ]
+    },
+    {
+      "id": "specimen-sheet",
+      "label": "Specimen Sheet",
+      "category": null,
+      "theme": "zen",
+      "material": "type specimen — a giant glyph over a baseline grid",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-e.mjs",
+      "panels": [
+        "specimen-sheet"
+      ]
+    },
+    {
+      "id": "spectrogram",
+      "label": "Spectrogram",
+      "category": null,
+      "theme": "zen",
+      "material": "audio: animated frequency bands per language",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-b.mjs",
+      "panels": [
+        "spectrogram"
+      ]
+    },
+    {
+      "id": "speedrun",
+      "label": "Speedrun",
+      "category": null,
+      "theme": "neon",
+      "material": "timer HUD: split timer + personal-best table",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-f.mjs",
+      "panels": [
+        "speedrun"
+      ]
+    },
+    {
+      "id": "sprint-board",
+      "label": "Sprint Board",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection A — Paper & Documents (templates 1-5).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-a.mjs",
+      "panels": [
+        "sprint-board"
+      ]
+    },
+    {
+      "id": "tasting-menu",
+      "label": "Tasting Menu",
+      "category": null,
+      "theme": "neon",
+      "material": "restaurant menu card + courses",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-f.mjs",
+      "panels": [
+        "tasting-menu"
+      ]
+    },
+    {
+      "id": "thermal",
+      "label": "Thermal",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection A — Paper & Documents (templates 1-5).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-a.mjs",
+      "panels": [
+        "thermal"
+      ]
+    },
+    {
+      "id": "trail",
+      "label": "Trail",
+      "category": null,
+      "theme": "midnight",
+      "material": "Collection C — Places & Journeys (templates 11-15).",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-c.mjs",
+      "panels": [
+        "trail"
+      ]
+    },
+    {
+      "id": "viewport",
+      "label": "Viewport",
+      "category": null,
+      "theme": "neon",
+      "material": "3D wireframe + axis gizmo",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-f.mjs",
+      "panels": [
+        "viewport"
+      ]
+    },
+    {
+      "id": "wall-label",
+      "label": "Wall Label",
+      "category": null,
+      "theme": "zen",
+      "material": "museum wall labels beside framed works",
+      "shape": "single-canvas",
+      "source": "tools/collections/collection-e.mjs",
+      "panels": [
+        "wall-label"
+      ]
+    }
+  ]
+}

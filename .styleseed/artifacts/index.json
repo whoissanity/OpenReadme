@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "artifacts": [
+    { "id": "landing", "config": "landing.json" },
+    { "id": "builder", "config": "builder.json" }
+  ]
+}

@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
-import { themeInfo, type ReadmeTemplate, type SampleProfile } from "../data/readmeBuilder";
+import { formatCompact, themeInfo, type ReadmeTemplate, type SampleProfile } from "../data/readmeBuilder";
 import type { SavedConfig } from "../lib/configs";
-import { renderReadme } from "../lib/markdown";
-import { MicrographicMark } from "./Micrographics";
+import { personaliseReadme, renderReadme } from "../lib/markdown";
+import { withAbsoluteUrls, withRenderedSections, withSvgApiUrls } from "../lib/renderSections";
 
 type Props = {
   template: ReadmeTemplate;
@@ -19,25 +19,6 @@ type Props = {
   onOpenConfig: (config: SavedConfig) => void;
 };
 
-const ARROW = (
-  <svg
-    aria-hidden="true"
-    focusable="false"
-    width="1em"
-    height="1em"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth={2.1}
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    style={{ display: "inline-block", verticalAlign: "middle", flexShrink: 0 }}
-  >
-    <path d="M3 12h17" />
-    <path d="m14 6 6 6-6 6" />
-  </svg>
-);
-
 const REPO_MARK = (
   <svg viewBox="0 0 24 24" fill="currentColor">
     <path d="M12 .7a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1 1.5-1 1.5-1 .4-.8 1-1 1-1-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3.1 1.1a10.7 10.7 0 0 1 5.6 0C15.3 5 16.2 5.3 16.2 5.3c.6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A12 12 0 0 0 12 .7Z" />
@@ -50,6 +31,7 @@ export default function PreviewPanel({
   related,
   profile,
   username,
+  sections,
   saved,
   onToggleSave,
   onSelect,
@@ -57,29 +39,54 @@ export default function PreviewPanel({
   onOpenConfig,
 }: Props) {
   const [tab, setTab] = useState<"preview" | "code">("preview");
-  const html = useMemo(() => renderReadme(template.markdown), [template.markdown]);
+  const [copied, setCopied] = useState<"idle" | "copied" | "failed">("idle");
+
+  // The template's own copy, swapped to the typed-in profile. Without a live
+  // profile this is the sample, and the swap is a no-op.
+  const markdown = useMemo(
+    () =>
+      personaliseReadme(template.markdown, {
+        ...profile,
+        username,
+        streak: (profile as { streak?: number }).streak ?? 0,
+        bestStreak: (profile as { bestStreak?: number }).bestStreak ?? 0,
+      }),
+    [template.markdown, profile, username],
+  );
+  const html = useMemo(
+    () => renderReadme(sections ? withRenderedSections(markdown, template.id, sections) : markdown),
+    [markdown, sections, template.id],
+  );
   const theme = themeInfo(template.theme);
+
+  const copyMarkdown = async () => {
+    const origin = window.location.origin;
+    const snippet = withAbsoluteUrls(
+      withSvgApiUrls(markdown, template.id, { origin, username, theme: template.theme }),
+      origin,
+    );
+    try {
+      await navigator.clipboard.writeText(snippet);
+      setCopied("copied");
+    } catch {
+      setCopied("failed");
+    }
+    setTimeout(() => setCopied("idle"), 2500);
+  };
 
   return (
     <section className="_previewPanel_81oiv_109" aria-labelledby="live-preview-title">
       <div className="_previewHeading_81oiv_112">
         <div>
-          <p className="_panelEyebrow_81oiv_17">
-            <span className="_liveDot_81oiv_171" /> Selected README
-          </p>
           <h2 id="live-preview-title">
             {template.label}
-            <span className="_sectionIndexMicro" aria-hidden="true">
-              <MicrographicMark symbol="registration" />
-              <span>01 / CANVAS</span>
-            </span>
             <button
               type="button"
-              className="_saveInline_81oiv_305 "
+              className="_saveInline_81oiv_305"
               aria-pressed={saved}
               onClick={onToggleSave}
             >
-              Save
+              {saved ? "Saved" : "Save"}
             </button>
           </h2>
           <p>{template.description}</p>
@@ -87,79 +94,129 @@ export default function PreviewPanel({
             <a href={`/templates/${template.id}`}>Template details</a>
           </p>
         </div>
-        <span className="_previewMeta_81oiv_117">{template.pricing === "paid" ? "Pro" : "Free"} · Sample profile</span>
+        <span className="_previewMeta_81oiv_117">{template.pricing === "paid" ? "Pro" : "Free"} · {template.theme}</span>
       </div>
 
       <div className="_actionBar_81oiv_176">
         <span className="_readyState_81oiv_177">
           Sample preview · personalize with your GitHub username
         </span>
-        <button className="_primaryAction_81oiv_25" type="button">
-          Use this template {ARROW}
+        <button className="_primaryAction_81oiv_25" type="button" onClick={copyMarkdown}>
+          {copied === "copied" ? "Copied" : copied === "failed" ? "Copy failed" : "Use this template"}
         </button>
       </div>
 
       <div className="_captionFrameWrap">
-        <div className="_captionCornerTag" aria-hidden="true">
-          <span>THEME / {template.theme}</span>
-          <MicrographicMark symbol="bracket" />
-        </div>
         <div className="_previewFrame_81oiv_172">
           <div
-            className={`_profilePreview_1e818_1573${
-              theme.surface === "dark" ? " _profilePreviewDark_1e818_1672" : ""
+            className={`_profilePreview_1e818_1573 rb-gh-shell${
+              theme.surface === "dark" ? " _profilePreviewDark_1e818_1672 rb-gh-dark" : ""
             }`}
           >
-            <div className="_profilePreviewBar_1e818_1596">
-              <span className="_profilePreviewDots_1e818_1597" aria-hidden="true">
-                <i />
-                <i />
-                <i />
-              </span>
-              <span className="_profilePreviewRepoMark_1e818_1602" aria-hidden="true">
-                {REPO_MARK}
-              </span>
-              <img
-                className="_profilePreviewAvatarMini_1e818_1604"
-                alt=""
-                width={24}
-                height={24}
-                src={profile.avatarUrl}
-              />
-              <span className="_profilePreviewPath_1e818_1605">
-                {username} <b>/</b> README.md
-              </span>
-              <span className="_profilePreviewTabs_1e818_1608">
-                <button
-                  type="button"
-                  className={tab === "preview" ? "_profilePreviewTabActive_1e818_1611" : undefined}
-                  aria-pressed={tab === "preview"}
-                  onClick={() => setTab("preview")}
-                >
-                  Preview
-                </button>
-                <button
-                  type="button"
-                  aria-pressed={tab === "code"}
-                  onClick={() => setTab("code")}
-                >
-                  Code
-                </button>
-                <span aria-hidden="true">•••</span>
-              </span>
+            <div className="rb-gh-topbar">
+              <div className="rb-gh-brand">
+                <span className="rb-gh-octo" aria-hidden="true">
+                  {REPO_MARK}
+                </span>
+                <span className="rb-gh-user">{username}</span>
+              </div>
+              <div className="rb-gh-nav" aria-hidden="true">
+                <span className="rb-gh-nav-active">Overview</span>
+                <span>
+                  Repositories <small>{formatCompact(profile.totalRepos)}</small>
+                </span>
+                <span>Projects</span>
+                <span>Stars</span>
+              </div>
             </div>
-            <div className="_readmeDocumentViewport_1e818_1590">
-              {tab === "preview" ? (
-                <article
-                  className="_readmeDocument_1e818_1590"
-                  aria-label={`${username} README preview`}
-                  dangerouslySetInnerHTML={{ __html: html }}
-                />
-              ) : (
-                <pre className="_readmeDocumentCode_1e818_1666" aria-label={`${username} README.md source`}>
-                  <code>{template.markdown}</code>
-                </pre>
-              )}
+
+            <div className="_readmeDocumentViewport_1e818_1590 rb-gh-viewport">
+              <div className="rb-gh-layout">
+                <aside className="rb-gh-sidebar" aria-label="GitHub profile summary">
+                  <img
+                    className="rb-gh-avatar"
+                    alt=""
+                    width={96}
+                    height={96}
+                    src={profile.avatarUrl}
+                  />
+                  <div className="rb-gh-names">
+                    <strong>{profile.name}</strong>
+                    <span>{username}</span>
+                  </div>
+                  <span className="rb-gh-follow" aria-hidden="true">
+                    Follow
+                  </span>
+                  {profile.bio ? <p className="rb-gh-bio">{profile.bio}</p> : null}
+                  <p className="rb-gh-meta">
+                    <b>{formatCompact(profile.followers)}</b> followers ·{" "}
+                    <b>{formatCompact(profile.following)}</b> following
+                  </p>
+                  {profile.company ? <p className="rb-gh-detail">{profile.company}</p> : null}
+                  {profile.location ? <p className="rb-gh-detail">{profile.location}</p> : null}
+                </aside>
+
+                <div className="rb-gh-main">
+                  <div className="rb-gh-readme-box">
+                    <div className="rb-gh-readme-head">
+                      <span className="rb-gh-readme-path">
+                        {username} <b>/</b> README.md
+                      </span>
+                      <span className="rb-gh-readme-tabs">
+                        <button
+                          type="button"
+                          className={tab === "preview" ? "is-active" : undefined}
+                          aria-pressed={tab === "preview"}
+                          onClick={() => setTab("preview")}
+                        >
+                          Preview
+                        </button>
+                        <button
+                          type="button"
+                          className={tab === "code" ? "is-active" : undefined}
+                          aria-pressed={tab === "code"}
+                          onClick={() => setTab("code")}
+                        >
+                          Code
+                        </button>
+                      </span>
+                    </div>
+                    {tab === "preview" ? (
+                      <article
+                        className="_readmeDocument_1e818_1590 rb-gh-readme-body"
+                        aria-label={`${username} README preview`}
+                        dangerouslySetInnerHTML={{ __html: html }}
+                      />
+                    ) : (
+                      <pre
+                        className="_readmeDocumentCode_1e818_1666 rb-gh-readme-code"
+                        aria-label={`${username} README.md source`}
+                      >
+                        <code>{markdown}</code>
+                      </pre>
+                    )}
+                  </div>
+
+                  {profile.pinnedRepos?.length ? (
+                    <section className="rb-gh-pinned" aria-label="Pinned repositories">
+                      <h4>Pinned</h4>
+                      <div className="rb-gh-pinned-grid">
+                        {profile.pinnedRepos.slice(0, 4).map((repo) => (
+                          <div key={repo.name} className="rb-gh-repo-card">
+                            <strong>{repo.name}</strong>
+                            {repo.description ? <p>{repo.description}</p> : null}
+                            <div className="rb-gh-repo-meta">
+                              {repo.language ? <span>{repo.language}</span> : null}
+                              <span>★ {formatCompact(repo.stars)}</span>
+                              <span>⑂ {formatCompact(repo.forks)}</span>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  ) : null}
+                </div>
+              </div>
             </div>
           </div>
         </div>

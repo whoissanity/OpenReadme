@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Anthony Fu at a glance: 242 repositories, 62,958 stars, 4,032 contributions, 40,817 followers">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Your Name at a glance: 12 repositories, 184 stars, 412 contributions, 24 followers">
 <style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<rect x="0.5" y="0.5" width="999" height="489" fill="#f0f4fa" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#c7c9cc"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#656d76">PROFILE SIGNAL</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#1f2328">The profile, in numbers</text><line x1="36" y1="112" x2="964" y2="112" stroke="#c7c9cc" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#656d76">github.com/antfu</text>
+<rect x="0.5" y="0.5" width="999" height="489" fill="#f0f4fa" rx="14"/><rect x="0.5" y="0.5" width="999" height="489" fill="none" rx="14" stroke="#c7c9cc"/><text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#656d76">PROFILE SIGNAL</text><text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#1f2328">The profile, in numbers</text><line x1="36" y1="112" x2="964" y2="112" stroke="#c7c9cc" stroke-width="1" stroke-dasharray="2 7"/><text x="964" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.6" text-anchor="end" opacity="0.7" fill="#656d76">github.com/your-handle</text>
 <line x1="44" y1="320" x2="956" y2="320" stroke="#c7c9cc" stroke-width="1" stroke-dasharray="6 8"/>
-<text x="44" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">242</text>
+<text x="44" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">12</text>
 <text x="44" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#656d76">REPOSITORIES</text>
 <circle cx="66" cy="320" r="8" fill="#aecef3"/>
 <circle cx="66" cy="320" r="3" fill="#4f95e6"/>
-<text x="278" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">62,958</text>
+<text x="278" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">184</text>
 <text x="278" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#656d76">STARS</text>
 <circle cx="300" cy="320" r="8" fill="#aecef3"/>
 <circle cx="300" cy="320" r="3" fill="#4f95e6"/>
-<text x="512" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">4,032</text>
+<text x="512" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">412</text>
 <text x="512" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#656d76">CONTRIBUTIONS</text>
 <circle cx="534" cy="320" r="8" fill="#aecef3"/>
 <circle cx="534" cy="320" r="3" fill="#4f95e6"/>
-<text x="746" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">40,817</text>
+<text x="746" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#1f2328">24</text>
 <text x="746" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2" fill="#656d76">FOLLOWERS</text>
 <circle cx="768" cy="320" r="8" fill="#aecef3"/>
 <circle cx="768" cy="320" r="3" fill="#4f95e6"/>

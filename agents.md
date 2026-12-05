@@ -58,3 +58,20 @@ Installed skills include:
 - `frontend-design` — Anthropic skill for distinctive, intentional visual design (React/HTML/CSS)
 - `canvas-design` — Anthropic skill for visual art in .png/.pdf (bundled canvas-fonts)
 - `caveman` — terse-response skill (talks like caveman; stays on until "stop caveman")
+- `styleseed` — design-method engine (github.com/bitjaru/styleseed); owns the project design lock in §5
+
+## 5. Design lock: the landing page is the visual canon
+
+Every page and component reuses one system. Never introduce a second look.
+
+- Lock: `STYLESEED.md` (human-readable) plus `.styleseed/project.json` (machine config).
+- Colour canon: `src/site/tokens.json`, a DTCG mirror of `src/site/openreadme.css` —
+  paper `#0b0a0e`, panel `#15121b`, ink `#f4f1ea`, muted `#a29aad`, frame `#2e2839`,
+  lavender `#c9c1f4` carrying `#1d1a24` text. One accent; status colours only for real status.
+- Before styling a screen, read the artifact bundle: `.styleseed/bundles/landing.md` for
+  marketing pages, `.styleseed/bundles/builder.md` for product screens.
+- House rules: square corners, hairline borders, flat surfaces (offset shadow only on hover),
+  Unbounded caps for display, Archivo/Geist for text, 150ms transitions, no gradients or glow.
+- Re-compile after a design change (`--check` reports drift):
+  `node .agents/skills/styleseed/workflows/ss-resolve/scripts/resolve-context.mjs --project-root . --all --agent claude`
+  (needs Node from `C:\Program Files\nodejs`).

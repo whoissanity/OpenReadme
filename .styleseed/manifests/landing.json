@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "artifactId": "landing",
+  "engineVersion": "5.0.0",
+  "engineRevision": "sha256:53e2d5e0ffd3859d98c79a3fee36c1bd8ba292900514bed8d03f2c8886550c38",
+  "distributionIntegrity": "verified",
+  "selection": {
+    "agent": "claude",
+    "grammar": "expressive-marketing",
+    "grammarSource": "built-in:expressive-marketing",
+    "referenceContract": null,
+    "fallback": null,
+    "adapter": "product-ui",
+    "domain": "developer-tools",
+    "page": "landing",
+    "recipe": "expressive-brand",
+    "recipeSelection": "expressive-brand",
+    "palette": "nocturne-violet",
+    "paletteSelection": "nocturne-violet",
+    "paletteGeneration": null,
+    "tokenCanon": {
+      "source": "src/site/tokens.json",
+      "format": "dtcg",
+      "sha256": "sha256:1b157798592b2fa45daf18cb216e71d76b16d5951c0f627c96f8069d3f25b7e8",
+      "mode": "dark",
+      "modeName": null
+    },
+    "profile": "swiss"
+  },
+  "inputs": [
+    {
+      "id": "project",
+      "path": ".styleseed/project.json",
+      "sha256": "sha256:f1b96ffa6dff33f27c0ab7ee9c7907ffdbc679640813a4d2b26d0b8ebf14c526",
+      "bytes": 889
+    },
+    {
+      "id": "artifact",
+      "path": ".styleseed/artifacts/landing.json",
+      "sha256": "sha256:a23c83abc34661d7ee763cd6edc543ab7224a8665ac88670dcd4a559d36b2944",
+      "bytes": 1194
+    },
+    {
+      "id": "tokens",
+      "path": "src/site/tokens.json",
+      "sha256": "sha256:1b157798592b2fa45daf18cb216e71d76b16d5951c0f627c96f8069d3f25b7e8",
+      "bytes": 2757
+    }
+  ],
+  "sources": [
+    {
+      "id": "agent-execution",
+      "path": "catalog:agents",
+      "sha256": "sha256:f36ebc365ab241074a648f5288aea5964ff4789b88375f3afbf0a0f564961152",
+      "bytes": 332
+    },
+    {
+      "id": "core",
+      "path": "catalog:core",
+      "sha256": "sha256:c266458625238fc647b40eb15a80476ee116d3b8e4fbd9bee71db917f2c7a33d",
+      "bytes": 8400
+    },
+    {
+      "id": "grammar",
+      "path": "built-in:expressive-marketing",
+      "sha256": "sha256:c4fbfe1dbecf6d6b5b0300dc4e4573452177464cac0d43640436acba59deae55",
+      "bytes": 967
+    },
+    {
+      "id": "adapter",
+      "path": "catalog:adapters/product-ui",
+      "sha256": "sha256:7b5b5c34b0b235dca329e6384ccb94c66ee65a348bbe7142277ae7bbda3c13b0",
+      "bytes": 714
+    },
+    {
+      "id": "domain",
+      "path": "catalog:domains/developer-tools",
+      "sha256": "sha256:f7c340fa7be0cf2bf67aeb5a4fdf80eca1128a27fd5ad244eb3cecad722f45eb",
+      "bytes": 1173
+    },
+    {
+      "id": "page",
+      "path": "catalog:pages/landing",
+      "sha256": "sha256:f4da394144f34d3f1aa256b9caf0320b82c4523b068bae893c92413e622c82ef",
+      "bytes": 2044
+    },
+    {
+      "id": "recipe",
+      "path": "catalog:recipes/expressive-brand",
+      "sha256": "sha256:95befeb0a0a3ffaecdfebde333231f33cb29052a13523c087d3b10ffc3c3be82",
+      "bytes": 1984
+    },
+    {
+      "id": "palette",
+      "path": "catalog:palettes/nocturne-violet",
+      "sha256": "sha256:6478fb5690b82bccdddaa8b197adf6e072d943243a0e075b51c01822a1dc29b1",
+      "bytes": 2413
+    },
+    {
+      "id": "profile",
+      "path": "catalog:profiles/swiss",
+      "sha256": "sha256:452e9a52e600efd3af3869c8d553276e432bfc315ef9a3f67d2ecb9f787ea47f",
+      "bytes": 357
+    },
+    {
+      "id": "rules",
+      "path": "catalog:rules",
+      "sha256": "sha256:d6c4c15c66c0bd7ff3efc9e00ed30f8c8112fadddf56af3763ee4d886dbf6cee",
+      "bytes": 5866
+    },
+    {
+      "id": "craft",
+      "path": "catalog:craft",
+      "sha256": "sha256:cf337a06f68960ee01e99fa734da2955fe67db990e7cda3fb1d2729acd0bd1bd",
+      "bytes": 4870
+    }
+  ],
+  "methodHash": "sha256:39c9da992085e3d05d834c7276d63a3bd710aacc524d257a770cbbb060252501",
+  "validationHash": "sha256:844bcfca80ffe13c5d7274d6865c4da619291364f56bf15c16556a4bc6dfb3c4",
+  "validationSlices": {
+    "target": "sha256:fd89b3b7c61fa08e9a1055ecd5c5678651b23752e9a5d07d80a2fb7f5ac1ae14",
+    "implementation": "sha256:9e01c9d85e5bfb67b8faad2dabffe3b0b110bff6a836839bea3e7b411819ae67",
+    "scoreFloor": "sha256:48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc",
+    "requiredRenders": "sha256:827140e8ca170a87980aae49dde4946f7781655a228b08b6eb4a48fb91f5fc69",
+    "temporal": "sha256:c5ec5a78d8447626a8d2c39addbf2843320eb8e491b9e7c1e92927a135b06bba",
+    "humanAcceptance": "sha256:b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+  },
+  "bundle": {
+    "kind": "bundle",
+    "path": ".styleseed/bundles/landing.md",
+    "sha256": "sha256:1564278815c838a9ec48614a24ac26a5d6c9567215650dfeed5a39e99336374e",
+    "bytes": 30126
+  },
+  "outputs": [
+    {
+      "kind": "bundle",
+      "path": ".styleseed/bundles/landing.md",
+      "sha256": "sha256:1564278815c838a9ec48614a24ac26a5d6c9567215650dfeed5a39e99336374e",
+      "bytes": 30126
+    },
+    {
+      "kind": "palette-json",
+      "path": ".styleseed/palettes/landing.json",
+      "sha256": "sha256:6def6e1acb3af49e9a70160b25aff89e33a955068cb666806ab380eff18f18ba",
+      "bytes": 6256
+    },
+    {
+      "kind": "palette-css",
+      "path": ".styleseed/palettes/landing.css",
+      "sha256": "sha256:02666e273ea94f56d47608ebc46aeb7f2df68b58b7f37f1f9bd3c2b560dfcb78",
+      "bytes": 1018
+    }
+  ]
+}

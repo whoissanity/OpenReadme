@@ -6,8 +6,6 @@ import { useEffect, useRef } from "react";
 import { templates } from "../data/readmeBuilder";
 import HeroDeck, { type DeckWorld } from "./HeroDeck";
 
-const SOURCE = "https://www.gitskins.com";
-
 function templatePreview(template: (typeof templates)[number]): string | null {
   const imageTag = /<img\b[^>]*\bsrc=["']([^"']+)["']/i.exec(template.markdown)?.[1];
   const markdownImage = /!\[[^\]]*\]\(([^)\s]+)/.exec(template.markdown)?.[1];
@@ -150,14 +148,7 @@ export default function HomeMarkup() {
           <a className="or-nav-builder" href="/readme-builder">
             Builder
           </a>
-          <a href={`${SOURCE}/templates`}>Worlds</a>
-          <a
-            href="https://github.com/asamassekou10/GitSkins"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            GitHub
-          </a>
+          <a href={`/readme-builder`}>Worlds</a>
           <a className="or-account" href="/login" aria-label="Sign in" title="Sign in">
             <svg
               width={15}
@@ -194,7 +185,7 @@ export default function HomeMarkup() {
               <a className="or-cta" href="/readme-builder">
                 Build your README
               </a>
-              <a className="or-ghost" href={`${SOURCE}/templates`}>
+              <a className="or-ghost" href={`/readme-builder`}>
                 Browse worlds
               </a>
             </div>
@@ -292,14 +283,7 @@ export default function HomeMarkup() {
         <span>© 2026 BetterReadme</span>
         <span className="or-foot-links">
           <a href="/readme-builder">Build</a>
-          <a href={`${SOURCE}/templates`}>Worlds</a>
-          <a
-            href="https://github.com/asamassekou10/GitSkins"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            GitHub
-          </a>
+          <a href={`/readme-builder`}>Worlds</a>
         </span>
       </footer>
     </main>

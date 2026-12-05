@@ -9,7 +9,7 @@
 .palette-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(18, 33, 26, 0.22);
+  background: rgba(11, 10, 14, 0.72);
   backdrop-filter: blur(5px);
   animation: paletteFadeIn 0.15s ease-out;
 }
@@ -24,11 +24,12 @@
   width: min(560px, calc(100vw - 32px));
   max-height: min(640px, calc(100dvh - 32px));
   overflow: hidden;
-  border: 1px solid #d9e5dc;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 18px 60px rgba(16, 24, 20, 0.12);
-  font-family: var(--font-sans);
+  border: 1px solid #4b435c;
+  border-radius: 12px;
+  background: #15121b;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+  color: #f4f1ea;
+  font-family: "Geist Variable", "Geist", system-ui, sans-serif;
   animation: paletteScaleIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -36,9 +37,9 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 12px;
-  border-bottom: 1px solid #d9e5dc;
-  color: #607168;
+  padding: 12px 14px;
+  border-bottom: 1px solid #2e2839;
+  color: #a29aad;
 }
 
 .palette-icon {
@@ -57,23 +58,24 @@
   border: 0;
   outline: none;
   background: transparent;
-  color: #12211a;
+  color: #f4f1ea;
   font-family: inherit;
   font-size: 15px;
 }
 
 .palette-input::placeholder {
-  color: #8a978f;
+  color: #a29aad;
 }
 
 .key {
-  padding: 2px 6px;
-  border: 0;
-  border-radius: 4px;
-  background: #eef4ee;
-  color: #607168;
-  font-family: var(--font-mono);
-  font-size: 11px;
+  padding: 3px 6px;
+  border: 1px solid #4b435c;
+  border-radius: 5px;
+  background: #0b0a0e;
+  color: #a29aad;
+  font-family: "Geist Mono Variable", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
 }
 
 .palette-results {
@@ -88,27 +90,28 @@
   gap: 10px;
   width: 100%;
   padding: 10px;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
-  color: #12211a;
+  color: #f4f1ea;
   text-align: left;
   cursor: pointer;
 }
 
 .palette-item.is-active {
-  background: #eef4ee;
+  background: rgba(201, 193, 244, 0.14);
+  border-color: #2e2839;
 }
 
 .palette-item-label {
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .palette-item-desc {
   margin-left: 6px;
-  color: #607168;
-  font-family: var(--font-mono);
+  color: #a29aad;
+  font-family: "Geist Mono Variable", ui-monospace, monospace;
   font-size: 11px;
 }
 
@@ -116,13 +119,13 @@
   width: 8px;
   height: 8px;
   flex: none;
-  border-radius: 50%;
-  background: #3b82f6;
+  border-radius: 999px;
+  background: #c9c1f4;
 }
 
 .palette-empty {
   padding: 28px 12px;
-  color: #607168;
+  color: #a29aad;
   text-align: center;
   font-size: 14px;
 }
@@ -131,9 +134,10 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 12px;
-  border-top: 1px solid #d9e5dc;
-  color: #607168;
+  padding: 8px 14px;
+  border-top: 1px solid #2e2839;
+  color: #a29aad;
+  font-family: "Geist Mono Variable", ui-monospace, monospace;
   font-size: 11px;
 }
 

@@ -6,6 +6,7 @@
  * trusts a user id from the client: the session cookie is the only identity.
  */
 import { clientKeyFrom, profileResponse } from "./githubProfile";
+import { svgResponse } from "./svg";
 import {
   base64url,
   cookie,
@@ -54,8 +55,11 @@ function harden(response: Response): Response {
   headers.set("x-content-type-options", "nosniff");
   headers.set("referrer-policy", "strict-origin-when-cross-origin");
   headers.set("strict-transport-security", "max-age=31536000; includeSubDomains");
-  // frame-ancestors is header-only: a meta tag cannot express it.
-  headers.set("content-security-policy", "frame-ancestors 'none'");
+  // frame-ancestors is header-only: a meta tag cannot express it. A route that
+  // already set a stricter policy (the SVG endpoint) keeps its own.
+  if (!headers.has("content-security-policy")) {
+    headers.set("content-security-policy", "frame-ancestors 'none'");
+  }
   return new Response(response.body, { status: response.status, headers });
 }
 
@@ -304,6 +308,11 @@ function readConfig(input: Record<string, unknown> | null) {
 }
 
 async function apiRoute(request: Request, env: Env, path: string): Promise<Response> {
+  // Public, unauthenticated: a README image tag cannot send a session cookie.
+  if (path.startsWith("/api/svg/")) {
+    return (await svgResponse(request, env, path)) ?? json({ error: "Not found." }, 404);
+  }
+
   const profile = /^\/api\/profile\/([^/]+)$/.exec(path);
   if (profile) {
     return profileResponse(profile[1], env.GITHUB_TOKEN, clientKeyFrom(request.headers));

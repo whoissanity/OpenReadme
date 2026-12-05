@@ -126,29 +126,54 @@ export default function App() {
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            background: "rgba(45, 39, 53, 0.45)",
+            background: "rgba(11, 10, 14, 0.72)",
+            backdropFilter: "blur(4px)",
             zIndex: 1000,
           }}
           onClick={() => setComingSoon(null)}
         >
           <div
             style={{
-              background: "#fff",
-              color: "#2D2735",
+              background: "#15121b",
+              color: "#f4f1ea",
+              border: "1px solid #4b435c",
+              boxShadow: "0 24px 64px rgba(0, 0, 0, 0.65)",
               padding: "24px 28px",
-              borderRadius: 8,
+              borderRadius: 12,
               maxWidth: 420,
               width: "90%",
+              fontFamily: '"Geist Variable", "Geist", system-ui, sans-serif',
             }}
             onClick={(event) => event.stopPropagation()}
           >
-            <h2 id="coming-soon-title" style={{ margin: "0 0 8px", fontSize: 20 }}>
+            <h2
+              id="coming-soon-title"
+              style={{
+                margin: "0 0 8px",
+                fontSize: 18,
+                fontWeight: 600,
+                letterSpacing: "-0.02em",
+              }}
+            >
               Coming soon
             </h2>
-            <p style={{ margin: "0 0 16px", lineHeight: 1.5 }}>
-              {comingSoon} isn't built yet — this page is still being put together.
+            <p style={{ margin: "0 0 18px", lineHeight: 1.55, color: "#a29aad", fontSize: 14 }}>
+              {comingSoon} isn't built yet. This page is still being put together.
             </p>
-            <button type="button" onClick={() => setComingSoon(null)}>
+            <button
+              type="button"
+              onClick={() => setComingSoon(null)}
+              style={{
+                padding: "10px 18px",
+                border: "1px solid #c9c1f4",
+                borderRadius: 8,
+                background: "#c9c1f4",
+                color: "#1d1a24",
+                fontSize: 13,
+                fontWeight: 600,
+                cursor: "pointer",
+              }}
+            >
               Got it
             </button>
           </div>

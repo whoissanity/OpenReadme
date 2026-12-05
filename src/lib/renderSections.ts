@@ -192,31 +192,5 @@ export async function renderSections(
   return panels ? renderPanels(panels, template.theme, profile) : {};
 }
 
-const escapeRe = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-
-/**
- * Copied Markdown is read on GitHub, not here: point its `/sections/...` images
- * and links at this site, or they resolve against the user's own repo.
- */
-export function withAbsoluteUrls(markdown: string, origin: string): string {
-  return markdown
-    .replace(/((?:srcset|src|href)=")\/(?!\/)/g, `$1${origin}/`)
-    .replace(/(\]\()\/(?!\/)/g, `$1${origin}/`);
-}
-
-/** Swap a template's `/sections/<id>/<panel>-<variant>.svg` sources for live panels. */
-export function withRenderedSections(
-  markdown: string,
-  templateId: string,
-  panels: Record<string, string>,
-) {
-  // Sources carry a cache token (`…-dark.svg?v=1`); the whole URL goes, or the
-  // leftover query ends up inside the data URI and the SVG stops parsing.
-  const pattern = new RegExp(
-    `/sections/${escapeRe(templateId)}/([a-z0-9-]+)-(dark|light)\\.svg(?:\\?[^)"'\\s]*)?`,
-    "g",
-  );
-  return markdown.replace(pattern, (source, name: string, variant: string) => {
-    return panels[`${name}-${variant}`] ?? source;
-  });
-}
+// The URL rewriting lives in a module with no lazy loader, so tests can import it.
+export { withAbsoluteUrls, withRenderedSections, withSvgApiUrls } from "./markdownUrls";

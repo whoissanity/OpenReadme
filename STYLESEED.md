@@ -1,0 +1,28 @@
+# StyleSeed — Design Lock
+<!-- Selections persist here. This file cannot waive StyleSeed core invariants. -->
+- App domain: developer-tools
+- Surface: website
+- Surface adapter: product-ui
+- Page type: landing
+- Output grammar: expressive-marketing
+- Grammar path: built-in:engine/RULESETS.md
+- Grammar fallback: expressive-marketing
+- Reference confidence: n/a
+- Brand recipe: expressive-brand
+- Palette recipe: nocturne-violet
+- Key color: #c9c1f4
+- Palette character: balanced
+- Palette mode: dark
+- Palette harmony: auto
+- Surface temperature: neutral
+- Aesthetic profile: swiss
+- Skin: custom
+- Primary action: #c9c1f4
+- Font: Unbounded (display) · Archivo (sans) · Geist / Geist Mono (body data)
+- Radius: sharp
+- Elevation: flat
+- Density: comfortable
+- Motion: Snap restrained
+- Imagery/data role: real README and template screenshots only; no decorative stock imagery
+- Signature move: Swiss twelve-column poster grid on near-black paper, pale-lavender block fills, pink-to-violet hairlines, Unbounded caps headlines
+- Locked: 2026-12-03

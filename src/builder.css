@@ -10,35 +10,124 @@
 --------------------------------------------------------------------------- */
 
 :root {
-  /* The landing page's poster tokens (see site/openreadme.css): warm paper,
-     near-black ink, a pale lavender that only ever fills, and a violet dark
-     enough to read as text. */
-  --rb-ink: #241f2e;
+  --rb-ink: #f4f1ea;
   --rb-lav: #c9c1f4;
   --rb-lav-soft: #b8aee8;
-  --rb-lav-deep: #7a63d8;
-  --rb-paper: #f2eee6;
-  --rb-paper-2: #f8f5ee;
-  --rb-muted: #6c6478;
-  --rb-line: rgba(36, 31, 46, 0.16);
-  --rb-frame: #241f2e;
-  --rb-pink: #d7a8b8;
+  --rb-lav-deep: #b8aee8;
+  --rb-paper: #0b0a0e;
+  --rb-paper-2: #15121b;
+  --rb-muted: #a29aad;
+  --rb-line: rgba(244, 241, 234, 0.16);
+  --rb-frame: #2e2839;
+  --rb-pink: #43394f;
+}
+
+/* ---------------------------------------------------------------------------
+   Unified .or-page shell for the builder: shares masthead, 12-col grid,
+   paper grain and footer with HomeMarkup and AuthPage.
+--------------------------------------------------------------------------- */
+.rb-page {
+  --paper-2: #15121b;
+}
+
+.rb-page ::selection,
+.rb-page *::selection {
+  background: var(--rb-lav) !important;
+  color: #1d1a24 !important;
+}
+
+.rb-grid span {
+  opacity: 0.16;
+}
+
+.rb-page .or-grain {
+  z-index: 0;
+}
+
+.rb-main {
+  position: relative;
+  z-index: 1;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.rb-page ._page_81oiv_1 {
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.rb-page ._main_81oiv_15 {
+  max-width: none;
+  margin: 0;
+  padding: 0 0 clamp(40px, 6vw, 72px);
+}
+
+.rb-nav-search {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid #4b435c;
+  border-radius: 8px;
+  background: #15121b;
+  color: var(--ink);
+  font: 500 12px/1 var(--body);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.rb-nav-search:hover {
+  background: rgba(201, 193, 244, 0.14);
+  border-color: var(--lav);
+}
+.rb-nav-search:focus-visible {
+  outline: 2px solid var(--lav);
+  outline-offset: 2px;
+}
+.rb-nav-search kbd {
+  padding: 2px 5px;
+  border: 1px solid #4b435c;
+  border-radius: 4px;
+  color: var(--muted);
+  font: 500 10px/1 var(--mono);
+}
+
+.rb-head .or-account {
+  border-radius: 8px;
+  border-color: #4b435c;
+}
+.rb-head .or-account:hover {
+  transform: none;
+  box-shadow: none;
+  color: var(--cta-fg);
+}
+
+.rb-page .or-head a:not(.or-nav-account-handle),
+.rb-page .or-foot a {
+  color: inherit;
+}
+
+.or-nav-account-handle {
+  margin-left: auto;
+  color: var(--lav) !important;
+  font: 500 12px/1 var(--mono);
 }
 
 /* ---------------------------------------------------------------------------
    Workspace: preview on the left (wide), template library on the right.
    PreviewPanel renders first in the JSX; we make it the 1.17fr column.
 --------------------------------------------------------------------------- */
-.animate-fade-in ._workspace_81oiv_108 {
-  grid-template-columns: minmax(0, 1.17fr) minmax(340px, 0.83fr);
+.rb-page ._workspace_81oiv_108 {
+  grid-template-columns: minmax(0, 1.32fr) minmax(340px, 0.68fr);
 }
-.animate-fade-in ._workspace_81oiv_108 > * {
+.rb-page ._workspace_81oiv_108 > * {
   min-width: 0;
 }
 /* The two-column rule above outranks the source's mobile stack, which left the
    preview 26px wide and the 340px template column overflowing below 375. */
 @media (max-width: 820px) {
-  .animate-fade-in ._workspace_81oiv_108 {
+  .rb-page ._workspace_81oiv_108 {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -46,437 +135,260 @@
 /* ---------------------------------------------------------------------------
    Brand theme: swap the clone's green for the lavender-purple palette.
 --------------------------------------------------------------------------- */
-.animate-fade-in ._page_81oiv_1 {
+.rb-page ._page_81oiv_1 {
   --ink: var(--rb-ink);
   --muted: var(--rb-muted);
   --line: var(--rb-line);
   --green: var(--rb-lav);
   --green-bright: var(--rb-lav-soft);
-  /* The clone's green accent (live dot, status, match box, icon buttons)
-     was driven by --accent; repoint it at the brand lavender too. */
   --accent: var(--rb-lav);
-  --accent-ink: #fff;
+  --accent-ink: #1d1a24;
   --accent-ink-2: var(--rb-lav-deep);
-  background: var(--rb-paper);
-  color-scheme: light;
+  background: transparent;
+  color-scheme: dark;
 }
 
-/* Hardcoded #15803d controls -> lavender. */
-.animate-fade-in ._usernameInputWrap_81oiv_22 button,
-.animate-fade-in ._primaryAction_81oiv_25,
-.animate-fade-in ._architectureForm_81oiv_92 button[type="submit"],
-.animate-fade-in ._dialogPrimary_81oiv_191,
-.animate-fade-in ._exportFirstButton_81oiv_205,
-.animate-fade-in ._successUpgrade_81oiv_216 button {
-  background: var(--rb-lav) !important;
-  border-color: var(--rb-lav) !important;
-  color: #fff !important;
-  box-shadow: 0 12px 24px -18px rgba(132, 99, 176, 0.9) !important;
-}
-.animate-fade-in ._usernameInputWrap_81oiv_22 button:hover,
-.animate-fade-in ._primaryAction_81oiv_25:hover {
-  background: var(--rb-lav-deep) !important;
-  border-color: var(--rb-lav-deep) !important;
-}
-.animate-fade-in ._filters_81oiv_125 button:hover {
-  color: var(--rb-lav) !important;
-  border-color: rgba(132, 99, 176, 0.5) !important;
-}
-.animate-fade-in ._filters_81oiv_125 button:focus-visible,
-.animate-fade-in ._primaryAction_81oiv_25:focus-visible {
-  outline: 2px solid var(--rb-lav) !important;
-}
-.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128,
-.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128:hover {
-  background: var(--rb-lav) !important;
-  border-color: var(--rb-lav) !important;
-  color: #fff !important;
-}
-.animate-fade-in ._roastChecklist_81oiv_71 input {
+.rb-page ._roastChecklist_81oiv_71 input {
   accent-color: var(--rb-lav);
 }
 
+.rb-page a[href],
+.rb-page button:not(:disabled),
+.rb-page select:not(:disabled),
+.rb-page summary,
+.rb-page label[for] {
+  cursor: pointer;
+}
+.rb-page button:disabled,
+.rb-page select:disabled {
+  cursor: not-allowed;
+}
+.rb-page input,
+.rb-page textarea {
+  caret-color: var(--rb-lav);
+}
+
 /* ---------------------------------------------------------------------------
-   Hero: the clone shipped a tinted, rounded panel. Rebuild it as the
-   OpenReadme editorial band instead: flat paper, ruler-thin pink hairlines,
-   ink display type, square controls.
+   Hero: calm editorial header + GitHub handle form
 --------------------------------------------------------------------------- */
-.animate-fade-in ._hero_81oiv_16 {
-  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.58fr);
-  align-items: end;
-  gap: 28px 48px;
-  padding: 26px 0 22px;
+.rb-page ._hero_81oiv_16 {
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.62fr);
+  align-items: center;
+  gap: 24px 48px;
+  padding: 28px 0 24px;
   border: 0;
-  border-top: 1px solid var(--rb-pink);
-  border-bottom: 1px solid var(--rb-pink);
+  border-bottom: 1px solid var(--rb-frame);
   background: none;
 }
-.animate-fade-in ._hero_81oiv_16 h1 {
-  max-width: 15ch;
+.rb-page ._hero_81oiv_16 h1 {
+  max-width: 18ch;
   color: var(--rb-ink);
-  font-family: "Unbounded", "Archivo", sans-serif;
-  font-size: clamp(30px, 4.2vw, 56px);
-  font-weight: 900;
-  line-height: 0.92;
-  letter-spacing: -0.045em;
-  text-transform: uppercase;
+  font-family: var(--display);
+  font-size: clamp(28px, 3.4vw, 44px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
   text-wrap: balance;
   overflow-wrap: break-word;
 }
-.animate-fade-in ._hero_81oiv_16 > div > p:not(._eyebrow_81oiv_17) {
-  max-width: 44ch;
-  margin-top: 14px;
-  color: var(--rb-muted);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  font-size: 14px;
-  line-height: 1.55;
+.rb-page ._hero_81oiv_16 > div > p {
+  max-width: 48ch;
+  margin-top: 10px;
+  color: #c4bdd0 !important;
+  font: 400 15px/1.55 var(--body);
 }
-/* Eyebrow reads as an editorial kicker: lavender rule, then tracked caps. */
-.animate-fade-in ._eyebrow_81oiv_17 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  color: var(--rb-ink);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-}
-.animate-fade-in ._eyebrow_81oiv_17::before {
-  content: "";
-  flex: none;
-  width: 28px;
-  height: 3px;
-  background: var(--rb-lav);
-}
-.animate-fade-in ._panelEyebrow_81oiv_17 {
-  color: var(--rb-lav-deep);
-}
-/* "How it works" stops being a pill and becomes a plain editorial link. */
-.animate-fade-in ._demoLink_81oiv_280 {
-  margin-top: 18px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  color: var(--rb-ink);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  text-decoration: underline;
-  text-decoration-color: var(--rb-lav);
-  text-underline-offset: 0.4em;
-}
-.animate-fade-in ._demoLink_81oiv_280:hover {
-  background: none;
-  color: var(--rb-lav-deep);
-}
-.animate-fade-in :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) {
-  background: var(--rb-paper-2);
-  border: 1px solid var(--rb-line);
-  box-shadow: 0 30px 90px -80px rgba(45, 39, 53, 0.55);
-}
-.animate-fade-in :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) h2 {
-  color: var(--rb-ink);
-}
-/* Username form: framed rule-and-box, no tint, no offset shadow. */
-.animate-fade-in ._usernameForm_81oiv_20 {
+/* Username form */
+.rb-page ._usernameForm_81oiv_20 {
   padding: 0;
   border: 0;
   background: none;
   box-shadow: none;
 }
-.animate-fade-in ._usernameForm_81oiv_20 label {
-  margin-bottom: 10px;
+.rb-page ._usernameForm_81oiv_20 label {
+  margin-bottom: 8px;
   color: var(--rb-ink);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font: 600 12.5px/1.2 var(--body);
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22 {
-  min-height: 50px;
-  border: 1px solid var(--rb-ink);
-  border-radius: 0;
+.rb-page ._usernameInputWrap_81oiv_22 {
+  min-height: 48px;
+  padding: 4px 4px 4px 12px;
+  border: 1px solid #4b435c;
+  border-radius: 10px;
   background: var(--rb-paper-2);
+  transition: border-color 0.15s, box-shadow 0.15s;
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22 > span {
-  color: var(--rb-ink);
+.rb-page ._usernameInputWrap_81oiv_22 > span {
+  color: var(--rb-muted);
+  font-family: var(--mono);
   font-weight: 500;
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22 input {
+.rb-page ._usernameInputWrap_81oiv_22 input {
   color: var(--rb-ink);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--body);
   font-size: 14px;
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22:focus-within {
-  outline: 2px solid var(--rb-lav);
-  outline-offset: 2px;
+.rb-page ._usernameInputWrap_81oiv_22 input::placeholder {
+  color: var(--rb-muted);
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22 button {
-  min-height: 40px;
-  border-radius: 0 !important;
+.rb-page ._usernameInputWrap_81oiv_22:focus-within {
+  border-color: var(--rb-lav);
+  box-shadow: 0 0 0 3px rgba(201, 193, 244, 0.18);
+}
+.rb-page ._usernameInputWrap_81oiv_22 button {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 7px !important;
   background: var(--rb-lav) !important;
   border-color: var(--rb-lav) !important;
+  color: #1d1a24 !important;
   box-shadow: none !important;
-  font-size: 10px !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font: 600 13px/1 var(--body) !important;
 }
-.animate-fade-in ._usernameInputWrap_81oiv_22 button:hover {
-  background: var(--rb-lav-deep) !important;
-  border-color: var(--rb-lav-deep) !important;
+.rb-page ._usernameInputWrap_81oiv_22 button:hover:not(:disabled) {
+  background: var(--rb-lav-soft) !important;
+  border-color: var(--rb-lav-soft) !important;
 }
 
-/* Profile strip: a ruled band under the hero, not a floating card. */
-.animate-fade-in ._profileBar_81oiv_41 {
+/* Profile strip */
+.rb-page ._profileBar_81oiv_41 {
   padding: 14px 0 16px;
   border: 0;
-  border-bottom: 1px solid var(--rb-pink);
+  border-bottom: 1px solid var(--rb-frame);
   border-radius: 0;
   background: none;
   box-shadow: none;
   gap: 12px 18px;
 }
-.animate-fade-in ._profileBar_81oiv_41 > img {
-  width: 46px;
-  height: 46px;
-  border: 1px solid var(--rb-ink) !important;
-  border-radius: 0;
+.rb-page ._profileBar_81oiv_41 > img {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #4b435c !important;
+  border-radius: 8px;
 }
-.animate-fade-in ._profileIdentity_81oiv_43 strong {
+.rb-page ._profileIdentity_81oiv_43 strong {
   color: var(--rb-ink);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--body);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.01em;
 }
-.animate-fade-in ._profileIdentity_81oiv_43 span {
+.rb-page ._profileIdentity_81oiv_43 span {
   color: var(--rb-muted);
-  font-size: 11px;
+  font-size: 12.5px;
 }
-.animate-fade-in ._profileFacts_81oiv_46 {
-  gap: 6px 22px;
+.rb-page ._profileFacts_81oiv_46 {
+  gap: 6px 20px;
   color: var(--rb-muted);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
 }
-.animate-fade-in ._profileFacts_81oiv_46 b {
+.rb-page ._profileFacts_81oiv_46 b {
   color: var(--rb-ink);
-  font-size: 11px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 600;
 }
-.animate-fade-in ._addOnsLabel_81oiv_58 {
-  color: var(--rb-muted);
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.animate-fade-in ._addOn_81oiv_57 {
-  min-height: 36px;
-  border: 1px solid var(--rb-ink);
-  border-radius: 0;
-  background: none;
-  color: var(--rb-ink);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.animate-fade-in ._addOn_81oiv_57 i {
-  color: var(--rb-lav-deep);
-}
-
 @media (max-width: 900px) {
-  .animate-fade-in ._hero_81oiv_16 {
+  .rb-page ._hero_81oiv_16 {
     grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    gap: 20px;
     padding-top: 20px;
   }
-  .animate-fade-in ._hero_81oiv_16 h1 {
+  .rb-page ._hero_81oiv_16 h1 {
     max-width: none;
-    font-size: clamp(27px, 8vw, 42px);
+    font-size: clamp(26px, 7vw, 38px);
   }
-}
-.animate-fade-in ._readyState_81oiv_177,
-.animate-fade-in ._templateCount_81oiv_117,
-.animate-fade-in ._previewMeta_81oiv_117 {
-  color: var(--rb-lav);
-}
-.animate-fade-in ._searchBox_81oiv_119:focus-within {
-  border-color: rgba(132, 99, 176, 0.6);
-  box-shadow: 0 0 0 3px rgba(132, 99, 176, 0.18);
 }
 
 /* ---------------------------------------------------------------------------
    Template library: vertical multi-column grid with natural mouse-wheel
    scrolling (replaces the clone's horizontal rail that ate the wheel).
 --------------------------------------------------------------------------- */
-.animate-fade-in ._templateGrid_81oiv_131 {
+.rb-page ._templateGrid_81oiv_131 {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
-  grid-auto-rows: auto;
+  grid-auto-rows: max-content;
   grid-auto-flow: row;
   gap: 12px;
   align-content: start;
-  max-height: none;
+  max-height: 480px;
   height: auto;
-  padding: 4px 6px 40px 4px;
-  overflow: visible;
+  padding: 4px 8px 16px 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   scrollbar-color: var(--rb-lav-soft) transparent;
 }
 
 /* Masonry row-span trick from the source no longer applies; reset cards. */
-.animate-fade-in ._templateGrid_81oiv_131 > * {
+.rb-page ._templateGrid_81oiv_131 > * {
   height: auto;
+  min-height: max-content;
   grid-row-end: auto;
 }
-.animate-fade-in ._templateGrid_81oiv_131 ._templateCard_81oiv_132 {
+.rb-page ._templateGrid_81oiv_131 ._templateCard_81oiv_132 {
   height: auto;
+  min-height: max-content;
 }
 
-/* ---- Personalization form helpers (worded differently than the clone) ---- */
+/* ---- Personalization form helpers ---- */
 ._personaliseError {
   display: block;
   margin-top: 6px;
-  color: #c8402e !important;
-  font-weight: 700;
-}
-.animate-fade-in ._usernameForm_81oiv_20 label span {
-  display: block;
-}
-.animate-fade-in ._usernameForm_81oiv_20 label em {
-  display: block;
-  margin-top: 2px;
-  font-family: inherit;
-  font-style: normal;
+  color: #ff8f7a !important;
   font-weight: 600;
-  letter-spacing: 0.02em;
 }
-.animate-fade-in ._usernameForm_81oiv_20 small {
+.rb-page ._usernameForm_81oiv_20 small {
   line-height: 1.45;
 }
 
 /* ---------------------------------------------------------------------------
-   Remaining hardcoded green accents (the clone encoded these as literal
-   hex, not var(--accent)) -> brand lavender. Small chrome: the live dot,
-   the "How it works" play button + its play icon, the demo link, the
-   profile-match box and the new-this-week note.
+   Remaining hardcoded green accents -> brand lavender.
 --------------------------------------------------------------------------- */
-.animate-fade-in ._liveDot_81oiv_171 {
-  background: var(--rb-lav) !important;
-  box-shadow: 0 0 0 4px rgba(132, 99, 176, 0.16) !important;
+.rb-page ._matchBox_81oiv_338 {
+  background: #1a1624 !important;
+  border: 1px solid #4b435c !important;
+  border-radius: 8px;
+  padding: 12px 14px;
 }
-/* Play button ("How it works · 2 min"): tinted pill + lavender play arrow. */
-.animate-fade-in ._hero_81oiv_16 button svg,
-.animate-fade-in ._eyebrow_81oiv_17 button svg,
-.animate-fade-in ._readyState_81oiv_177 svg {
+.rb-page ._matchBox_81oiv_338 p,
+.rb-page ._matchBox_81oiv_338 span {
+  color: #e2dce8 !important;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.rb-page ._matchBox_81oiv_338 p b,
+.rb-page ._successMark_81oiv_215 {
   color: var(--rb-lav) !important;
 }
-.animate-fade-in ._matchBox_81oiv_338 {
-  background: rgba(132, 99, 176, 0.06) !important;
-  border-color: rgba(132, 99, 176, 0.5) !important;
-}
-.animate-fade-in ._matchBox_81oiv_338 p b,
-.animate-fade-in ._newThisWeek_81oiv_356,
-.animate-fade-in ._successMark_81oiv_215 {
-  color: var(--rb-lav-deep) !important;
-}
-/* Green hover / focus borders driven by hardcoded #159650 on action chrome. */
-.animate-fade-in ._filters_81oiv_125 button,
-.animate-fade-in ._secondaryAction_81oiv_178 {
+.rb-page ._secondaryAction_81oiv_178 {
   border-color: rgba(132, 99, 176, 0.4) !important;
+  border-radius: 8px;
 }
-.animate-fade-in ._templateCard_81oiv_132:hover,
-.animate-fade-in ._templateCard_81oiv_132:focus-within,
-.animate-fade-in ._cardSelected_81oiv_140,
-.animate-fade-in ._swatches_81oiv_299 button:focus-visible,
-.animate-fade-in ._saveButton_81oiv_305:focus-visible {
-  border-color: rgba(132, 99, 176, 0.55) !important;
-  box-shadow: 0 15px 32px -25px rgba(132, 99, 176, 0.55) !important;
-}
-.animate-fade-in ._architectureForm_81oiv_92 input:focus {
+.rb-page ._architectureForm_81oiv_92 input:focus {
   outline: 2px solid rgba(132, 99, 176, 0.5) !important;
   border-color: rgba(132, 99, 176, 0.6) !important;
 }
-/* Green text/icon accents -> brand lavender. */
-.animate-fade-in ._profileLink_81oiv_48,
-.animate-fade-in ._submitTemplateLink_81oiv_116,
-.animate-fade-in ._animatedTag_81oiv_317 {
-  color: var(--rb-lav-deep) !important;
+.rb-page ._profileLink_81oiv_48,
+.rb-page ._submitTemplateLink_81oiv_116 {
+  color: var(--rb-lav) !important;
 }
-.animate-fade-in ._matchButton_81oiv_341 {
-  color: #fff !important;
-  background: var(--rb-lav) !important;
-  border-color: var(--rb-lav) !important;
-}
-
-/* ---------------------------------------------------------------------------
-   Micrographics: the technical corner/registration marks used in the hero,
-   panel headings, preview caption and footer. These inline SVGs carry only a
-   viewBox, so without an explicit size they stretch to the full column
-   width (the giant black brackets). Size them in `em` and let each context
-   set its own font-size.
---------------------------------------------------------------------------- */
-._micrographicsSprite {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-}
-._micrographicMark {
+.rb-page ._matchButton_81oiv_341 {
   display: inline-block;
-  flex: none;
-  width: 1em;
-  height: 1em;
-  vertical-align: middle;
-}
-
-/* Hero footer line: mark · FORMAT / README.md · mark */
-._heroMicrographic {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 22px;
-  padding-top: 10px;
-  border-top: 1px solid var(--rb-pink);
-  color: var(--rb-muted);
-  font-size: 10px;
+  padding: 5px 11px !important;
+  margin-right: 6px;
+  color: #1d1a24 !important;
+  background: var(--rb-lav) !important;
+  border: 1px solid var(--rb-lav) !important;
+  border-radius: 6px !important;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  text-decoration: none !important;
 }
-._heroMicrographic ._micrographicMark {
-  color: var(--rb-lav-deep);
-  font-size: 14px;
-}
-._heroMicrographic ._micrographicMark:last-child {
-  margin-left: auto;
+.rb-page ._matchButton_81oiv_341:hover {
+  background: var(--rb-lav-soft) !important;
+  border-color: var(--rb-lav-soft) !important;
 }
 
-/* Panel-heading index tag: mark + 01 / CANVAS */
-._sectionIndexMicro {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-left: 12px;
-  color: var(--rb-lav-deep);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  vertical-align: middle;
-  white-space: nowrap;
-}
-._sectionIndexMicro ._micrographicMark {
-  font-size: 13px;
-}
-
-/* Preview caption: theme label + corner bracket above the frame.
-   The wrapper sits between the panel and its frame, so it has to pass the
-   panel's height budget down or the frame grows to the whole README and the
-   sticky panel becomes taller than the window (its middle unreachable). */
 ._captionFrameWrap {
   position: relative;
   display: flex;
@@ -484,297 +396,631 @@
   flex-direction: column;
   min-height: 0;
 }
-._captionFrameWrap ._captionCornerTag {
-  flex: none;
-}
-.animate-fade-in ._previewFrame_81oiv_172 {
+.rb-page ._previewFrame_81oiv_172 {
   flex: 1;
   min-height: 0;
 }
 /* The viewer keeps its own scroll: the README scrolls inside the frame, and the
    wheel never chains on to the page or the template list. */
-.animate-fade-in ._readmeDocumentViewport_1e818_1590 {
+.rb-page ._readmeDocumentViewport_1e818_1590 {
   overscroll-behavior: contain;
 }
 @media (min-width: 821px) {
-  .animate-fade-in ._previewPanel_81oiv_109 {
+  .rb-page ._previewPanel_81oiv_109,
+  .rb-page ._templatePanel_81oiv_109 {
     height: calc(100dvh - 100px);
     max-height: calc(100dvh - 100px);
     min-height: 560px;
   }
-  /* Everything but the frame keeps its natural height. */
-  .animate-fade-in ._previewPanel_81oiv_109 > :not(._captionFrameWrap) {
+  .rb-page ._previewPanel_81oiv_109 > :not(._captionFrameWrap),
+  .rb-page ._templatePanel_81oiv_109 > :not(._templateGrid_81oiv_131) {
     flex: none;
   }
+  .rb-page ._templatePanel_81oiv_109 {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 84px;
+  }
+  .rb-page ._templateGrid_81oiv_131 {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+  }
 }
-._captionCornerTag {
+
+/* ---------------------------------------------------------------------------
+   Workspace panels, cards, controls: intentional radius hierarchy
+   (12px panels & frame, 10px cards, 8px buttons & inputs, 999px chips)
+--------------------------------------------------------------------------- */
+.rb-page :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) {
+  background: var(--rb-paper-2);
+  border: 1px solid var(--rb-frame);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.rb-page :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) h2 {
+  color: var(--rb-ink);
+  font-family: var(--body);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.rb-page ._templateCard_81oiv_132 {
+  background: var(--rb-paper);
+  border: 1px solid var(--rb-frame) !important;
+  border-radius: 10px;
+  box-shadow: none !important;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.rb-page ._templateCard_81oiv_132:hover,
+.rb-page ._templateCard_81oiv_132:focus-within {
+  transform: translateY(-2px);
+  border-color: #6e6388 !important;
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.75) !important;
+}
+.rb-page ._templateCardSelected_81oiv_140,
+.rb-page ._cardSelected_81oiv_140 {
+  border-color: var(--rb-lav) !important;
+  box-shadow: 0 0 0 1px var(--rb-lav) !important;
+}
+.rb-page ._templateThumbnail_81oiv_142 {
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+/* Primary action */
+.rb-page :is(._primaryAction_81oiv_25, ._architectureForm_81oiv_92 button[type="submit"], ._dialogPrimary_81oiv_191, ._exportFirstButton_81oiv_205, ._successUpgrade_81oiv_216 button) {
+  background: var(--rb-lav) !important;
+  border: 1px solid var(--rb-lav) !important;
+  border-radius: 8px !important;
+  color: #1d1a24 !important;
+  box-shadow: none !important;
+  font-family: var(--body) !important;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.rb-page :is(._primaryAction_81oiv_25, ._architectureForm_81oiv_92 button[type="submit"], ._dialogPrimary_81oiv_191, ._exportFirstButton_81oiv_205, ._successUpgrade_81oiv_216 button):hover:not(:disabled) {
+  background: var(--rb-lav-soft) !important;
+  border-color: var(--rb-lav-soft) !important;
+}
+
+/* Filter chips: pill shape for small controls */
+.rb-page ._filters_81oiv_125 button,
+.rb-page ._moodChips_81oiv_299 button {
+  background: transparent;
+  border: 1px solid #4b435c;
+  border-radius: 999px;
+  color: var(--rb-muted);
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.rb-page ._filters_81oiv_125 button:hover,
+.rb-page ._moodChips_81oiv_299 button:hover {
+  background: rgba(201, 193, 244, 0.12) !important;
+  border-color: var(--rb-lav) !important;
+  color: var(--rb-ink) !important;
+}
+.rb-page ._filters_81oiv_125 ._filterActive_81oiv_128,
+.rb-page ._filters_81oiv_125 ._filterActive_81oiv_128:hover,
+.rb-page ._moodChips_81oiv_299 button[aria-pressed="true"] {
+  background: var(--rb-lav) !important;
+  border-color: var(--rb-lav) !important;
+  color: #1d1a24 !important;
+  font-weight: 600;
+}
+.rb-page ._swatches_81oiv_302 button {
+  border-radius: 999px;
+  border: 1px solid #4b435c;
+}
+.rb-page ._swatches_81oiv_302 button:focus-visible,
+.rb-page ._filters_81oiv_125 button:focus-visible,
+.rb-page ._moodChips_81oiv_299 button:focus-visible,
+.rb-page ._primaryAction_81oiv_25:focus-visible,
+.rb-page ._saveButton_81oiv_305:focus-visible,
+.rb-page ._saveInline_81oiv_305:focus-visible {
+  outline: 2px solid var(--rb-lav) !important;
+  outline-offset: 2px;
+}
+
+/* Fields */
+.rb-page ._searchBox_81oiv_119 {
+  background: var(--rb-paper);
+  border: 1px solid #4b435c;
+  border-radius: 8px;
+}
+.rb-page ._searchBox_81oiv_119:focus-within {
+  border-color: var(--rb-lav);
+  box-shadow: 0 0 0 3px rgba(201, 193, 244, 0.18);
+}
+
+/* Preview frame & metadata */
+.rb-page ._previewFrame_81oiv_172 {
+  border: 1px solid var(--rb-frame);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.rb-page :is(._readyState_81oiv_177, ._templateCount_81oiv_117, ._previewMeta_81oiv_117) {
+  color: var(--rb-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Save buttons & tags */
+.rb-page ._saveButton_81oiv_305 {
+  background: var(--rb-lav);
+  border: 1px solid var(--rb-lav);
+  border-radius: 6px;
+  color: #1d1a24;
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 600;
+}
+.rb-page ._saveButton_81oiv_305:hover {
+  background: var(--rb-lav-soft);
+  border-color: var(--rb-lav-soft);
+}
+.rb-page ._saveInline_81oiv_305 {
+  background: transparent;
+  border: 1px solid #4b435c;
+  border-radius: 6px;
+  color: var(--rb-ink);
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 500;
+}
+.rb-page ._saveInline_81oiv_305:hover {
+  background: rgba(201, 193, 244, 0.14);
+  border-color: var(--rb-lav);
+}
+.rb-page ._newThisWeek_81oiv_356 {
+  background: var(--rb-lav);
+  border-radius: 4px;
+  color: #1d1a24 !important;
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* "More like this" & saved configs */
+.rb-page ._relatedList_81oiv_305 button {
+  background: var(--rb-paper);
+  border: 1px solid var(--rb-frame);
+  border-radius: 8px;
+  color: var(--rb-ink);
+  font-family: var(--body);
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.rb-page ._relatedList_81oiv_305 button:hover {
+  background: rgba(201, 193, 244, 0.12);
+  border-color: var(--rb-lav);
+}
+
+.rb-page ._sortSelect_81oiv_306 {
+  color: var(--rb-muted);
+  font-family: var(--body);
+  font-size: 12px;
+}
+.rb-page ._sortSelect_81oiv_306 select {
+  background: var(--rb-paper);
+  border: 1px solid #4b435c;
+  border-radius: 8px;
+  color: var(--rb-ink);
+  font-family: var(--body);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.rb-page ._sortSelect_81oiv_306 select:focus-visible {
+  outline: 2px solid var(--rb-lav);
+  outline-offset: 2px;
+}
+
+.rb-page ._searchBox_81oiv_119 {
+  background: var(--rb-paper) !important;
+  border: 1px solid #4b435c !important;
+  border-radius: 8px;
+}
+.rb-page ._searchBox_81oiv_119 input {
+  color: var(--rb-ink) !important;
+  font-family: var(--body);
+  font-size: 13px;
+}
+.rb-page ._searchBox_81oiv_119 > span,
+.rb-page ._searchBox_81oiv_119 input::placeholder {
+  color: #b8b0c4 !important;
+  opacity: 1;
+}
+
+.rb-page ._usernameForm_81oiv_20 small,
+.rb-page ._previewHeading_81oiv_112 > div > p,
+.rb-page ._previewHint_81oiv_179,
+.rb-page ._discoveryNote_81oiv_308,
+.rb-page ._noResults_81oiv_166 {
+  color: #c4bdd0 !important;
+}
+.rb-page ._templateAuthor_81oiv_114,
+.rb-page ._templateAuthor_81oiv_114 a {
+  color: var(--rb-lav) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rb-page ._related_81oiv_305 h3 {
+  color: var(--rb-ink) !important;
+}
+.rb-page ._relatedList_81oiv_305 button {
+  background: var(--rb-paper) !important;
+  border: 1px solid #4b435c !important;
+  color: var(--rb-ink) !important;
+}
+.rb-page ._relatedList_81oiv_305 b {
+  color: var(--rb-ink) !important;
+}
+.rb-page ._relatedList_81oiv_305 small {
+  color: #c4bdd0 !important;
+}
+
+.rb-page ._templateCardMeta_81oiv_157 {
+  gap: 6px;
+  padding: 11px 12px 12px;
+}
+.rb-page ._cardSelect_81oiv_135,
+.rb-page ._templateCardTitle_81oiv_158 strong,
+.rb-page ._templateCardMeta_81oiv_157 strong {
+  color: var(--rb-ink) !important;
+  font-family: var(--body);
+  font-size: 13px;
+}
+.rb-page ._templateCardMeta_81oiv_157 > span {
+  color: #c4bdd0 !important;
+  font-size: 11px;
+  line-height: 1.4;
+}
+.rb-page ._templateTags_81oiv_139 small,
+.rb-page ._templateTags_81oiv_139 small:last-child,
+.rb-page ._freeTag_81oiv_163,
+.rb-page ._pendingTag_81oiv_163 {
+  background: #1e1a29 !important;
+  border: 1px solid #4b435c !important;
+  border-radius: 6px;
+  padding: 3px 7px;
+  color: #e2dce8 !important;
+  font-family: var(--mono);
+  font-size: 10.5px;
+}
+.rb-page ._animatedTag_81oiv_317 {
+  background: rgba(201, 193, 244, 0.16) !important;
+  border: 1px solid rgba(201, 193, 244, 0.45) !important;
+  border-radius: 6px;
+  padding: 3px 7px;
+  color: #dcd6fa !important;
+  font-family: var(--mono);
+  font-size: 10.5px;
+}
+.rb-page ._paidTag_81oiv_163 {
+  background: var(--rb-lav) !important;
+  border-color: var(--rb-lav) !important;
+  color: #1d1a24 !important;
+  font-weight: 600;
+}
+.rb-page ._like_1x1uo_2 {
+  background: #1e1a29 !important;
+  border: 1px solid #4b435c !important;
+  border-radius: 6px;
+  color: var(--rb-ink) !important;
+}
+.rb-page ._profilePreviewDark_1e818_1672 ._readmeDocumentCodeNote_1e818_1671 {
+  color: var(--rb-lav) !important;
+}
+
+/* ---------------------------------------------------------------------------
+   Authentic GitHub profile page preview inside the preview frame
+--------------------------------------------------------------------------- */
+.rb-gh-shell {
+  --gh-bg: #ffffff;
+  --gh-bar: #f6f8fa;
+  --gh-border: #d0d7de;
+  --gh-ink: #1f2328;
+  --gh-muted: #656d76;
+  --gh-link: #0969da;
+  --gh-btn-bg: #f6f8fa;
+  --gh-btn-border: #d0d7de;
+  --gh-accent-line: #fd8c73;
+  background: var(--gh-bg);
+  color: var(--gh-ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+.rb-gh-dark {
+  --gh-bg: #0d1117;
+  --gh-bar: #010409;
+  --gh-border: #30363d;
+  --gh-ink: #e6edf3;
+  --gh-muted: #8b949e;
+  --gh-link: #58a6ff;
+  --gh-btn-bg: #21262d;
+  --gh-btn-border: #363b42;
+  --gh-accent-line: #f78166;
+}
+
+.rb-gh-topbar {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 16px 0;
+  background: var(--gh-bar);
+  border-bottom: 1px solid var(--gh-border);
+}
+.rb-gh-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gh-ink);
+}
+.rb-gh-octo {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  color: var(--gh-ink);
+}
+.rb-gh-octo svg {
+  width: 22px;
+  height: 22px;
+}
+.rb-gh-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font-size: 13.5px;
+  color: var(--gh-muted);
+}
+.rb-gh-nav::-webkit-scrollbar {
+  display: none;
+}
+.rb-gh-nav > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 2px 8px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.rb-gh-nav > span.rb-gh-nav-active {
+  color: var(--gh-ink);
+  font-weight: 600;
+  border-bottom-color: var(--gh-accent-line);
+}
+.rb-gh-nav small {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--gh-border);
+  color: var(--gh-ink);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.rb-gh-viewport {
+  background: var(--gh-bg) !important;
+  padding: 10px 10px 24px;
+}
+.rb-gh-layout {
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.rb-gh-sidebar {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+.rb-gh-avatar {
+  width: 100%;
+  max-width: 176px;
+  aspect-ratio: 1;
+  height: auto;
+  border-radius: 50%;
+  border: 1px solid var(--gh-border);
+  object-fit: cover;
+}
+.rb-gh-names {
+  display: grid;
+  gap: 2px;
+  margin-top: 2px;
+}
+.rb-gh-names strong {
+  color: var(--gh-ink);
+  font-size: 18.5px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.rb-gh-names span {
+  color: var(--gh-muted);
+  font-size: 15px;
+}
+.rb-gh-follow {
+  display: block;
+  text-align: center;
+  padding: 6px 12px;
+  border: 1px solid var(--gh-btn-border);
+  border-radius: 6px;
+  background: var(--gh-btn-bg);
+  color: var(--gh-ink);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+.rb-gh-bio {
+  margin: 2px 0 0;
+  color: var(--gh-ink);
+  font-size: 13.8px;
+  line-height: 1.48;
+}
+.rb-gh-meta,
+.rb-gh-detail {
+  margin: 0;
+  color: var(--gh-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.rb-gh-meta b {
+  color: var(--gh-ink);
+  font-weight: 600;
+}
+
+.rb-gh-main {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.rb-gh-readme-box {
+  border: 1px solid var(--gh-border);
+  border-radius: 6px;
+  background: var(--gh-bg);
+  overflow: hidden;
+}
+.rb-gh-readme-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 8px;
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--rb-line);
-  color: var(--rb-muted);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  padding: 8px 12px;
+  background: var(--gh-bar);
+  border-bottom: 1px solid var(--gh-border);
 }
-._captionCornerTag ._micrographicMark {
-  color: var(--rb-lav);
-  font-size: 12px;
+.rb-gh-readme-path {
+  color: var(--gh-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+}
+.rb-gh-readme-path b {
+  color: var(--gh-muted);
+  font-weight: 400;
+}
+.rb-gh-readme-tabs {
+  display: inline-flex;
+  gap: 4px;
+}
+.rb-gh-readme-tabs button {
+  padding: 4px 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--gh-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.rb-gh-readme-tabs button:hover {
+  color: var(--gh-ink);
+}
+.rb-gh-readme-tabs button.is-active {
+  background: var(--gh-bg);
+  border-color: var(--gh-border);
+  color: var(--gh-ink);
+  font-weight: 600;
+}
+.rb-gh-readme-body {
+  padding: 12px 10px 20px !important;
+  font-size: 15.5px !important;
+  line-height: 1.6 !important;
+}
+.rb-gh-readme-body img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+.rb-gh-readme-body :is(p, div[align="center"]) > img:only-child,
+.rb-gh-readme-body :is(p, div[align="center"]) > a:only-child > img:only-child,
+.rb-gh-readme-body picture > img {
+  width: 100% !important;
+  max-height: none !important;
+}
+.rb-gh-readme-body picture:has(> img[width="49%"]) {
+  width: 49.4% !important;
+}
+.rb-gh-readme-code {
+  padding: 18px 20px !important;
+  font-size: 13.8px !important;
+  line-height: 1.6 !important;
 }
 
-/* Index footer: barcode + template count */
-._micrographicFooter {
+.rb-gh-pinned h4 {
+  margin: 0 0 10px;
+  color: var(--gh-ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+.rb-gh-pinned-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.rb-gh-repo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px 14px;
+  border: 1px solid var(--gh-border);
+  border-radius: 6px;
+  background: var(--gh-bg);
+  min-width: 0;
+}
+.rb-gh-repo-card strong {
+  color: var(--gh-link);
+  font-size: 14.5px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rb-gh-repo-card p {
+  margin: 0;
+  color: var(--gh-muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.rb-gh-repo-meta {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding-top: 14px;
-  border-top: 1px solid var(--rb-line);
-  color: var(--rb-muted);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  margin-top: auto;
+  color: var(--gh-muted);
+  font-size: 12.5px;
 }
-._micrographicFooter ._micrographicMark {
-  width: 40px;
-  height: 20px;
-  color: var(--rb-lav);
-}
-/* ---------------------------------------------------------------------------
-   Site nav on narrow phones. The clone kept a 44px search button, a 44px
-   burger and a 20px wordmark next to the CTA, which pushed the bar 32px past
-   a 375px viewport. Shrink the chrome instead of hiding any link.
---------------------------------------------------------------------------- */
-@media (max-width: 420px) {
-  .site-navigation._nav_rcbuc_4 ._bar_rcbuc_37 {
-    gap: 8px;
-    padding: 0 12px;
+
+@media (max-width: 1040px) {
+  .rb-gh-layout {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .site-navigation._nav_rcbuc_4 ._brand_rcbuc_39 {
-    gap: 8px;
-    font-size: 17px;
+  .rb-gh-sidebar {
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: center;
+    gap: 8px 14px;
   }
-  .site-navigation._nav_rcbuc_4 ._brand_rcbuc_39 img {
-    width: 26px;
-    height: 26px;
+  .rb-gh-avatar {
+    grid-row: span 2;
+    width: 64px;
   }
-  .site-navigation._nav_rcbuc_4 ._actions_rcbuc_63 {
-    gap: 4px;
+  .rb-gh-follow,
+  .rb-gh-bio,
+  .rb-gh-meta,
+  .rb-gh-detail {
+    grid-column: 1 / -1;
   }
-  .site-navigation._nav_rcbuc_4 ._search_rcbuc_70,
-  .site-navigation._nav_rcbuc_4 ._burger_rcbuc_78 {
-    width: 40px;
-    height: 40px;
+  .rb-gh-pinned-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .site-navigation._nav_rcbuc_4 ._btn_rcbuc_64 {
-    height: 40px;
-    padding: 0 10px;
-    font-size: 11px;
-  }
-}
-
-@media (max-width: 340px) {
-  .site-navigation._nav_rcbuc_4 ._brand_rcbuc_39 {
-    gap: 6px;
-    font-size: 15px;
-  }
-  .site-navigation._nav_rcbuc_4 ._brand_rcbuc_39 img {
-    width: 24px;
-    height: 24px;
-  }
-  .site-navigation._nav_rcbuc_4 ._search_rcbuc_70,
-  .site-navigation._nav_rcbuc_4 ._burger_rcbuc_78 {
-    width: 36px;
-    height: 36px;
-  }
-  .site-navigation._nav_rcbuc_4 ._btn_rcbuc_64 {
-    height: 36px;
-    padding: 0 8px;
-    font-size: 10.5px;
-  }
-}
-
-/* ---------------------------------------------------------------------------
-   Poster pass: the landing page's flat Swiss surface on top of everything
-   above. Square corners everywhere, ink hairlines instead of soft shadows,
-   pale lavender blocks, one violet accent. Later in the file, so it wins over
-   the theme rules above without touching their layout fixes.
---------------------------------------------------------------------------- */
-.animate-fade-in *,
-.animate-fade-in *::before,
-.animate-fade-in *::after {
-  border-radius: 0 !important;
-}
-
-/* Masthead: paper sheet, ink rule, Unbounded wordmark. */
-.site-navigation._nav_rcbuc_4 {
-  --nav-bg: rgba(242, 238, 230, 0.94);
-  --nav-ink: #241f2e;
-  --nav-ink-2: #6c6478;
-  --nav-line: #241f2e;
-  --nav-hover: rgba(201, 193, 244, 0.55);
-  --nav-menu: #f8f5ee;
-  background: var(--nav-bg);
-  border-bottom: 1px solid #241f2e;
-}
-.site-navigation._nav_rcbuc_4 ._brand_rcbuc_39 {
-  font-family: "Unbounded", "Archivo", sans-serif;
-  font-size: 15px;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-.site-navigation._nav_rcbuc_4 ._btnSolid_rcbuc_68 {
-  background: #241f2e;
-  border-color: #241f2e;
-  color: #f7f4ee;
-}
-.site-navigation._nav_rcbuc_4 ._btnGhost_rcbuc_66:hover {
-  background: rgba(201, 193, 244, 0.55);
-}
-
-/* Panels and cards: a sheet of paper with an ink hairline, no glow. */
-.animate-fade-in :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) {
-  border: 1px solid var(--rb-frame);
-  box-shadow: none;
-}
-.animate-fade-in ._templateCard_81oiv_132 {
-  background: var(--rb-paper-2);
-  border: 1px solid var(--rb-frame) !important;
-  box-shadow: none !important;
-  transition: transform 0.15s, box-shadow 0.15s;
-}
-.animate-fade-in ._templateCard_81oiv_132:hover,
-.animate-fade-in ._templateCard_81oiv_132:focus-within,
-.animate-fade-in ._cardSelected_81oiv_140 {
-  transform: translateY(-4px);
-  box-shadow: 6px 6px 0 var(--rb-lav) !important;
-  border-color: var(--rb-frame) !important;
-}
-
-/* Display type: panel titles in the poster face, tracked caps, ink. */
-.animate-fade-in :is(._templatePanel_81oiv_109, ._previewPanel_81oiv_109) h2 {
-  font-family: "Unbounded", "Archivo", sans-serif;
-  font-size: clamp(1.15rem, 1.9vw, 1.5rem);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  text-transform: uppercase;
-}
-
-/* Primary action: the ink block from the landing hero, lavender offset on hover. */
-.animate-fade-in :is(._usernameInputWrap_81oiv_22 button, ._primaryAction_81oiv_25, ._architectureForm_81oiv_92 button[type="submit"], ._dialogPrimary_81oiv_191, ._exportFirstButton_81oiv_205, ._successUpgrade_81oiv_216 button) {
-  background: var(--rb-frame) !important;
-  border: 1px solid var(--rb-frame) !important;
-  color: #f7f4ee !important;
-  box-shadow: none !important;
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif !important;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  transition: transform 0.15s, box-shadow 0.15s;
-}
-.animate-fade-in :is(._usernameInputWrap_81oiv_22 button, ._primaryAction_81oiv_25, ._architectureForm_81oiv_92 button[type="submit"], ._dialogPrimary_81oiv_191, ._exportFirstButton_81oiv_205, ._successUpgrade_81oiv_216 button):hover {
-  background: var(--rb-frame) !important;
-  border-color: var(--rb-frame) !important;
-  transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 var(--rb-lav) !important;
-}
-
-/* Filter chips: framed by ink, active one is a lavender block with ink text. */
-.animate-fade-in ._filters_81oiv_125 button {
-  background: transparent;
-  border: 1px solid var(--rb-line);
-  color: var(--rb-ink);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.animate-fade-in ._filters_81oiv_125 button:hover {
-  background: rgba(201, 193, 244, 0.45) !important;
-  border-color: var(--rb-frame) !important;
-  color: var(--rb-ink) !important;
-}
-.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128,
-.animate-fade-in ._filters_81oiv_125 ._filterActive_81oiv_128:hover {
-  background: var(--rb-lav) !important;
-  border-color: var(--rb-frame) !important;
-  color: var(--rb-ink) !important;
-}
-.animate-fade-in ._swatches_81oiv_299 button i {
-  border: 1px solid var(--rb-frame);
-}
-
-/* Fields: paper fill, ink hairline, lavender focus rule. */
-.animate-fade-in :is(._searchBox_81oiv_119, ._usernameInputWrap_81oiv_22) {
-  background: var(--rb-paper-2);
-  border: 1px solid var(--rb-frame);
-}
-.animate-fade-in ._searchBox_81oiv_119:focus-within {
-  border-color: var(--rb-frame);
-  box-shadow: 0 0 0 2px var(--rb-lav);
-}
-
-/* Accent text and marks: violet, never the pale fill. */
-.animate-fade-in :is(._readyState_81oiv_177, ._templateCount_81oiv_117, ._previewMeta_81oiv_117) {
-  color: var(--rb-lav-deep);
-}
-.animate-fade-in ._liveDot_81oiv_171 {
-  background: var(--rb-lav-deep) !important;
-  box-shadow: 0 0 0 4px rgba(122, 99, 216, 0.16) !important;
-}
-._captionCornerTag ._micrographicMark,
-._micrographicFooter ._micrographicMark {
-  color: var(--rb-lav-deep);
-}
-
-/* Preview frame: ink hairline around the README sheet. */
-.animate-fade-in ._previewFrame_81oiv_172 {
-  border: 1px solid var(--rb-frame);
-}
-
-/* Card chrome that still carried the clone's forest green. */
-.animate-fade-in ._saveButton_81oiv_305 {
-  background: rgba(36, 31, 46, 0.86);
-  border: 1px solid rgba(36, 31, 46, 0.9);
-  color: #f7f4ee;
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.animate-fade-in ._saveButton_81oiv_305:hover {
-  background: var(--rb-lav-deep);
-  border-color: var(--rb-lav-deep);
-}
-.animate-fade-in ._saveInline_81oiv_305 {
-  background: transparent;
-  border: 1px solid var(--rb-frame);
-  color: var(--rb-ink);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.animate-fade-in ._saveInline_81oiv_305:hover {
-  background: rgba(201, 193, 244, 0.5);
-}
-.animate-fade-in ._newThisWeek_81oiv_356 {
-  background: var(--rb-lav);
-  color: var(--rb-ink) !important;
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-/* "More like this" tiles: paper sheets with ink hairlines, not glass. */
-.animate-fade-in ._relatedList_81oiv_305 button {
-  background: var(--rb-paper-2);
-  border: 1px solid var(--rb-line);
-  color: var(--rb-ink);
-  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-}
-.animate-fade-in ._relatedList_81oiv_305 button:hover {
-  background: rgba(201, 193, 244, 0.5);
-  border-color: var(--rb-frame);
 }
