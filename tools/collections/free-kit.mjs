@@ -13,6 +13,7 @@ import {
   grouped, pctOf, weekRows, weekTotals, mix, rect, circle, line, path, text, label, open,
   page, clampLines, ellipsise, formatCompact, levelFill,
 } from "./_scene.mjs";
+import { contrast, luminance } from "../section-kit/tokens.mjs";
 
 export const HERO = 430;
 export const ABOUT = 156;
@@ -24,20 +25,38 @@ export const ACT = 288;
 /* ------------------------------------------------------------------ *
  * Palette — the theme tokens with a world-specific paper tint
  * ------------------------------------------------------------------ */
+/** Mute that clears `min` against the lightest ground it will sit on. */
+function legible(fg, grounds, to, min) {
+  const ground = grounds.reduce((a, b) => (luminance(a) >= luminance(b) ? a : b));
+  if (contrast(fg, ground) >= min) return fg;
+  let lo = 0;
+  let hi = 1;
+  for (let i = 0; i < 14; i += 1) {
+    const mid = (lo + hi) / 2;
+    if (contrast(mix(fg, to, mid), ground) >= min) hi = mid;
+    else lo = mid;
+  }
+  return mix(fg, to, hi);
+}
+
 export function paletteOf(spec, variant, theme) {
   // The caller's theme wins; spec.theme is only the world's own default. Without
   // this, a request for any other theme silently drew in the spec's palette.
   const c = tokensFor(theme ?? spec.theme, variant);
   const light = variant === "light";
+  // The paper tint is a dark ground: applied in the light variant it mixed the
+  // theme's white surface 10% toward a near-black hex, so light renders stayed
+  // dark. Light takes the theme's own surface instead.
+  const paper = !light && spec.paper ? mix(c.surface, spec.paper, 0.9) : c.surface;
+  const panel = light ? mix(c.panel, "#ffffff", 0.45) : mix(c.panel, "#15131a", 0.4);
   return {
     light,
-    // The paper tint is a dark ground: applied in the light variant it mixed the
-    // theme's white surface 10% toward a near-black hex, so light renders stayed
-    // dark. Light takes the theme's own surface instead.
-    paper: !light && spec.paper ? mix(c.surface, spec.paper, 0.9) : c.surface,
-    panel: light ? mix(c.panel, "#ffffff", 0.45) : mix(c.panel, "#15131a", 0.4),
+    paper,
+    panel,
     ink: c.ink,
-    muted: c.muted,
+    // Two light ramps (ember) land muted under 4.5:1 on their own surface; the
+    // theme accent cannot carry body text, so muted is the one that has to move.
+    muted: light ? legible(c.muted, [paper, panel], c.ink, 4.5) : c.muted,
     rule: mix(c.panel, c.ink, light ? 0.26 : 0.2),
     accent: c.accent,
     second: c["accent-2"],
@@ -382,7 +401,9 @@ const MOTIFS = {
  * ------------------------------------------------------------------ */
 function heroBox(spec) {
   if (spec.heroLayout === "band") return { x: PAD, y: 58, w: W - PAD * 2, h: 148 };
-  if (spec.heroLayout === "poster") return { x: PAD, y: 74, w: W - PAD * 2, h: 196 };
+  // Poster keeps the motif in the upper band only: at h 196 the box reached y 270,
+  // under the poster's 52px name, so the motif's bars drew through the letters.
+  if (spec.heroLayout === "poster") return { x: PAD, y: 74, w: W - PAD * 2, h: 166 };
   return spec.side === "right" ? { x: PAD, y: 78, w: 388, h: 224 } : { x: 452, y: 78, w: 396, h: 224 };
 }
 
@@ -399,15 +420,15 @@ export function heroPanel(spec, profile, variant, theme) {
   const name = nameOf(profile);
   const bio = clampLines(clean(profile.bio, "No bio on file; the numbers below do the talking."), 380, 10, 2);
   const typeX = spec.heroLayout === "band" || spec.heroLayout === "poster" ? PAD : spec.side === "right" ? 452 : PAD;
-  const nameY = spec.heroLayout === "band" ? 276 : spec.heroLayout === "poster" ? 342 : 168;
+  const nameY = spec.heroLayout === "band" ? 276 : spec.heroLayout === "poster" ? 292 : 168;
   const nameSize = spec.heroLayout === "poster" ? 52 : spec.heroLayout === "band" ? 44 : 38;
 
   body.push(art);
   if (motion.el) body.push(motion.el);
 
   if (spec.heroLayout === "poster") {
-    body.push(text(PAD, 96, "A PROFILE IN ONE PLACE", { size: 7, fill: p.muted, spacing: 2.2 }));
-    body.push(text(PAD, 168, ellipsise(name, 800, nameSize).text, { size: nameSize, family: SANS, weight: 700, fill: p.ink, spacing: -1.6 }));
+    body.push(text(PAD, 62, "A PROFILE IN ONE PLACE", { size: 7, fill: p.muted, spacing: 2.2 }));
+    body.push(text(PAD, nameY, ellipsise(name, 800, nameSize).text, { size: nameSize, family: SANS, weight: 700, fill: p.ink, spacing: -1.6 }));
   } else {
     body.push(text(typeX, nameY, ellipsise(name, spec.heroLayout === "band" ? 780 : 390, nameSize).text, { size: nameSize, family: SANS, weight: 700, fill: p.ink, spacing: -0.8 }));
   }
@@ -420,13 +441,17 @@ export function heroPanel(spec, profile, variant, theme) {
     ["THIS YEAR", grouped(yearTotal(profile))],
     ["FOLLOWERS", formatCompact(num(profile, "followers"))],
   ];
+  // Poster draws its name at y=168 and its handle/bio block from nameY=342, so
+  // counters at 380 landed on the bio lines (386/399). They sit between the two.
   const cyTop = spec.heroLayout === "poster" ? 380 : 356;
   counters.forEach(([k, v], i) => {
     const x = typeX + i * (spec.heroLayout === "band" ? 200 : 96);
     body.push(text(x, cyTop, v, { size: spec.heroLayout === "band" ? 24 : 19, family: SANS, weight: 700, fill: i === 2 ? p.accent : p.ink }));
     body.push(text(x, cyTop + 13, k, { size: 6, fill: p.muted, spacing: 1.6 }));
   });
-  body.push(text(W - PAD, HERO - 16, `${langs.length} languages · ${num(profile, "streak")} day streak`, { size: 7, fill: p.muted, anchor: "end", opacity: 0.75 }));
+  // page() already ends its handle line at (W - PAD, HERO - 16); this was drawn at
+  // the same baseline and anchor, so the two superimposed in every hero.
+  body.push(text(PAD, HERO - 16, `${langs.length} languages · ${num(profile, "streak")} day streak`, { size: 7, fill: p.muted, opacity: p.light ? 1 : 0.75 }));
 
   return `${open(W, HERO, `${name}: ${spec.label} — ${num(profile, "totalRepos")} repositories, ${num(profile, "totalStars")} stars, ${yearTotal(profile)} contributions this year, ${langs.length} languages, ${num(profile, "followers")} followers`)}${body.join("")}</svg>`;
 }

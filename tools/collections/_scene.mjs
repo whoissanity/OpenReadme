@@ -138,7 +138,9 @@ export function page(p, { H, width = W, label: cap, handle, radius = 14 }) {
     rect(0.5, 0.5, width - 1, H - 1, p.paper, `rx="${radius}"`),
     rect(0.5, 0.5, width - 1, H - 1, "none", `rx="${radius}" stroke="${p.rule}"`),
     label(PAD, 34, cap, p),
-    text(width - PAD, H - 16, `github.com/${handle}`, { size: 8.5, fill: p.muted, anchor: "end", opacity: 0.7 }),
+    // Dimming muted text is a dark-ground device: at 0.7 on a light page it drops
+    // to 2.9:1. `p.light` is set only by the free kit's palette.
+    text(width - PAD, H - 16, `github.com/${handle}`, { size: 8.5, fill: p.muted, anchor: "end", opacity: p.light ? 1 : 0.7 }),
   ].join("");
 }
 

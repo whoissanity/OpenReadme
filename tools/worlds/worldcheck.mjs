@@ -12,16 +12,16 @@
  * and structure only, because it never reaches the README assembly.
  */
 import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { panelsFor, panelFor, themeFor, ALL_WORLD_IDS } from "../collections/panels-registry.mjs";
 import { PLACEHOLDER } from "../collections/_placeholder.mjs";
+import { THEMES, tokensFor } from "../section-kit/tokens.mjs";
 
 const ROOT = process.cwd();
 const COLLECTIONS = join(ROOT, "tools", "collections");
 const BUILDER = join(ROOT, "src", "data", "readmeBuilder.ts");
 const SIZE_CAP = 250 * 1024;
-/** Two palettes far enough apart that a theme-blind renderer cannot pass by luck. */
-const THEMES = ["github-dark", "neon"];
 
 const CANVAS_FILES = readdirSync(COLLECTIONS)
   .filter((file) => /^collection-[a-z]+\.mjs$/.test(file))
@@ -96,14 +96,6 @@ function resolve(id) {
 function themeHint(source, id) {
   const block = new RegExp(`\\* \\d+\\. [^\\n]*\\(\\w+ · (\\w+)`).exec(source);
   return block ? block[1] : "github-dark";
-}
-
-function renderOne(target, profile, variant = "dark") {
-  if (target.shape === "single-canvas") {
-    const mod = target.mod ??= null;
-    return target.render(profile, target.theme, variant);
-  }
-  return target.render(profile, target.theme, variant);
 }
 
 async function loadCanvas(target) {
@@ -236,17 +228,36 @@ async function check(id) {
   add("size:budget", biggest <= SIZE_CAP, `${(biggest / 1024).toFixed(1)} KB of ${SIZE_CAP / 1024} KB`);
 
   if (target.shape === "multi-panel") {
-    // A world that ignores the theme it is asked for renders the right structure in
-    // the wrong palette — free-kit did exactly that until the theme was threaded
-    // through, so this asserts the palette actually moves, not just that it renders.
-    const themed = (theme) => worldPanels(id, theme).map((unit) => unit.run(PLACEHOLDER, "dark")).join("\n");
-    let swapBad = null;
-    try {
-      if (themed(THEMES[0]) === themed(THEMES[1])) swapBad = `identical output under ${THEMES[0]} and ${THEMES[1]}`;
-    } catch (error) {
-      swapBad = `threw ${error.message}`;
+    // The full theme matrix: render under every theme the project ships and hash
+    // each result. A world that never paints with a slot a theme changes renders
+    // two themes byte-identically — halloween and autumn differ only in accent-2,
+    // so a world that ignores accent-2 collapses them. This replaces the old
+    // two-theme swap check, which is a strict subset of it.
+    const byTheme = new Map();
+    let matrixBad = null;
+    for (const theme of THEMES) {
+      let text;
+      try {
+        text = worldPanels(id, theme).map((unit) => unit.run(PLACEHOLDER, "dark")).join("\n");
+      } catch (error) {
+        matrixBad = `threw on ${theme}: ${error.message}`;
+        break;
+      }
+      const key = createHash("sha1").update(text).digest("hex");
+      if (!byTheme.has(key)) byTheme.set(key, []);
+      byTheme.get(key).push(theme);
     }
-    add("theme:swap", !swapBad, swapBad ?? `${THEMES[0]} differs from ${THEMES[1]}`);
+    const dupes = [...byTheme.values()].filter((group) => group.length > 1);
+    const detail = matrixBad ?? (dupes.length
+      ? dupes.map((group) => {
+        const [a, b] = group;
+        const left = tokensFor(a, "dark");
+        const right = tokensFor(b, "dark");
+        const slots = Object.keys(left).filter((slot) => left[slot] !== right[slot]);
+        return `${group.join(" = ")}${slots.length === 1 ? ` (only ${slots[0]} differs — ${slots[0]} never painted)` : ""}`;
+      }).join(", ")
+      : `${THEMES.length} themes, all distinct`);
+    add("theme:matrix", !matrixBad && dupes.length === 0, detail);
 
     const assembly = assemblyCheck(id);
     add("assembly:picture", assembly.ok, assembly.detail);
