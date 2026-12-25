@@ -1,0 +1,21 @@
+{
+  "id": "rpg",
+  "genre": "rpg",
+  "label": "Character Sheet",
+  "kicker": "no rolls, real numbers",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A tabletop character sheet: six ability scores from real counts, a proficiency list of languages, and an inventory of repos with rarity tied to stars.",
+  "tagline": "roll for deployment",
+  "images": [
+    "image 1: a printed fantasy character sheet on parchment, a green knight illustration on the right, tidy boxed fields for attributes, equipment, coins and spells, all in a warm serif with thin black rules",
+    "image 2: a photo of a sheet printed on translucent paper over a stained-glass tree, six pentagon ability boxes labelled Strength to Wisdom, Heart saves marked with small hearts, hexagonal coin slots for CP SP GP PP, and a weapons table",
+    "image 3: a clean modern sheet, a header row of CHARACTER NAME, PLAYER NAME, CAMPAIGN, RACE, ORIGINS, CLASS, a left column of ability boxes from STR to CHA, a SAVES column, a long SKILLS list, exhaustion levels and carrying capacity"
+  ],
+  "notes": "Material: a tabletop role-playing character sheet printed on parchment, filled in by hand with data instead of rolls. Not `statcard` (a trading card with bars) and not `ballot` (a paper form): this is the sheet a player keeps, so its unit is the ability box, the proficiency dot and the inventory line. Palette from image 1 and image 2: parchment #f1e5c9, sheet ink #2b2018, a red plate for rarity and the strength block from the theme accent, and a green plate for the proficiency squares from the theme second, so the twenty-theme matrix still paints two accents. Composition from image 1 and image 3: a header row of boxed fields for the character name, the player, the campaign and the level; six ability boxes in two rows of three, each with the score, its modifier and the real count it was derived from; a proficiency list of six languages with a filled square for ten percent or more and the real share; a framed character portrait with the class from the top language; an inventory table of the three most-starred repositories with item, type, rarity and stars; a rarity ladder and the full-bar scale along the foot. Data: STR is total stars on 100,000, DEX is commits this year on 5,000, CON is the day streak on 100, INT is languages with a real share on 8, WIS is followers on 50,000, CHA is repositories on 300. A score is 3 plus the fraction of the full bar times 15, so it runs 3 to 18 and 18 means the bar is full; the modifier is the score's real modifier. Rarity is a real star count on a stated ladder. Nothing is rolled. Static: a printed sheet does not move, so nothing animates. Light print is the same sheet on cleaner stock #f7eed9."
+}

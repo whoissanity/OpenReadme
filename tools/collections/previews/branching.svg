@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="Git branch graph for Anthony Fu: 3999 commits">
 <rect width="1586" height="992" fill="#0d1117"/>
-<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e6edf3">git graph — Anthony Fu</text>
+<text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e6edf3">Anthony Fu</text>
 <text x="56" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8b949e">3999 commits · TypeScript · JavaScript · Vue · Markdown</text>
 <rect x="56" y="104" width="120" height="3" fill="#00e676"/>
-<text x="80" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#00e676" font-weight="600">main</text>
-<text x="80" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#00e676" font-weight="600">you/experiments</text>
+<text x="80" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#00e676" font-weight="600">main</text>
+<text x="80" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#00e676" font-weight="600">you/experiments</text>
 <path d="M 81 320 C 81 320, 86 314, 86 320" fill="none" stroke="#00e676" stroke-width="1.2"/>
-<circle cx="86" cy="320" r="4" fill="#00e676"/><text x="94" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#8b949e">v1</text>
+<circle cx="86" cy="320" r="4" fill="#00e676"/><text x="94" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">v1</text>
 <path d="M 86 320 C 86 345.9735537761716, 91 339.9735537761716, 91 345.9735537761716" fill="none" stroke="#00e676" stroke-width="1.2"/>
 <circle cx="91" cy="345.9735537761716" r="4" fill="#00e676"/>
 <path d="M 91 345.9735537761716 C 91 362.87379795449243, 96 356.87379795449243, 96 362.87379795449243" fill="none" stroke="#00e676" stroke-width="1.2"/>
@@ -186,7 +186,7 @@
 <path d="M 526 346.24151114731615 C 526 320.3254523919929, 531 314.3254523919929, 531 320.3254523919929" fill="none" stroke="#00e676" stroke-width="1.2"/>
 <circle cx="531" cy="320.3254523919929" r="4" fill="#00e676"/>
 <path d="M 531 320.3254523919929 C 531 294.2957037528224, 536 288.2957037528224, 536 294.2957037528224" fill="none" stroke="#00e676" stroke-width="1.2"/>
-<circle cx="536" cy="294.2957037528224" r="4" fill="#00e676"/><text x="544" y="298.2957037528224" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#8b949e">v2</text>
+<circle cx="536" cy="294.2957037528224" r="4" fill="#00e676"/><text x="544" y="298.2957037528224" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">v2</text>
 <path d="M 536 294.2957037528224 C 536 277.2452053100374, 541 271.2452053100374, 541 277.2452053100374" fill="none" stroke="#00e676" stroke-width="1.2"/>
 <circle cx="541" cy="277.2452053100374" r="4" fill="#00e676"/>
 <path d="M 541 277.2452053100374 C 541 275.13018671562304, 546 269.13018671562304, 546 275.13018671562304" fill="none" stroke="#00e676" stroke-width="1.2"/>
@@ -366,7 +366,7 @@
 <path d="M 976 319.34911150715885 C 976 345.4337520385364, 981 339.4337520385364, 981 345.4337520385364" fill="none" stroke="#00e676" stroke-width="1.2"/>
 <circle cx="981" cy="345.4337520385364" r="4" fill="#00e676"/>
 <path d="M 981 345.4337520385364 C 981 362.63365124921273, 986 356.63365124921273, 986 362.63365124921273" fill="none" stroke="#00e676" stroke-width="1.2"/>
-<circle cx="986" cy="362.63365124921273" r="4" fill="#00e676"/><text x="994" y="366.63365124921273" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#8b949e">v3</text>
+<circle cx="986" cy="362.63365124921273" r="4" fill="#00e676"/><text x="994" y="366.63365124921273" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8b949e">v3</text>
 <path d="M 986 362.63365124921273 C 986 364.94038950069137, 991 358.94038950069137, 991 364.94038950069137" fill="none" stroke="#00e676" stroke-width="1.2"/>
 <circle cx="991" cy="364.94038950069137" r="4" fill="#00e676"/>
 <path d="M 991 364.94038950069137 C 991 351.5481567564548, 996 345.5481567564548, 996 351.5481567564548" fill="none" stroke="#00e676" stroke-width="1.2"/>

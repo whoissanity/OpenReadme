@@ -1,0 +1,78 @@
+{
+  "id": "y2k-terminal",
+  "genre": "y2k",
+  "label": "Y2K Desktop",
+  "kicker": "insert disk",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "bio": "Builds small desktop tools that survive a crashed install.",
+  "location": "Berlin",
+  "company": "",
+  "theme": "dracula",
+  "paper": "#07030d",
+  "motif": "disc",
+  "heroLayout": "y2k",
+  "side": "left",
+  "panels": {
+    "hero": "desktop",
+    "about": "toolbar",
+    "skills": "drivers",
+    "activity": "readout",
+    "connect": "connect"
+  },
+  "noun": "window",
+  "animated": true,
+  "motion": {
+    "hero": "blink",
+    "skills": null,
+    "activity": "blink"
+  },
+  "caption": "A desktop that boots into the profile: windows, popups and the year behind the chrome.",
+  "tagline": "crash, then read",
+  "stack": [
+    [
+      "TypeScript",
+      42
+    ],
+    [
+      "C++",
+      23
+    ],
+    [
+      "Rust",
+      20
+    ],
+    [
+      "Shell",
+      15
+    ]
+  ],
+  "projects": [
+    [
+      "shell-dock",
+      "A window manager for one screen, written to survive a reboot.",
+      "C++"
+    ],
+    [
+      "popup-lab",
+      "Dialog boxes that show a real number instead of nagging.",
+      "TypeScript"
+    ],
+    [
+      "cd-reader",
+      "Reads a disk image and prints its table of contents.",
+      "Rust"
+    ],
+    [
+      "scanline-css",
+      "A texture layer that never eats text contrast.",
+      "Shell"
+    ]
+  ],
+  "images": [
+    "collage 2: violet-magenta glitch page — cascading fake system dialogs, cracked CD, upside-down desktop icons, black-violet ground",
+    "collage 3: cold cyan Y2K page — a media-player window, thin scanline texture, holographic CD sheen"
+  ],
+  "notes": "Windows-98-style chrome redrawn from scratch: title bar, close box, menu row, status bar, taskbar. Not a terminal — plain-terminal and stock-ticker are command lines. Palette is violet-magenta on black (collage 2) with a single icy cyan reserved for the disc sheen, the scanline and one counter bar; the cold cyan page is the secondary reference for texture only. No trademarked UI, no invented error codes or visitor counts: the popups show repos, stars and streak."
+}

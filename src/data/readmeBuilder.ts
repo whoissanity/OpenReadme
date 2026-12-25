@@ -1,5 +1,6 @@
 import raw from "./readme-templates.json";
 import freeWorldsRaw from "./free-worlds.json";
+import { sampleProfile, sampleUsername } from "./sampleProfile";
 
 /**
  * The README Studio catalog, taken verbatim from the site's own data endpoint
@@ -74,8 +75,7 @@ type Payload = {
 
 const payload = raw as unknown as Payload;
 
-export const sampleUsername = payload.username;
-export const sampleProfile = payload.profile;
+export { sampleUsername, sampleProfile } from "./sampleProfile";
 
 const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
 
@@ -846,7 +846,8 @@ type FreeWorld = {
   category: TemplateCategory;
   theme: string;
   animated: boolean;
-  panels: { hero: string; about: string; skills: string; activity: string };
+  // `connect` is optional: a world that names one closes on it.
+  panels: { hero: string; about: string; skills: string; activity: string; connect?: string };
   noun: string;
   caption: string;
   tagline: string;
@@ -864,7 +865,9 @@ function freeWorld(w: FreeWorld): ReadmeTemplate {
     id: w.id,
     label: w.label,
     description: w.description,
-    source: base?.source ?? "gitskins",
+    // Worlds made by the press (tools/worlds/press.mjs) have no capture behind
+    // them; they are ours, not an upstream port.
+    source: base?.source ?? "readmeskins",
     remixable: true,
     madeWith: base?.madeWith ?? [],
     saves: Math.max(base?.saves ?? 0, w.saves),
@@ -882,6 +885,9 @@ function freeWorld(w: FreeWorld): ReadmeTemplate {
       batch4Cards(w.noun).map((alt, i) => worldPicture(w.id, `card-0${i + 1}`, alt, "49")).join(" "),
       worldPicture(w.id, w.panels.skills, batch4Alt.skills),
       worldPicture(w.id, w.panels.activity, batch4Alt.activity),
+      ...(w.panels.connect
+        ? [worldPicture(w.id, w.panels.connect, `${w.label} connect: @${sampleUsername}, github.com/${sampleUsername}, ${sampleProfile.followers} followers, ${sampleProfile.following} following, ${sampleProfile.pinnedRepos.length} pinned repositories`)]
+        : []),
       `<sub>${w.label} · ${w.tagline} · made with <a href="/readme-builder">ReadmeSkins</a></sub>`,
     ].join("\n\n"),
     sections: [

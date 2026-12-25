@@ -1,0 +1,21 @@
+{
+  "id": "fire-lookout",
+  "genre": "lookout",
+  "label": "Fire Lookout Logbook",
+  "kicker": "spotter tower · sighting map",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A fire lookout logbook: every pinned repository is a sighting from the tower, mapped by bearing with its real stars, forks and last push in the watch log.",
+  "tagline": "every sighting is a repo",
+  "images": [
+    "image 1: a labelled mine cross-section on a cream plate, a headframe, shafts and levels with red leader lines to names such as Drifts, Stope and Ore body",
+    "image 2: a flat diagram of a mine in section, a red headframe over a black main shaft, horizontal black levels and an orange ore body",
+    "image 3: a coloured types-of-mines plate on white, a hoist house, a vertical shaft, a slope mine and labelled levels, drifts and stopes"
+  ],
+  "notes": "Material: a printed fire lookout logbook sheet from a spotter tower, cream paper stock with a hairline frame, a sighting map with range rings and a compass ring, a fire lookout tower at the centre, flat plumes for the sightings and a paper watch log. The three attached references are mine cross-section diagrams, not fire lookout material: no mine, shaft, level, drift, headframe or ore word is drawn, and only their labelled-plate feel (a flat technical diagram with a key and a title block) informed the sheet layout. Not `cave` (a speleology cross-section) and not `ski` (a graded snow slope with runs): this is a tower map where each pinned repository is a sighting with a bearing, a plume and a row in the log. Palette: cream paper #efe5cf with a lighter log sheet #faf4e4 and dark brown ink #241c14 in the light variant, night forest #121612 with a lifted sheet #1b231c and cream ink #f2ecdd in the dark variant; a fixed fire orange #c2410c light, #fb923c dark for the plumes, the tower roof and the sighting markers. The theme accent and second are the two log print colours: the accent paints the bearing rays, the meter fill, the bar chart and the handle line; the second paints the pennant, the smoke stroke on each plume, the peak week bar and the alternate signal pennants, so every one of the twenty themes paints two colours. Composition: the hero carries the profile name, handle and bio at the top left and a lookout station box at the top right with the baked avatar portrait in a medallion; below is the sighting map, a framed plate with a top strip, faint ridge contours, four range rings at 5,000, 10,000, 15,000 and 20,000 stars, a compass ring with degree ticks and cardinal letters, and the spotter tower at the origin; each pinned repository is one ray in the accent colour from the tower, its length linear in the real star count at one ring per 5,000 stars (clamped to 26 units for the smallest), its stroke width linear in the real fork count, ending in a flat plume and a numbered marker 01 to 04; a sighting log column on the right lists four entries with the numbered marker, repository name, real stars, forks, language, bearing in degrees and last push; the title block at the bottom has real total stars, commits this year, followers, repositories and last push. Lower panels: about is the station roster with a compass tick ring around the portrait and four real meters; card is one sighting with a pocket dial, bearing, real stars, forks and last push, and a meter where a full bar is 50,000 stars; skills is the fireline key, one signal pennant and a 20-cell bar per language with one cell per 5 percent of real code share; activity is the watch log, 26 weekly bars from the real commit counts with the peak week marked; connect is the lookout gate with the handle, address, totals and the tower on its ridge. Every number on every panel comes from the profile. Data mapping: the fixed bearings 296, 338, 28 and 66 degrees are layout positions only and carry no personal data; the ray length, ray width, stars, forks, language, dates, shares and weekly counts are real profile values. Aria labels carry the same real numbers."
+}

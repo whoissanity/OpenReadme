@@ -1,0 +1,20 @@
+{
+  "id": "wanted",
+  "genre": "wanted",
+  "label": "Wanted Poster",
+  "kicker": "dead or alive",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A wanted poster: a mugshot, a reward counted in stars, and the last commit printed as the last sighting.",
+  "tagline": "one dollar a star",
+  "images": [
+    "image 1: an aged parchment wanted poster, WANTED in rust-red slab caps with a star either side of DEAD OR ALIVE, a double rule frame around a mugshot with height lines and numbers down the left margin, the figure holding a cream placard with a marker name, then $5000 REWARD in slab caps and a small site line at the foot",
+    "image 2: the same poster with a different face, the same rust masthead, the same height lines, the same placard, the same $5000 REWARD and site line, so the layout is a fixed sheet and only the portrait changes"
+  ],
+  "notes": "Material: a bounty poster printed on aged paper and pinned to a board, seen straight on. Not `pulp` (a newsstand comic cover), not `statcard` (a trading card) and not `ballot`/`subject` (a clean paper dossier): this one is cheap letterpress on a torn sheet, with rust ink and a mugshot. Palette from image 1: aged paper #e6d3ae, poster ink #241a12, a rust plate for the masthead and the reward from the theme accent, and a faded gold from the theme second for the seal and the plate chips, so the twenty-theme matrix still paints two accents. Composition from image 1 and image 2: WANTED across the top in heavy rust caps, a star on each side of DEAD OR ALIVE, one double-rule frame holding five ruled lines with a real count in each left margin, the portrait over the lines in an ink ring, a cream placard with the name in marker caps and the handle under it, then $<stars> REWARD in rust below the frame, a small line for the last sighting and the address, and the county name at the very foot. Data: the reward is the profile's real total stars at one dollar a star, the five ruled lines are the real stars, commits this year, followers, repositories and languages, the last sighting is the newest real push date and its repository, and the placard is the name and the handle. Static: a printed poster does not move, so nothing animates. Light print is the same poster on cleaner stock #f0e0c2 with the same rust plates. Texture: speckle, five foxing stains and darker edges, all drawn, never a bitmap."
+}

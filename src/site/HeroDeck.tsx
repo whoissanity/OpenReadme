@@ -2,16 +2,10 @@
 // different README worlds. Pick a world from the chips (or arrow keys),
 // shuffle, and the deck tilts toward the cursor.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { sampleProfile, sampleUsername } from "../data/readmeBuilder";
+import { sampleProfile, sampleUsername, type DeckWorld } from "../data/sampleProfile";
 import "./hero-deck.css";
 
-export interface DeckWorld {
-  id: string;
-  label: string;
-  category: string;
-  description: string;
-  preview: string;
-}
+export type { DeckWorld };
 
 const exact = new Intl.NumberFormat("en");
 

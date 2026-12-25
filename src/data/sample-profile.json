@@ -1,0 +1,93 @@
+{
+  "username": "antfu",
+  "profile": {
+    "name": "Anthony Fu",
+    "bio": "A ship in harbor is safe, but that is not what ships are built for.",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/11247099?u=5c092d3773a443e480a294f2b67aa39395982f46&v=4",
+    "location": "Gifu, Japan",
+    "company": "@vercel | @nuxt",
+    "followers": 40817,
+    "following": 391,
+    "totalContributions": 3999,
+    "totalStars": 62958,
+    "totalRepos": 242,
+    "languages": [
+      { "name": "TypeScript", "color": "#3178c6", "percentage": 41 },
+      { "name": "JavaScript", "color": "#f1e05a", "percentage": 29 },
+      { "name": "Vue", "color": "#41b883", "percentage": 18 },
+      { "name": "Markdown", "color": "#083fa1", "percentage": 6 },
+      { "name": "HTML", "color": "#e34c26", "percentage": 3 },
+      { "name": "CSS", "color": "#663399", "percentage": 2 },
+      { "name": "Astro", "color": "#ff5a03", "percentage": 0 },
+      { "name": "Svelte", "color": "#ff3e00", "percentage": 0 }
+    ],
+    "pinnedRepos": [
+      {
+        "name": "vitest",
+        "description": "Next generation testing framework powered by Vite.",
+        "stars": 17448,
+        "forks": 2287,
+        "language": "TypeScript",
+        "url": "https://github.com/vitest-dev/vitest",
+        "languageColor": "#3178c6",
+        "homepage": "https://vitest.dev",
+        "pushedAt": "2026-11-25T11:43:43Z"
+      },
+      {
+        "name": "slidev",
+        "description": "Presentation Slides for Developers",
+        "stars": 49630,
+        "forks": 2285,
+        "language": "TypeScript",
+        "url": "https://github.com/slidevjs/slidev",
+        "languageColor": "#3178c6",
+        "homepage": "https://sli.dev",
+        "pushedAt": "2026-11-05T06:29:21Z"
+      },
+      {
+        "name": "unocss",
+        "description": "The instant on-demand atomic CSS engine.",
+        "stars": 18993,
+        "forks": 1024,
+        "language": "TypeScript",
+        "url": "https://github.com/unocss/unocss",
+        "languageColor": "#3178c6",
+        "homepage": "https://unocss.dev",
+        "pushedAt": "2026-11-25T11:03:12Z"
+      },
+      {
+        "name": "devtools",
+        "description": "Unleash Nuxt Developer Experience",
+        "stars": 3316,
+        "forks": 224,
+        "language": "TypeScript",
+        "url": "https://github.com/nuxt/devtools",
+        "languageColor": "#3178c6",
+        "homepage": "https://nuxt.com/modules/devtools",
+        "pushedAt": "2026-11-24T23:30:45Z"
+      },
+      {
+        "name": "vueuse",
+        "description": "Collection of essential Vue Composition Utilities for Vue 3",
+        "stars": 22406,
+        "forks": 2957,
+        "language": "TypeScript",
+        "url": "https://github.com/vueuse/vueuse",
+        "languageColor": "#3178c6",
+        "homepage": "https://vueuse.org",
+        "pushedAt": "2026-11-23T12:49:14Z"
+      },
+      {
+        "name": "devframe",
+        "description": "Framework-neutral foundation for building generic DevTools.",
+        "stars": 713,
+        "forks": 36,
+        "language": "TypeScript",
+        "url": "https://github.com/devframes/devframe",
+        "languageColor": "#3178c6",
+        "homepage": "https://devfra.me",
+        "pushedAt": "2026-11-19T03:28:04Z"
+      }
+    ]
+  }
+}

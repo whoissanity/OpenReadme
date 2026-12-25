@@ -1,7 +1,24 @@
 {
   "generatedFrom": "tools/collections/collection-*.mjs + tools/collections/free-worlds.mjs",
-  "count": 109,
+  "count": 141,
   "rows": [
+    {
+      "id": "arcade-scores",
+      "label": "Arcade Leaderboard",
+      "category": "creative",
+      "theme": "retro",
+      "material": "A CRT arcade screen: your repositories ranked by real stars, your streak blinking in the corner.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "screen",
+        "attract",
+        "card",
+        "cartridges",
+        "credits",
+        "coin"
+      ]
+    },
     {
       "id": "atlas-plate",
       "label": "Atlas Plate",
@@ -32,6 +49,40 @@
         "card",
         "stack",
         "uptime"
+      ]
+    },
+    {
+      "id": "backpage",
+      "label": "Back Page",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A comic back page: a house ad for the profile, three repo specials and an order coupon that lists only real counts.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "ad",
+        "house-ad",
+        "card",
+        "specials",
+        "order-log",
+        "coupon"
+      ]
+    },
+    {
+      "id": "battle-jacket",
+      "label": "Battle Vest",
+      "category": "creative",
+      "theme": "ocean",
+      "material": "A battle jacket seen from the back: one patch per repository, the biggest one for your top project.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "vest",
+        "lining",
+        "card",
+        "threads",
+        "wear",
+        "collar"
       ]
     },
     {
@@ -96,6 +147,40 @@
         "card",
         "evidence",
         "timeline"
+      ]
+    },
+    {
+      "id": "cave-survey",
+      "label": "Cave System Survey Map",
+      "category": "technical",
+      "theme": "autumn",
+      "material": "A cave system survey: every pinned repository is a chamber, the deeper chambers hold the most real stars, and every passage is drawn like a speleology cross-section.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "survey",
+        "notes",
+        "card",
+        "strata",
+        "depth-log",
+        "traverse"
+      ]
+    },
+    {
+      "id": "cockpit",
+      "label": "Flight Instrument Panel",
+      "category": "creative",
+      "theme": "midnight",
+      "material": "A cockpit panel: the altimeter counts your stars, the compass points at your top language, the horizon tilts with your last month of commits.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "dashboard",
+        "checklist",
+        "card",
+        "gauges",
+        "log",
+        "flightplan"
       ]
     },
     {
@@ -627,6 +712,23 @@
       ]
     },
     {
+      "id": "fire-lookout",
+      "label": "Fire Lookout Logbook",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A fire lookout logbook: every pinned repository is a sighting from the tower, mapped by bearing with its real stars, forks and last push in the watch log.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "tower",
+        "roster",
+        "card",
+        "fireline",
+        "watch-log",
+        "gate"
+      ]
+    },
+    {
       "id": "foil-pass",
       "label": "Laminate Card",
       "category": "creative",
@@ -691,6 +793,40 @@
       ]
     },
     {
+      "id": "gig-flyer",
+      "label": "Late Show",
+      "category": "creative",
+      "theme": "satan",
+      "material": "A xeroxed punk show flyer: your repositories are the lineup, and your busiest week is the date on the door.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "flyer",
+        "handbill",
+        "card",
+        "gear",
+        "year-wall",
+        "door"
+      ]
+    },
+    {
+      "id": "greenhouse",
+      "label": "Glasshouse",
+      "category": "creative",
+      "theme": "forest",
+      "material": "A terrarium cut in section: one plant per repository, tree rings for the year, a bloom on the busiest week.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "glasshouse",
+        "specimen",
+        "card",
+        "varieties",
+        "rings",
+        "colophon"
+      ]
+    },
+    {
       "id": "grid-district",
       "label": "Grid District",
       "category": null,
@@ -704,6 +840,22 @@
         "parcel",
         "zoning",
         "blocks"
+      ]
+    },
+    {
+      "id": "harbour-lights",
+      "label": "Harbour Lights",
+      "category": "creative",
+      "theme": "ocean",
+      "material": "A harbour at night: the boat is the profile, the cargo is the stack, and the tide is a real year of work.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "harbour",
+        "log",
+        "card",
+        "cargo",
+        "tides"
       ]
     },
     {
@@ -739,6 +891,40 @@
       ]
     },
     {
+      "id": "hive-frame",
+      "label": "Beekeeping Hive Frame",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A beekeeper's hive frame: every hex cell is one day of commits, filled cells show real activity density, and each pinned repository is a frame with its own comb.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "frame",
+        "keeper",
+        "card",
+        "nectar",
+        "comb-log",
+        "landing-board"
+      ]
+    },
+    {
+      "id": "icon-shelf",
+      "label": "Icon Shelf",
+      "category": "technical",
+      "theme": "ocean",
+      "material": "An old desktop icon shelf: every icon is a repo, and the counts sit in the status bar.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "desk",
+        "properties",
+        "card",
+        "disk-map",
+        "year-map",
+        "connect"
+      ]
+    },
+    {
       "id": "indie-hacker",
       "label": "Small Ship",
       "category": "creative",
@@ -755,6 +941,23 @@
       ]
     },
     {
+      "id": "ipa",
+      "label": "IPA Phonetic Chart",
+      "category": "technical",
+      "theme": "summer",
+      "material": "A phonetic chart: each language is a phoneme with its own symbol, its real share of your code, and a place in the mouth.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "chart",
+        "speaker",
+        "card",
+        "phonemes",
+        "utterance",
+        "gloss"
+      ]
+    },
+    {
       "id": "issue-one",
       "label": "Issue One",
       "category": null,
@@ -768,6 +971,40 @@
         "article",
         "contents",
         "issues"
+      ]
+    },
+    {
+      "id": "knit",
+      "label": "Knitting Chart",
+      "category": "creative",
+      "theme": "ocean",
+      "material": "A knitting chart: 26 rows of 7 stitches, one square per day, with a yarn key and a legend you can read.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "chart",
+        "yarn-key",
+        "card",
+        "stash",
+        "rows",
+        "care-card"
+      ]
+    },
+    {
+      "id": "lab-notebook",
+      "label": "Lab Notebook",
+      "category": "technical",
+      "theme": "minimal",
+      "material": "A lab notebook kept by hand: each language is an element on its own card, each repository a compound you made.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "page",
+        "marginalia",
+        "card",
+        "elements",
+        "log",
+        "signature"
       ]
     },
     {
@@ -819,6 +1056,40 @@
       ]
     },
     {
+      "id": "matchbook",
+      "label": "Matchbook Cover",
+      "category": "creative",
+      "theme": "retro",
+      "material": "A collector's row of matchbook covers: every pinned repository is its own matchbook, with a cover emblem from the repository name and the real stars, forks and last push printed on the cover.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "row",
+        "inside",
+        "card",
+        "heads",
+        "strike",
+        "strip"
+      ]
+    },
+    {
+      "id": "mission-patch",
+      "label": "Space Mission Patch",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "An embroidered mission patch: the profile is the crew patch, every pinned repository is a mission with its own patch design, and the GitHub join date is the launch date.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "patch",
+        "crew",
+        "card",
+        "threads",
+        "log",
+        "signal"
+      ]
+    },
+    {
       "id": "neon-blocks",
       "label": "Neon Blocks",
       "category": "creative",
@@ -832,6 +1103,22 @@
         "shopfront",
         "signs",
         "windows"
+      ]
+    },
+    {
+      "id": "neon-index",
+      "label": "Neon Index",
+      "category": "creative",
+      "theme": "neon",
+      "material": "A window onto the profile: one screen, a wireframe globe, and the year drawn as a grid.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "portal",
+        "brief",
+        "card",
+        "stack",
+        "year"
       ]
     },
     {
@@ -864,6 +1151,40 @@
         "star",
         "bands",
         "night-log"
+      ]
+    },
+    {
+      "id": "note-pyramid",
+      "label": "Perfume Note Pyramid",
+      "category": "creative",
+      "theme": "sunset",
+      "material": "A perfume note pyramid: your language stack is split into top, heart and base notes, each a real share of your code, with a flacon carrying your handle.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "pyramid",
+        "house",
+        "card",
+        "notes",
+        "sillage",
+        "label"
+      ]
+    },
+    {
+      "id": "observatory",
+      "label": "Night Almanac",
+      "category": "creative",
+      "theme": "midnight",
+      "material": "Your year as a night sky: every day a star, every repository a constellation, your best week a supernova.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "chart",
+        "legend",
+        "card",
+        "spectra",
+        "transits",
+        "ephemeris"
       ]
     },
     {
@@ -915,6 +1236,23 @@
       ]
     },
     {
+      "id": "pcb",
+      "label": "PCB Schematic",
+      "category": "technical",
+      "theme": "forest",
+      "material": "A circuit board: every pinned repository is a component wired to the profile chip by a copper trace as wide as its real stars.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "layout",
+        "silkscreen",
+        "card",
+        "bom",
+        "pulse",
+        "edge"
+      ]
+    },
+    {
       "id": "pixel-room",
       "label": "Pixel Den",
       "category": "creative",
@@ -948,6 +1286,23 @@
       ]
     },
     {
+      "id": "postage-sheet",
+      "label": "Postage Sheet",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A philatelic sheet: one perforated stamp per repository, its own tiny engraving, and a postmark dated from your last push.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "sheet",
+        "legend",
+        "card",
+        "denominations",
+        "cancels",
+        "postmark"
+      ]
+    },
+    {
       "id": "proof-sheet",
       "label": "Proof Sheet",
       "category": null,
@@ -961,6 +1316,23 @@
         "proof",
         "audit",
         "stamp"
+      ]
+    },
+    {
+      "id": "pulp",
+      "label": "Pulp Cover",
+      "category": "creative",
+      "theme": "sunset",
+      "material": "A pulp comic cover: halftone plates, a slanted masthead, and your most-starred repository as the cover story.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "cover",
+        "inside-cover",
+        "card",
+        "rogues",
+        "back-page",
+        "mail-order"
       ]
     },
     {
@@ -993,6 +1365,23 @@
         "entrant",
         "board",
         "laps"
+      ]
+    },
+    {
+      "id": "rail-timetable",
+      "label": "Rail Timetable Board",
+      "category": "creative",
+      "theme": "midnight",
+      "material": "A split-flap departure board: every pinned repository is a departure ranked by its real last push, with stars, forks, language and date set in flap tiles.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "board",
+        "platform",
+        "card",
+        "services",
+        "activity-log",
+        "ticket"
       ]
     },
     {
@@ -1041,6 +1430,23 @@
         "leg",
         "splits-panel",
         "lap-log"
+      ]
+    },
+    {
+      "id": "rpg",
+      "label": "Character Sheet",
+      "category": "creative",
+      "theme": "summer",
+      "material": "A tabletop character sheet: six ability scores from real counts, a proficiency list of languages, and an inventory of repos with rarity tied to stars.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "sheet",
+        "background",
+        "card",
+        "proficiencies",
+        "sessions",
+        "party"
       ]
     },
     {
@@ -1127,6 +1533,57 @@
       ]
     },
     {
+      "id": "ski-trail-map",
+      "label": "Ski Trail Map",
+      "category": "creative",
+      "theme": "winter",
+      "material": "A ski trail map: every pinned repository is a run, graded green, blue or black by its real star count, and the widest runs carry the most real forks.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "trail",
+        "patrol",
+        "card",
+        "piste",
+        "snow-ridge",
+        "trailhead"
+      ]
+    },
+    {
+      "id": "sonar",
+      "label": "Sonar Screen",
+      "category": "technical",
+      "theme": "matrix",
+      "material": "A sonar screen: every repository is a blip, its distance is how long since you last pushed, and every week of commits is a ping on the rim.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "scope",
+        "contact",
+        "card",
+        "bands",
+        "sweeps",
+        "station"
+      ]
+    },
+    {
+      "id": "splash",
+      "label": "Splash Page",
+      "category": "creative",
+      "theme": "satan",
+      "material": "An action page: one splash panel for the profile, then one speed-lined panel per most-starred repository.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "splash",
+        "caption",
+        "card",
+        "cast",
+        "issue-log",
+        "letters"
+      ]
+    },
+    {
       "id": "spotlight",
       "label": "Spotlight",
       "category": null,
@@ -1159,6 +1616,23 @@
       ]
     },
     {
+      "id": "statcard",
+      "label": "Stat Card",
+      "category": "creative",
+      "theme": "retro",
+      "material": "A printed stat card: five bars for strength, speed, agility, stamina and intelligence, each one a real GitHub count against a stated full bar.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "face",
+        "sheet",
+        "card",
+        "powers",
+        "season",
+        "trade"
+      ]
+    },
+    {
       "id": "student",
       "label": "Notebook",
       "category": "recruiter",
@@ -1175,6 +1649,23 @@
       ]
     },
     {
+      "id": "subject-file",
+      "label": "Subject File",
+      "category": "creative",
+      "theme": "winter",
+      "material": "A subject card laid out as a collage: every field on it is a number the profile already carries.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "subject",
+        "record",
+        "card",
+        "waveform",
+        "calendar",
+        "contact"
+      ]
+    },
+    {
       "id": "tape-deck",
       "label": "Cassette Shelf",
       "category": "creative",
@@ -1188,6 +1679,23 @@
         "track",
         "tracklist",
         "counter"
+      ]
+    },
+    {
+      "id": "tarot",
+      "label": "Tarot Deck",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A tarot deck dealt from your repositories: high-star projects become Major Arcana cards, small ones become Minor Arcana, and your profile is read as a three-card spread.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "spread",
+        "reading",
+        "card",
+        "suits",
+        "year",
+        "draw"
       ]
     },
     {
@@ -1239,6 +1747,23 @@
       ]
     },
     {
+      "id": "wanted",
+      "label": "Wanted Poster",
+      "category": "creative",
+      "theme": "autumn",
+      "material": "A wanted poster: a mugshot, a reward counted in stars, and the last commit printed as the last sighting.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "poster",
+        "particulars",
+        "card",
+        "crimes",
+        "sightings",
+        "sheriff"
+      ]
+    },
+    {
       "id": "weather-window",
       "label": "Forecast Window",
       "category": "creative",
@@ -1252,6 +1777,23 @@
         "packet",
         "bed",
         "plot"
+      ]
+    },
+    {
+      "id": "y2k-terminal",
+      "label": "Y2K Desktop",
+      "category": "creative",
+      "theme": "dracula",
+      "material": "A desktop that boots into the profile: windows, popups and the year behind the chrome.",
+      "shape": "multi-panel",
+      "source": "tools/collections/free-worlds.mjs",
+      "panels": [
+        "desktop",
+        "toolbar",
+        "card",
+        "drivers",
+        "readout",
+        "connect"
       ]
     },
     {

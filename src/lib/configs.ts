@@ -1,4 +1,3 @@
-import { templates } from "../data/readmeBuilder";
 import { me } from "./auth";
 
 const SAVED_KEY = "gitskins_saved_templates";
@@ -82,6 +81,10 @@ async function carry(): Promise<void> {
     const existing = await listConfigs();
     if (!existing) return; // signed out mid-flight: try again on the next load
     const known = new Set(existing.map((config) => config.templateId));
+
+    // The catalog is only needed to render a label for a saved id, and only
+    // when there actually is one to move — so load it lazily, off-migration.
+    const { templates } = ids.length ? await import("../data/readmeBuilder") : { templates: [] as { id: string; label: string }[] };
 
     for (const id of ids.slice(0, LIMIT)) {
       const template = templates.find((entry) => entry.id === id);

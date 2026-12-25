@@ -1,0 +1,16 @@
+{
+  "id": "subject-file",
+  "material": "a biometric ID dossier card, laid out as a maximalist collage poster, drawn as thin cyan phosphor lines and dot-matrix stippling on a near-black ground",
+  "motifs": [
+    "the iris: the stippled eye in the photo slot, a small iris corner mark, and dotted iris rings behind the numeral",
+    "a plus-sign grid that marks the column edges, not a background wash",
+    "oversized numerals as a graphic device, cropped by the card edge"
+  ],
+  "palette": { "theme": "midnight", "mode": "dark-only" },
+  "captionVoice": "Clinical, dossier-style, third person about the data itself: 'FUNCTION: open-source contributor. THREAT ASSESSMENT: n/a.'",
+  "category": "creative",
+  "previewMode": "full-readme",
+  "sections": ["header", "about", "projects", "skills", "heatmap", "connect", "footer"],
+  "uniquenessNote": "MUST BE VERIFIED, NOT ASSUMED — see step 1 below. The existing radiograph world also uses a glowing annotated scan, so the layout carries the difference, not the palette: four type scales inside one panel, an oversized numeral cropped by the card edge, pasted panels that overlap each other, and the plus lattice only at the column edges. The iris recurs three times inside the hero. If that differentiation doesn't hold up once drawn, stop and say so.",
+  "animated": false
+}

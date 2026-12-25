@@ -1,0 +1,21 @@
+{
+  "id": "lab-notebook",
+  "genre": "chemistry",
+  "label": "Lab Notebook",
+  "kicker": "bench notes",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A lab notebook kept by hand: each language is an element on its own card, each repository a compound you made.",
+  "tagline": "everything here was measured",
+  "images": [
+    "image 1: a spiral-bound grid-paper notebook page headed 'Periodic Table', the table hand-drawn in pastel highlighter with ballpoint letters, a written-out key in a box at the left, and a paragraph 'Why is it Out of Order?' in blue ballpoint below",
+    "image 2: a Moleskine spread: the periodic table drawn small as a coloured block diagram, cut-out paper strips taped on with trends arrows, a legend of pastel swatches, and an electron-configuration list in pencil",
+    "image 3: a seller's photo of a vintage chemistry laboratory manual, 30 loose cream pages of bottles, handwriting, tables of elements and a drawn distillation apparatus"
+  ],
+  "notes": "Material: a chemistry lab notebook page, ruled with a 5mm grid and bound with a steel spiral, written in ballpoint with highlighter and red pen. Not the `data` genre (samples on a lab bench) and not `academic` (a typeset paper): this is one handwritten page in a notebook. Palette off image 1 and 3: cream paper #f4f0e6, hairline grid #cdc7b2, ballpoint #22303f, red pen #b8442f, highlighter #cddb85, and three pastel cell tints (pink #f2d9ce, sage #e6edcb, blue #dbe4ea); the dark print is the same page under a desk lamp at night — field #171a17, grid #272d27, cream ink #e9e4d2, red #d0674f. Composition from image 1: the ruled title with a double underline, the element block in the top right with empty cells left standing, a key in the margin, and counters written in the foot of the page. Data: one cell per language, its share of code the mass; the photo is taped in as figure 1. The theme reaches only the trim (the highlighter bar and the ruled line). Type is italic serif for anything handwritten, mono caps only for the smallest labels. Static: a page does not move."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "greenhouse",
+  "genre": "greenhouse",
+  "label": "Glasshouse",
+  "kicker": "grown under glass",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A terrarium cut in section: one plant per repository, tree rings for the year, a bloom on the busiest week.",
+  "tagline": "grown, then measured",
+  "images": [
+    "image 1: cream paper botanical plate — a glass jar drawn in pencil line, ferns and small leaves inside, a black soil bed, a stitched moss barrier, a charcoal band and large pebbles, labels set in cream boxes on the right with elbow leader arrows, faint sketches in the margin",
+    "image 2: teal graph-paper infographic, one jar split down the middle as OPEN and CLOSED, a heavy yellow display title, every layer named on both sides with arrows, flat vector pebbles and moss",
+    "image 3: wide horizontal terrarium, warm cream-to-orange sky, two trees with full exposed roots in deep brown soil, small red and yellow flowers along the ground, soft painted finish"
+  ],
+  "notes": "Material: a terrarium cut in section, printed as a horticultural plate. Not the `botanical` genre (a bed of cells seen from above) and not a landscape scene: one glass vessel, four substrate beds, roots visible. Palette off image 1: cream paper #eee5cf, ink #2b2417, soil #4a3524, moss #6d8438, leaf #4f6b2e, bloom #b4432a; the dark print is the same plate at night — field #0e150f (loam), cream ink #ece5cf, leaf #8aab5f, bloom #e0894f. Composition from image 1: title block, the vessel on the left with layer labels on the outside edge of its beds, and a margin column on the right; plate rules, corner crosses and one knot at the foot. Data: one plant per pinned repo, its height the repo's real star count, four leaves and roots below the soil line; the margin shows the year as tree rings, one ring per week of the 26 real weeks and its thickness that week's commits; the busiest week is the bloom — one flower in the jar, and its ring drawn in the bloom colour. Numbers only where they are real: stars, repos, year, followers, the peak week's commits. Type is serif for the plate title, the name and the counters; mono caps only for small labels. Static: a printed plate does not move."
+}

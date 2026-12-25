@@ -1,0 +1,21 @@
+{
+  "id": "note-pyramid",
+  "genre": "pyramid",
+  "label": "Perfume Note Pyramid",
+  "kicker": "eau de parfum, real notes",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A perfume note pyramid: your language stack is split into top, heart and base notes, each a real share of your code, with a flacon carrying your handle.",
+  "tagline": "the stack, bottled",
+  "images": [
+    "image 1: a wooden Go board in warm amber with a dark 19 by 19 grid, black star points, a group of black stones on the lower left and a ring of white stones around one marked white stone in the centre right",
+    "image 2: a small printed Go diagram on cream paper, a 7 by 7 dark grid with a diagonal chain of black stones and white stones",
+    "image 3: a grey stone-textured Go board with a dense pattern of black and white stones"
+  ],
+  "notes": "Material: a perfume label and note pyramid on an ivory carton, the way a fragrance house prints its composition. The three attached references are Go boards; only their material is borrowed, the warm amber timber and the black-and-white stone pair, as the warm ground and the flat ink palette, and no board, grid or stone appears in the world. Not `chemistry` (elements on hand-drawn cards) and not `rpg` (a character sheet): this is an engraved fragrance pyramid with a flacon beside it. Palette: ivory paper #f3ecdf with a cream panel #fbf6ec and dark ink #2a2028 in the light variant, deep aubergine #1a1218 with a plum panel #231a22 and cream ink #f3e9df in the dark variant; the theme accent is the rose liquid, the stopper and the base tier, the theme second is the heart tier and the violet sparkles, so every one of the twenty themes paints two accents. Composition: the hero carries the profile name and bio at the top left, then a large triangle pyramid whose apex sits at the top note and whose base is the widest tier; the real language stack is split into three tiers, base holding the languages with the largest real share, heart the middle, top the smallest, each tier printed with its language names and real shares in the theme tints; tier tags TOP, HEART and BASE sit in the clear space left of the slope with the note count and the tier's real total share; on the right a faceted perfume flacon stands with rose liquid, a gold stopper and a label carrying the handle, with four small sparkles beside it; a title block at the foot carries real total stars, commits this year, followers, repositories and last push. Data: languages and shares are the real profile languages; the base, heart and top split is deterministic from the share order; every count and date is real. The four lower panels are THE HOUSE (seal medallion with the baked avatar portrait, bio, four counters as rows of small vials), NOTE PYRAMID (one row per language with its tier tag, note name, a twenty-cell share bar and percent), SILLAGE (26 weeks of commits drawn as one scent trail with the peak week marked) and THE LABEL (handle, last push, counters and the number of notes on a small flacon). Cards: each pinned repository is its own eau de parfum with a small flacon, its name, description, real stars, forks, last push and a twelve-vial fill level against a stated 6,000-star full bottle. Static: a printed label does not move. Square corners, hairline rules, flat fills, no gradients and no glow."
+}

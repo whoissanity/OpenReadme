@@ -1,0 +1,21 @@
+{
+  "id": "cave-survey",
+  "genre": "speleology",
+  "label": "Cave System Survey Map",
+  "kicker": "chambers going deeper",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A cave system survey: every pinned repository is a chamber, the deeper chambers hold the most real stars, and every passage is drawn like a speleology cross-section.",
+  "tagline": "surveyed, not guessed",
+  "images": [
+    "image 1: a cream-pink poster with a double red rule frame, the title FRAGRANCE PYRAMID, a three-tier pink and maroon pyramid labelled Top Notes, Heart Notes and Base Notes, and orange callout lines with timers",
+    "image 2: a white infographic with a thin double frame, FRAGRANCE PYRAMID in a black serif, a peach-tan-green tiered pyramid and note names beside it",
+    "image 3: an off-white infographic titled FRAGRANCE TRIANGLE with a bold black pyramid, coloured category bars on the right, a vertical most-volatile arrow and candle icons on the left"
+  ],
+  "notes": "Material: a hand-drawn speleology survey sheet, a cross-section of a cave system printed on cream survey paper. The three attached references are fragrance-pyramid infographics, not cave maps; only their plate-framed diagram layout with a thin double rule and callout lines to the tiers is borrowed, and no pyramid, note, timer or fragrance word appears in the world. Not `observatory` (an engraved star plate) and not `mountain` (a route up a slope): this is a cave cross-section with rock, passages and chambers. Palette: cream survey paper #ece4d2 with a lighter void panel #faf5e9 and sepia-black ink #241d15 in the light variant, dark slate #0f1216 with a lifted void panel #192027 and cream ink #ede4d0 in the dark variant; the theme accent is the callout, station badges and deepest chamber tint, the theme second is the compass rose and map highlights, so every one of the twenty themes paints two accents. Composition from the references' framed plate: the hero has the profile name and bio at the top left and a surveyor box at the top right with the baked avatar portrait in a medallion, the handle, company and location; below is a framed cross-section map A-A' with survey grid, surface line with an entrance gap at the left and hatch ticks, a depth ruler on the right edge in real stars, and a cave drawn as ink-walled passages with a hollow core running from the surface entrance down through four chambers. Each chamber is a closed organic outline with its station number C1 to C4 inside, and its repository name and real star count beside it. Data: one chamber per pinned repository in real-star rank, the deepest chamber (rank 1) holds the highest real star count and the shallowest holds the lowest; depth on the vertical axis is linear in real stars from 0 at the surface to the top pinned repository's star count, with the ruler ticks printing 0, half and the peak; chamber width is linear in real forks from 20 to 36 pixels against the top pinned repository's fork count; both rules are printed on the map key. The station book on the right lists C1 to C4 with name, description, language, last push, real stars and real forks; the title block at the foot carries real total stars, commits this year, followers, repositories and last push. The four lower panels are FIELD NOTES (compass dial with the portrait, bio, four counters as rows of survey cells), ROCK STRATA (one layer per language, its real share in twenty cells), DEPTH LOG (26 weeks as shafts hanging from a ceiling line, peak week in the accent) and TRAVERSE CARD (handle, last push, counters and a compass rose). Cards: each pinned repository is a chamber datum card with a miniature survey box, the chamber outline seeded from the repository name, its description, real stars, forks, last push and a twelve-cell depth bar on a stated 50,000-star full scale. Static: a survey sheet does not move. Square corners, hairline rules, flat fills, no gradients and no glow."
+}

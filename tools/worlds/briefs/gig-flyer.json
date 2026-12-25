@@ -1,0 +1,20 @@
+{
+  "id": "gig-flyer",
+  "genre": "punk",
+  "label": "Late Show",
+  "kicker": "one night only",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A xeroxed punk show flyer: your repositories are the lineup, and your busiest week is the date on the door.",
+  "tagline": "no encore, all real",
+  "images": [
+    "image 1: black flyer, a red panel behind a punk musician with a bass, the title set in ransom-note cut-out bars, 'AUGUST 19TH' with a huge red 19, venue and ticket price stacked in white and red",
+    "image 2: green and magenta collage flyer, skulls and a clock, the title in two tones with a photocopied grain, a black bar carrying the date, a ticket price line, and the bands taped on in white cut-out type",
+    "image 3: black and red basement show flyer, a white strip across the top with the band name in a distressed serif, three band names pasted at angles around a red circle drawing, $10 with ID, doors and address set in plain condensed caps"
+  ],
+  "notes": "Material: a xeroxed punk handbill, pasted up by hand. Not the `music` genre (a set list on a sleeve) and not `cyberpunk` (a night skyline): this is one black-and-red photocopy. Palette off image 1 and 3: field #0d0a09, paper ink #f2ece0, one red #e0392c; the light print inverts to cream #e9dfc8 paper with black bars, the way a photocopy does. Composition from image 3: a torn strip across the top, the name pasted up as ransom bars at slightly different angles, one red disc holding the date, the acts listed as bars of different length, a strip of torn paper at the foot. Type is heavy sans caps; mono caps only for the small labels. Data: the bar length of each act is its real star count, headliner first; the date on the disc is the busiest week's date, counted back from the newest real push in the pinned repos; the 26 strips at the foot are the 26 real weeks, their ink running with that week's commits. Static: paper does not move."
+}

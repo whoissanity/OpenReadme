@@ -1,0 +1,21 @@
+{
+  "id": "statcard",
+  "genre": "statcard",
+  "label": "Stat Card",
+  "kicker": "one card, real numbers",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A printed stat card: five bars for strength, speed, agility, stamina and intelligence, each one a real GitHub count against a stated full bar.",
+  "tagline": "no invented powers",
+  "images": [
+    "image 1: a blue comic card on white, black speed lines behind a caped figure, a cut yellow banner at the top with a set number, and three yellow rows at the foot reading STRENGTH: 85, SPEED: 90, INTELLIGENCE: 75, under a black caps name plate",
+    "image 2: the back of a 1991 Marvel card, a portrait in a blue frame, a row of pink rating bars labelled STRENGTH to INTELLIGENCE on a 0 to 7 axis, then height, weight and first appearance",
+    "image 3: a table of handmade child superhero cards on wood, each a white sheet with a red caps name, special skills listed, a five-row rating bar with ten boxes per row, and a caped figure drawn on the sheet"
+  ],
+  "notes": "Material: a printed comic-style trading card laid on a dark table. Not `arcade` (a game screen with a marquee), not `tarot` (a cream deck you deal) and not `ballot`/`subject` (a paper dossier): this one is a single card you would hold, with a cut yellow banner, a cyan art panel and a foil strip at the foot. Palette from image 1 and image 3: table black-brown #141210, card paper cream #f4ecd6, card ink #14110d, cyan print #3ab5e6, yellow banner #ffdf45, red accent on the stat fills and a deep blue second accent on the foil mark, both taken from the theme so the twenty-theme matrix still paints two accents. Composition from image 1 and image 3: a black outer rule with an inner hairline, a cut yellow set banner at the top, a cyan art panel below it with a yellow rayed burst, a halftone corner and the portrait in a heavy black ring, the card's real facts printed in three lines beside the portrait (class is the top language, signature move is the most-starred repository, origin is the location), a cut yellow name plate with the handle, five yellow stat chips each with a ten-cell bar and a rating out of ten, one small line that states the full bar for every stat, and a black foil strip with a single diamond in the second accent. Data: the five stats are the profile's real numbers and nothing else. Strength is total stars on a 100,000 full bar, speed is commits this year on 5,000, agility is how many languages have a real share on 8, stamina is the current day streak on 100, intelligence is followers on 50,000. A rating is value over full bar times ten, rounded, at least one for any non-zero count and zero only when the count is zero, and the real count prints under every label, so a bar can never claim more than the profile has. Static: a printed card does not move, so nothing animates. Light print is the same card on a pale stock #e9e3d4, the same cream card and the same ink, with a FIG. 7 caption at the foot."
+}

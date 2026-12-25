@@ -1,0 +1,21 @@
+{
+  "id": "backpage",
+  "genre": "backpage",
+  "label": "Back Page",
+  "kicker": "as seen in the back of the book",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A comic back page: a house ad for the profile, three repo specials and an order coupon that lists only real counts.",
+  "tagline": "send no money",
+  "images": [
+    "image 1: a dense vintage comic back page of small mail-order ads on aged paper, each box a bold title, a line drawing, a price and a No., with a red TREASURE CHEST banner across the middle and a 6 FT TALL monster ad at the right",
+    "image 2: a close reading of the same page, cut-out boxes for THROW YOUR VOICE, MAGIC CARDS, JACK POT BANK, KETSUGO, SEE BEHIND GLASSES, X-RAY SPECS and MONSTER SIZE MONSTERS, with prices like 25c and $1.00, and a dashed Honore Ward order form at the foot with item, name, address and totals",
+    "image 3: the whole sheet in colour, mint green, peach, yellow and red spot inks on newsprint, a red TREASURE CHEST OF FUN banner and a coupon block bottom right"
+  ],
+  "notes": "Material: the back page of a cheap comic, dense with mail-order ads and a cut-out coupon. Not `pulp` (the cover, with one masthead and one story) and not `tube`/`tape` (shop shelves): this is the last page, so its unit is the small box, the price and the order line. Palette from image 3: newsprint cream #ecdcb6, ad ink #2a1e14, a rust plate for the banner and the prices from the theme accent, and a teal spot for the coupon marks from the theme second, so the twenty-theme matrix still paints two accents. Composition from image 2 and image 3: a straight red banner across the top, a big house ad on the left with the portrait in a ring, MEET <name> in heavy caps, the bio in two lines and a price of $<stars> under a rule; three small classifieds down the right, one per most-starred repository, each with its name, its stars as the price, its language and a No.; a dashed order coupon across the foot with six dotted lines, a send-no-money block, the address and a stamp box. Data: the price is the profile's real total stars, the three classifieds are the three most-starred repositories with their real star counts, and the six coupon fields are the real followers, following, repositories, commits this year, day streak and language count. Static: a printed page does not move, so nothing animates. Light print is the same page on cleaner stock #f4e7c8."
+}

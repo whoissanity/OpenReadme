@@ -1,0 +1,21 @@
+{
+  "id": "knit",
+  "genre": "knit",
+  "label": "Knitting Chart",
+  "kicker": "one square, one day",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A knitting chart: 26 rows of 7 stitches, one square per day, with a yarn key and a legend you can read.",
+  "tagline": "read it bottom up",
+  "images": [
+    "image 1: a black and white stitch chart, a tall grid of grey and white squares forming a snowflake, motif names down the left, row numbers 1 to 28 up the right, a 16-st repeat caption under it and a legend of two yarn symbols",
+    "image 2: a colourwork chart titled Snowball Chart, rows numbered on both sides, a dot in one yarn's squares, a red repeat marker down the grid, blue brackets under the first and last stitches and notes on reading right side and wrong side rows",
+    "image 3: two pages of knitted swatches beside their charts, MUSHROOMS, RAINDROPS, UMBRELLA, PLAID and MOON & STARS, each a coloured knit photo next to a grey grid with stitch numbers across the top and row numbers up the side"
+  ],
+  "notes": "Material: a printed colourwork pattern sheet, the kind sold with a yarn kit. Not `chart` (a plotted graph with axes) and not `arcade` (a screen): this is a knitting chart, so its unit is the square, the row number and the repeat. Palette from image 1 and image 3: chart paper #f8f4e9, grid ink #2a241d, a blue yarn for a worked stitch and a second yarn from the theme second for the key, both from the theme so the twenty-theme matrix still paints two accents. Composition from image 1 and image 2: a tall grid of 7 stitches by 26 rows on the left, day letters above it, row numbers 1 to 26 up the right side, the newest week at row 1, a dot in every worked square as a yarn symbol, a thin black chart border, then the pattern sheet on the right with the name, the bio, a yarn key of four languages each with a swatch and its real share, four real counts, a centre motif named from the most-starred repository, the two-yarn legend and a note on reading the rows. Data: one square is one day of the last 26 weeks, filled when the day has a commit; the yarn key is the real language shares; the counts are the real stars, commits this year, followers and day streak; the centre motif is the most-starred repository and its real stars. Nothing is invented and the legend says what a square means. Static: a printed chart does not move, so nothing animates. Light print is the same sheet on whiter stock #fdfcf7."
+}

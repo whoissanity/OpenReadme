@@ -1,0 +1,27 @@
+{
+  "id": "icon-shelf",
+  "genre": "icons",
+  "label": "Icon Shelf",
+  "kicker": "double click",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Amman, Jordan",
+  "caption": "An old desktop icon shelf: every icon is a repo, and the counts sit in the status bar.",
+  "tagline": "icons, not cards",
+  "portrait": "pixel-portrait.json",
+  "images": [
+    "image 1: pixel globe/record on a white tile - chunky icon on a grey plate",
+    "image 2: pixel floppy disk at an angle - grey chrome, amber label",
+    "image 3: pixel mouse or hand scanner - dark grey body, blue and red strips",
+    "image 4: black arrow cursor with a white outline",
+    "image 5: pocket calculator - cyan display, dark keys, blue casing",
+    "image 6: disc drive or label maker - amber and olive casing, a disc inside",
+    "image 7: CD player - grey chrome, a rainbow disc, transport buttons",
+    "image 8: notepad - cyan cover sheet over grey pages with ruled lines"
+  ],
+  "notes": "Material: an old desktop seen as an icon shelf, not a windowed desktop. Palette read off the icons: grey chrome (face, one light edge, one dark edge, black key line), a dithered teal ground, and two accent pixels only - amber and cyan. Composition: a title bar, a 3x2 shelf of 12x12 icons at 7px cells, one icon selected with a dashed marquee and the arrow cursor, a properties sheet with the name in the 5x7 pixel font, a status bar. Every icon is original geometry on a 12px lattice; no real OS logo, wordmark or icon set is copied. Static: an idle desktop. The pfp is a captured 28x28 pixel portrait (tools/collections/_data/pixel-portrait.json) drawn on the same lattice as the icons, in the hero sheet, the properties dialog and the connect dialog.",
+  "theme": "ocean"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "matchbook",
+  "genre": "matchbook",
+  "label": "Matchbook Cover",
+  "kicker": "one matchbook per repo",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A collector's row of matchbook covers: every pinned repository is its own matchbook, with a cover emblem from the repository name and the real stars, forks and last push printed on the cover.",
+  "tagline": "close cover before striking",
+  "images": [
+    "image 1: a Keystone ski trail map poster, red brand logo at the top left, a painted mountain face with dense coloured trails, a legend and a trail progression panel at the lower right",
+    "image 2: a Breck ski trail map on a pale grey wood board, a row of peak labels across the top, a painted mountain with green, blue and black runs and a legend at the lower right",
+    "image 3: a Whistler Blackcomb ski trail map on white wood planks, a black wave logo at the top over a blue sky, a summit with red hatched areas and dense coloured trail names"
+  ],
+  "notes": "Material: a collector's row of closed matchbook covers standing side by side in a shallow tray, each printed on cream card with a line of matches peeking out above the fold, a cover emblem tile, a staple and a dark striker band along the bottom edge. The three attached references are ski trail map posters, not matchbooks: nothing from their mountains, peaks, lifts or trails is drawn, and only their printed-poster feel (cream stock, bold display type, a tight key strip) informed the sheet layout; no ski word appears in the world. Not `postage-sheet` (stamps with perforated edges and cancellation marks) and not `icon-shelf` (flat icons on shelves): this is a matchbook row with match heads, staples and striker bands. Palette: warm cream card ground #f0e6d2 with a lighter cover panel #fbf6ea and dark sepia ink #2a1d18 in the light variant, dark album page #1a1414 with a lifted cover panel #241c1b and cream ink #f2e8d7 in the dark variant, and a brown striker band #5c4634 light, #6f5745 dark. The theme accent and second are the two cover print colours: the first book uses accent on its emblem tile and language line and second on its match heads, the next book swaps them, so every one of the twenty themes paints two colours on the row. Composition: the hero carries the profile name, handle and bio at the top left and a collector box at the top right with the baked avatar portrait in a medallion; below is a framed collector's tray holding four matchbooks in one row, each 180 by 248 units, with matches peeking from the fold, SAFETY MATCHES microtext at the top, the repository name as the brand wordmark, the real language, a framed emblem tile, the real stars, forks and last push, the line CLOSE COVER BEFORE STRIKING, a staple and a striker band with diagonal hatching; the bottom of the sheet has a title block with real total stars, commits this year, followers, repositories and last push. Data: one matchbook per pinned repository, in pinned order; the emblem is one of six designs chosen by a stable hash of the real repository name and named in the panel label and in the card header; every number, date and language on every cover is real. The four lower panels are INSIDE COVER (a round match-head seal with the portrait, bio and four counters as rows of cells), MATCH HEADS (one lying match with a coloured head per language and its real share in twenty cells), STRIKE LOG (26 weeks as standing matches, stick height, head and flame height all linear in that week's real commit count, the peak week flagged) and STRIKE STRIP (handle, last push, counters and the top matchbook of the box scaled down). Cards: each pinned repository is a matchbook card with the same cover art scaled to pocket size, the repository description, real stars, forks, last push and a twelve-cell scale on a stated 6,000-star full row. Static: printed matchbook covers and a collector's tray do not move. Square corners, hairline rules, flat fills, no gradients and no glow."
+}

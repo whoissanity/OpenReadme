@@ -1,0 +1,20 @@
+{
+  "id": "observatory",
+  "genre": "observatory",
+  "label": "Night Almanac",
+  "kicker": "a map of the heavens",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "Your year as a night sky: every day a star, every repository a constellation, your best week a supernova.",
+  "tagline": "the sky is the record",
+  "images": [
+    "image 1: framed National Geographic 'A Map of the Heavens' poster — deep navy field, cream and gold type, two overlapping hemisphere discs with a fine degree ring, gold planet medallions, a dense band of small labels",
+    "image 2: antique engraved planisphere on cream paper — two hand-tinted celestial hemispheres, constellation figures drawn as animals, a banner title, four small circular diagrams in the corners",
+    "image 3: single constellation plate, cream paper, a serpent drawn in grey-green wash with a red tongue, stars as small discs joined by faint lines, a thin plate rule"
+  ],
+  "notes": "Material: an engraved star chart, printed. Not a space photo and not the `space` genre (that one is satellite orbits and telemetry). Palette read off image 1: deep navy field #0a1024, gold rules #d9b45e, cream ink #f2e8d0, muted blue-grey #9aa6c2; the light variant is image 3's cream paper #f4ecd8 with sepia ink #241d12 and a duller gold #8a6a2a. Composition from image 1: a double plate rule with corner crosses, a centred title block, two discs side by side with a degree ring and a graticule, a legend strip along the bottom. Data: the left disc is the year — one star per active day of 182 real cells, placed on a golden-angle spiral, brightness from the day's level; the right disc is the repositories — one constellation per pinned repo, six stars joined in a walk seeded by the repo name so the same repo always draws the same figure, star size from the repo's real star count. The best week is the supernova: ring, four spikes, and a note in the legend strip. Type is serif (SERIF from _scene) for the plate title, the name and the counters; mono caps only for the small plate labels. Static: a printed plate does not move."
+}

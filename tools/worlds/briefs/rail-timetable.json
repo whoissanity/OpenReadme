@@ -1,0 +1,21 @@
+{
+  "id": "rail-timetable",
+  "genre": "timetable",
+  "label": "Rail Timetable Board",
+  "kicker": "split-flap · ranked by activity",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A split-flap departure board: every pinned repository is a departure ranked by its real last push, with stars, forks, language and date set in flap tiles.",
+  "tagline": "all departures, real pushes",
+  "images": [
+    "image 1: a photo of a Gottlieb Count-Down pinball backglass in an orange cabinet, four score windows, cartoon art and a handwritten winner note",
+    "image 2: a scanned Exhibit Sky-Rocket score glass on cream stock, low score and high score columns numbered 1 to 5 and a rocket illustration",
+    "image 3: a coloured pencil drawing of a Bally Eight Ball backglass on cream paper, four blank score windows and a pool table scene"
+  ],
+  "notes": "Material: a split-flap rail departure board in a station hall, a dark charcoal board plate with rows of flap tiles, each tile two flat halves with a hinge line, cream monospaced glyphs, a station clock-face ring and a printed station sheet around the board. The three attached references are pinball machine backglasses, not rail boards: no pinball, ball, table, score window or maker name is drawn, and only their dark display plate with rows of framed number windows informed the board layout; no pinball word appears in the world. Not `arcade` (a CRT score screen with scanlines) and not `lookup` style map worlds: this is a station solari board where each row is a departure. Palette: light variant has a concourse paper ground #e9e3d5 with a lighter sheet #f7f2e6 and dark ink #1f1c18; dark variant has a night platform ground #141312 with a lifted panel #1e1c1a and cream ink #f1e9d8; the board plate #24221e light, #0f0f0e dark and the flap tiles #141311 light, #1b1a18 dark stay dark in both variants with cream glyphs #f4ead4, so the split-flap board reads as a board in both modes. The theme accent and second are the two board print colours: accent paints the header mark, the language flap tint, the meter fill, the bar columns and the handle line; second paints the top rank row border and rank tint, the header mark, the roundel bar in the station clock and the peak week column, so every one of the twenty themes paints two colours. Composition: the hero carries the profile name, handle and bio at the top left and a station master box at the top right with the baked avatar portrait in a medallion; below is the departure board with a header strip, column labels (NO, DESTINATION, SERVICE, STARS, FORKS, LAST PUSH), and four departure rows of split-flap tiles: a two-cell rank plate, up to sixteen destination cells for the repository name, ten service cells for the language, six star cells, five fork cells and ten date cells; the first row carries the second-colour border; the floor is a title block with real total stars, commits this year, followers, repositories and last push. Lower panels: about is the platform notes sheet with a station clock tick ring around the portrait and four real meters; card is one departure with a pocket split-flap destination display, real stars, forks and last push, and a meter where a full bar is 50,000 stars; skills is the services list, one three-letter flap code and a 20-cell bar per language with one cell per 5 percent of real code share; activity is the activity log, 26 weekly columns built from stacked flat flap segments from the real commit counts with the peak week marked; connect is the ticket office with the handle, address, totals and a five-letter platform flap board carrying the handle. Data mapping: departures are the four pinned repositories ranked by activity, where activity is the real last push date, newest first, ties broken by real star count; the rank order, stars, forks, language, date, shares and weekly counts are all real profile values. The fixed bearing-like cell layout carries no personal data. Aria labels carry the same real numbers."
+}

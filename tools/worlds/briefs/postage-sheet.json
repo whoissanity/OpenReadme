@@ -1,0 +1,21 @@
+{
+  "id": "postage-sheet",
+  "genre": "philately",
+  "label": "Postage Sheet",
+  "kicker": "cancelled by hand",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A philatelic sheet: one perforated stamp per repository, its own tiny engraving, and a postmark dated from your last push.",
+  "tagline": "posted from your last push",
+  "images": [
+    "image 1: a close crop of used stamps in red, blue and green — each one engraved with a figure or a building, the denomination repeated in both bottom corners, a white perforated border, and black wavy cancellations crossing them",
+    "image 2: an album page of used Canadian stamps in rows, mixed colours, portraits and buildings, punched with perfin holes and cancelled in black",
+    "image 3: five blank perforated kraft-paper sheets fanned on a pale wall, the perforation shown as rows of small punched holes"
+  ],
+  "notes": "Material: a philatelic sheet, printed and perforated. Not the `proof-sheet` world (a typed certificate with a stamped grid of days) and not `foil-pass` (a laminated plastic card): this is paper, torn along its holes, cancelled with a rubber postmark. Palette off image 1 and 3: kraft sheet #efe6d2, stamp stock #f7f1e3, engraving inks red #a83a30, indigo #3a4a86, green #4a7a56, ochre #b07f33, postmark black-brown #2a231c, dark mat #141110; the light print is the same sheet on a pale wall #d9d2c3. Composition from image 1 and 2: one sheet with a printed top margin, stamps in a grid, perforation drawn as punched dots in the mat colour, the denomination repeated in the corners, the name set in the bottom band, and one postmark crossing a stamp. Data: one stamp per pinned repo, its denomination the real star count, the monogram the repo's first letters, the postmark date the newest real push in the pinned repos. The theme reaches only the trim (the cancel ink and the sheet rule). Type is engraved serif for stamps, mono caps only for the smallest labels. Static: a sheet of paper does not move."
+}

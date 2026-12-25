@@ -1,0 +1,20 @@
+{
+  "id": "subject-file",
+  "genre": "dossier",
+  "label": "Subject File",
+  "kicker": "on file",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Amman, Jordan",
+  "caption": "A subject card laid out as a collage: every field on it is a number the profile already carries.",
+  "tagline": "the file is the profile",
+  "images": [
+    "image 1: Japanese maximalist collage poster — mixed type scale, oversized cropped numerals, plus-sign grid, halftone, boxed tags, elements that overlap and break out of the grid",
+    "image 2: stippled subject identification card — near-black ground, thin cyan lines, sparse fill, dot-matrix eye, fingerprint, waveform, labelled fields, star rating, corner registration marks"
+  ],
+  "notes": "Palette from image 2 as measured off the file: near-black ground #08090b, thin cyan lines #8cb3bf to #c2ebfd, phosphor ink #d5faff, almost no solid fill. Layout energy from image 1: four type scales inside one panel, the oversized numeral cropped by the card edge, pasted panels that overlap, the plus lattice at the column edges. Illustration language from image 2: the dot-matrix eye in the photo slot, the fingerprint, the star row, the one leader row. The iris recurs three times in the hero (photo, corner mark, texture behind the numeral). Dark only: the material is a printed card. No Japanese text is drawn until the user confirms the exact label.",
+  "theme": "winter"
+}

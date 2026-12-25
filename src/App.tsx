@@ -1,10 +1,11 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import CommandPalette from "./CommandPalette";
 import { catalog } from "./data/catalog";
 import { carrySavedTemplates } from "./lib/configs";
 import AuthPage from "./pages/AuthPage";
-import ReadmeBuilder from "./pages/ReadmeBuilder";
 import HomeMarkup from "./site/HomeMarkup";
+
+const ReadmeBuilder = lazy(() => import("./pages/ReadmeBuilder"));
 
 /** Routes cloned locally; everything else is handed to the source site. */
 const LOCAL_ROUTES = new Set(["/", "/readme-builder", "/login", "/signup"]);
@@ -105,7 +106,9 @@ export default function App() {
 
   const page =
     localRoute === "/readme-builder" ? (
-      <ReadmeBuilder />
+      <Suspense fallback={null}>
+        <ReadmeBuilder />
+      </Suspense>
     ) : localRoute === "/login" || localRoute === "/signup" ? (
       <AuthPage />
     ) : (

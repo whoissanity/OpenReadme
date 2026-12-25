@@ -1,0 +1,21 @@
+{
+  "id": "battle-jacket",
+  "genre": "jacket",
+  "label": "Battle Vest",
+  "kicker": "sewn, not printed",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A battle jacket seen from the back: one patch per repository, the biggest one for your top project.",
+  "tagline": "every patch is a repo",
+  "images": [
+    "image 1: a worn blue denim vest on a back, covered in band patches sewn at different angles, red and white lettering on black cloth, a guitar-shaped patch, a wide hem with a button",
+    "image 2: a vest laid flat on white, four square album patches along the top yoke, one huge back patch in the middle, three rows of smaller patches down each side, a round Thrash Metal badge at the bottom right",
+    "image 3: a light-wash denim vest on a hanger against pale wood, spikes along the shoulders and hem, fewer patches, studs and buttons visible, soft daylight"
+  ],
+  "notes": "Material: a battle jacket seen from the back, a garment, not a print. Not the `punk` genre: that one is a xeroxed flyer; this one is denim with sewn cloth on it. Palette read off images 1 and 3: denim #3d5977 with a lighter #48698c and a darker shade #2a3f56 for shading, thread #cdbf9e, patch cloth #0c0e11, patch ink #e8e2d4, one red #b03a2e; the light print is the same jacket in daylight, light-wash denim #8eaac6 on a pale wall #d8d1c2. Composition from image 2: the yoke with the name patch, one big back patch, patches down the sides at slight angles, a round badge, and a hem band with studs. Data: one patch per pinned repo, patch width from its real star count, the top project on the back patch with its stars, forks and language; one stud on the hem for every week of the 26 that had commits, so a quiet year leaves a plain hem; the round badge carries the year total. Denim is a woven ground, never a gradient. Type is heavy sans caps for patches; serif only for the name patch and the back patch title. Static: a garment on a wall does not move."
+}

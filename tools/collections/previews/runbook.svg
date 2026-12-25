@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1586" height="992" viewBox="0 0 1586 992" role="img" aria-label="On-call runbook for Anthony Fu: 242 repositories">
 <rect width="1586" height="992" fill="#150f0a"/>
-<text x="56" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#f3e9dc">SYSTEM: Anthony Fu/repos</text>
+<text x="56" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#f3e9dc">Anthony Fu/repos</text>
 <text x="56" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a8937c">on-call document · 242 repos · 40817 followers · page-me budget: n/a</text>
 <rect x="56" y="104" width="120" height="3" fill="#f87171"/>
 <circle cx="70" cy="168" r="13" fill="#1f1610" stroke="#f87171"/>

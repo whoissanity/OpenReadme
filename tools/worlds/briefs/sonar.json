@@ -1,0 +1,21 @@
+{
+  "id": "sonar",
+  "genre": "sonar",
+  "label": "Sonar Screen",
+  "kicker": "active scan",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A sonar screen: every repository is a blip, its distance is how long since you last pushed, and every week of commits is a ping on the rim.",
+  "tagline": "every blip is a repo",
+  "images": [
+    "image 1: a square green radar scope on black, four concentric rings, a crosshair, a bright centre dot, a sweep wedge, small blips, and corner readouts with segmented bars",
+    "image 2: a round green scope with thick glowing rings, degree ticks around the rim, a vertical sweep line, and small numbers on the rings",
+    "image 3: a green radar with a bright core, a fine grid behind it, corner brackets, a segmented bar at the foot, and two big numbers in the bottom corners"
+  ],
+  "notes": "Material: a green phosphor sonar screen on black. Not `arcade` (that one is a game screen with a marquee) and not `cockpit` (that one is a physical panel with chrome bezels): this one is a glass scope, and every mark on it is a real number. Palette from the three images: black ground #040906, panel #061009, grid #0e2a18, dim green #2f7a45, mid green #35c25e, phosphor #7dff9b, accent on the sweep line and the centre dot, second accent on the outer bezel. Composition from image 1 and 3: a square frame with corner brackets, a large scope on the left with four rings, a crosshair, degree ticks and a static sweep wedge, a vertical gain scale on the far left, a readout column on the right with a big star count and segmented bars, and a bottom strip with the last push and the address. Data: each pinned repository is a blip; its angle comes from its name, so it never moves between builds, and its distance is the real number of days since its last push, with the newest repository nearest the centre and the ring scale printed on the scope. Every week of the last 26 is a ping on the rim, brighter and larger when that week had more commits. The right column carries the real total stars, commits this year, streak and repository count, each with a segmented bar against a stated maximum. Static: a scope holds one frame, so nothing sweeps. Light print is the same scope as a paper plot: pale ground #eef3ea, dark green ink #0c2a17, deep green #0f7a3a, and a FIG. 6 caption in the bottom right."
+}

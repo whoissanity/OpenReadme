@@ -221,7 +221,10 @@ export function tokensFor(theme, variant) {
     surface: base.surface,
     panel: base.panel,
     ink: base.ink,
-    muted: base.muted,
+    // Muted is body-text weight, so it must clear 4.5:1 on a world's paper, not just
+    // on white. The creamest paper tint in the catalogue (luminance 0.79) costs
+    // ~0.4 of ratio, so the floor on the white surface is 5.7.
+    muted: accentOn(base.surface, base.muted, 5.7),
     accent: accentOn(base.surface, acc.accent, 3.0),
     "accent-2": accentOn(base.surface, acc.accent2, 2.4),
     // hairline between surface and panel, derived for outlines/separators

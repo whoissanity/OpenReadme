@@ -9,7 +9,7 @@
  *
  * Built against the shared section kit (tools/section-kit). MIT.
  */
-import { tokensFor, W, PAD, MONO, SANS, clean, num, nameOf, handleOf, reposOf, langsOf, yearTotal, grouped, pctOf, weekRows, weekTotals, mix, rect, circle, line, path, text, label, open, GUARD, mosaic, page, clampLines, formatCompact, ellipsise } from "./_scene.mjs";
+import { tokensFor, W, PAD, MONO, SANS, clean, num, nameOf, handleOf, reposOf, langsOf, yearTotal, grouped, pctOf, weekRows, weekTotals, mix, legible, rect, circle, line, path, text, label, open, GUARD, mosaic, page, clampLines, formatCompact, ellipsise } from "./_scene.mjs";
 
 function palette(c, variant) {
   const light = variant === "light";
@@ -110,7 +110,9 @@ export function renderSkyline(profile = {}, theme = "midnight", variant = "dark"
   return `${open(W, H, `${nameOf(profile)}: night skyline. ${yearTotal(profile)} contributions, ${num(profile, "totalRepos")} repositories, ${num(profile, "totalStars")} stars, 26 weekly towers`)}${body.join("")}</svg>`;
 }
 
-const alphaStroke = (p, i) => (i % 5 === 0 ? p.accent : p.rule);
+// Tower edges carry the week data, so they clear 3:1 (WCAG non-text) on the paper;
+// the hairline `rule` they used to be sat at 1.8:1 and vanished on the light plate.
+const alphaStroke = (p, i) => (i % 5 === 0 ? p.accent : legible(p.rule, [p.paper], p.ink, 3));
 
 /* ------------------------------------------------------------------ *
  * 2. Street level — identity (880 x 168)

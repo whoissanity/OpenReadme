@@ -1,0 +1,21 @@
+{
+  "id": "cockpit",
+  "genre": "cockpit",
+  "label": "Flight Instrument Panel",
+  "kicker": "pre-flight",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A cockpit panel: the altimeter counts your stars, the compass points at your top language, the horizon tilts with your last month of commits.",
+  "tagline": "no autopilot",
+  "images": [
+    "image 1: a leather-trimmed cockpit with chrome-bezelled dials, cream faces, amber needles, one small digital screen, and a cream metal panel below",
+    "image 2: a flat black instrument panel seen straight on — two cut top corners, screws along every edge, a big fake-horizon disc, an altimeter, a climb dial, an RPM dial, a compass card, white warning stencils",
+    "image 3: a dark cockpit in close-up, round matte dials with cream markings, a black control stick, yellow and red lever tips"
+  ],
+  "notes": "Material: a real aircraft instrument panel, seen straight on. Not `arcade` (that one is a game screen) and not `chart` (engraved plates): this is a working panel, and every needle is set from a real number. Palette from image 1 and 2: wrinkle black #131418, plate #1b1d23, gauge face #0b0c0f, cream markings #e6e4dc, grey markings #8a8d95, chrome bezel #b9bcc4, amber needle #e8a33d, teal #4fb3a8, warning red #c4453a. Composition from image 2: a plate with cut top corners and screws along the edges, a white stencil block at the top left, the name set as a plate at the top right, a large altimeter on the left, an artificial horizon in the middle, a compass card and an RPM dial on the right, a vertical-speed dial and the portrait below them, a caption under each gauge that says in plain words what it reads, and a bottom strip with repos, followers, best streak and the address. Data: the altimeter is the real total stars, with a five-digit drum window and a needle that turns once per 10,000; the compass card puts the four real top languages at the four cardinal points and marks the first with the amber index; the artificial horizon banks by the change between the last four weeks of commits and the four before, and says CLIMBING, LEVEL or DESCENDING; the vertical-speed needle is the current streak out of 60 days; the RPM dial is this year's commits out of 8,000; the portrait sits in its own round bezel. Type is mono caps, stencil small. Static: a panel holds one frame, so nothing blinks. Light print is the same panel printed as a maintenance-manual figure: pale plate #f8f5ec on #e6e1d5, dark ink #1b1c20, dark amber #a86410, deep teal #17786f, and a FIG. 4 caption in the bottom right."
+}

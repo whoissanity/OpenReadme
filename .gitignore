@@ -17,6 +17,7 @@ references/
 
 # Local tool state (runtime/generated, not source)
 .rea-probe/
+.drafts/
 .freebuff/
 dev.log
 slugs.txt

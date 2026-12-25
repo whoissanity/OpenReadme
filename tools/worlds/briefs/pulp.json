@@ -1,0 +1,21 @@
+{
+  "id": "pulp",
+  "genre": "pulp",
+  "label": "Pulp Cover",
+  "kicker": "two bits a copy",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A pulp comic cover: halftone plates, a slanted masthead, and your most-starred repository as the cover story.",
+  "tagline": "all true stories inside",
+  "images": [
+    "image 1: a retro halftone poster, a pink cowboy hat and a face screened in overlapping red and blue dots over a yellow coat, linked dots flattening the photo into print, white caps set left under a thin ink rule",
+    "image 2: a 20-pack of comic halftone papers, each a cream sheet with a starburst, clouds, chevrons or dots in teal, red and gold, all flat spot colour, no gradients",
+    "image 3: kraft paper with overlapping circular Ben-Day dot screens, one in red and three in teal, each disc a solid screen that shows through the ones beneath it"
+  ],
+  "notes": "Material: the cover of a cheap pulp comic, printed on newsprint and lying flat, seen straight on. Not `statcard` (a trading card on a table), not `arcade` (a lit game screen) and not `stamp` (a perforated postage sheet): this is the newsstand cover, the thing on the rack before you open it. Palette from image 1 and image 3: newsprint cream #f0e3c4, cover ink #17130d, price-box yellow #ffd84a, and two spot plates from the theme — accent as the red screen and the masthead band, second as the blue screen and the colour chips — so the twenty-theme matrix still paints two accents. Composition from image 1 and image 3: a slanted band across the top carrying the masthead, cut twice with a heavy ink shadow, a cream issue box on it; a thin shelf rule with the page count; a framed art field below with overlapping Ben-Day discs (flat screens, not flat fills) and a big portrait in a yellow disc and a heavy ink ring; an ink banner across the foot of the art carrying the name and handle; a tilted yellow cover-story box on the right naming the most-starred repository and its real stars; three cover lines under it with ink rules and colour chips; a black footer bar with the address, the disclaimer and a bar code. Data: the cover story is the profile's most-starred repository and its real star count; the lines state the top language and its real share, the real commits this year and the real followers; nothing on the cover is invented, and the footer says so. Static: a printed cover does not move, so nothing animates. Light print is the same cover on fresher stock #f7eeda with the same plates."
+}

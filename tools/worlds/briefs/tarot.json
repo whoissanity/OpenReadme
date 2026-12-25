@@ -1,0 +1,21 @@
+{
+  "id": "tarot",
+  "genre": "tarot",
+  "label": "Tarot Deck",
+  "kicker": "three cards, face up",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A tarot deck dealt from your repositories: high-star projects become Major Arcana cards, small ones become Minor Arcana, and your profile is read as a three-card spread.",
+  "tagline": "every card is a repo",
+  "images": [
+    "image 1: three cream paper cards on a pale grey wall, each a cream field inside a thin double rule with a small roman numeral at the top, a black woodcut figure under a black rayed sun, an engraved hatching sky, a black banner with THE MAGICIAN in serif caps, and a soft paper shadow",
+    "image 2: a fan of grey cast-metal cards on a dark table, each with an ornate raised border, an oval laurel wreath, embossed figures, and a plate at the foot that reads THE WORLD, THE SUN, THE TOWER",
+    "image 3: a printed sheet of twenty-two Major Arcana in black on cream, roman numerals I to XXI, woodcut figures, a rayed sun and small stars, and a banner under every card with its name in serif caps"
+  ],
+  "notes": "Material: a printed tarot deck laid face up on a table. Not `philately` (that one is perforated stamps and a postmark) and not `editorial` (that one is a typeset spread): this is a deck of cards you can deal. Palette from image 1 and 3: cream card #efe6d0, card ink #16130f, muted card grey #6f6553, table cloth #14110f, accent on the numerals and the rules, second accent on the ground line. Composition from image 1 and 3: each card is a cream field inside a thin double rule, a small roman numeral at the top centre, a framed woodcut image panel with an engraved hatched sky, the deck's black rayed sun, and one black woodcut star for every 2,000 real stars the repository has, a black banner at the foot with the card name in serif caps, and a small line under the banner with the real numbers. The hero is a three-card spread on the cloth: the three most-starred repositories, in order, numbered I, II and III, with a plain reading under each card that says which position it holds and what it really counts, a top rule with the deck name, and a bottom line with repositories, commits this year and the address. Data: cards are sorted by real stars, so card I is the most-starred repository, II is second, III is third. The emblem on a card is that repository's own star count and nothing else: one woodcut star per 2,000 stars, counted in a grid, with the rule printed under it, so a busy project gets a full field and a young one gets a few marks or a single hollow star. The banner carries the real repository name. A slot with no repository shows a card back. Type is serif caps on the card and mono caps on the cloth. Static: a dealt spread does not move, so nothing animates. Light print is the same spread printed as a plate: a pale table #e8e1d2 under the same cream cards, near-black cloth text #1a1712, and a FIG. 5 caption in the bottom right."
+}

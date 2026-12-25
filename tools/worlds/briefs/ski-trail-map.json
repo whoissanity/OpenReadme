@@ -1,0 +1,21 @@
+{
+  "id": "ski-trail-map",
+  "genre": "ski",
+  "label": "Ski Trail Map",
+  "kicker": "graded by real stars",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A ski trail map: every pinned repository is a run, graded green, blue or black by its real star count, and the widest runs carry the most real forks.",
+  "tagline": "all runs, real numbers",
+  "images": [
+    "image 1: a white cave survey map with branching green, red, blue and orange line networks, place names in black, a purple title at the lower left and a scale bar",
+    "image 2: a black-and-white cave plan on white paper with a fan of hachure lines, labels Cave 1, Cave 2, Entrances and Pictographs, and a scale in feet",
+    "image 3: a photographed cave survey plate headed Ellison's Cave System, a dense network of coloured passages, entry labels and survey credits in the corners"
+  ],
+  "notes": "Material: a printed ski area trail map on snow-white stock, a mountain face with graded runs, a summit, a chairlift and a trail directory. The three attached references are cave survey maps, not ski maps; only their survey-plate material is borrowed, the crisp white sheet with a fine frame, topographic contour lines, colour-coded linework and a compact key at the top, and no cave, passage or speleology word appears in the world. Not `cave` (a single speleology cross-section with chambers) and not `route` style band worlds: this is a winter sports trail poster with four graded runs. Palette: snow paper #eaf1f7 with a whiter panel #f9fcfe and navy ink #14212e in the light variant, night slope #0c1622 with a lifted panel #122030 and snow ink #eef4fa in the dark variant; the theme accent is the chairlift, the summit flag and the meter fill, the theme second is the high point dots and ridge markers, so every one of the twenty themes paints two accents. Difficulty colours are the standard ski grading and are separate from the theme: green circle #1f9d55, blue square #2563eb, black diamond #111827 on light, brightened to #3ddc84, #5aa2ff and #e6eef7 on the dark slope so the black diamond stays visible at night. Composition: the hero carries the profile name, handle and bio at the top left and a ski patrol box at the top right with the baked avatar portrait in a medallion; below is a framed mountain panel whose top strip is the difficulty key (GREEN CIRCLE UNDER 5,000, BLUE SQUARE 5,000-19,999, BLACK DIAMOND 20,000+ STARS), with snow contour lines, pine clusters and four smooth runs that fan out from a flagged SUMMIT down to the base; each run is drawn in its grade colour, its stroke width is linear in the repository's real fork count from 2.4 to 5.0 against the top pinned repository, and its base label is a pill carrying the grade mark and the repository name; a chairlift line rises from the base to near the summit with three towers; a trail directory to the right lists four runs as rows with the grade mark, name, real stars, real forks, language and last push; a title block at the foot carries real total stars, commits this year, followers, repositories and last push. Data: one run per pinned repository; run difficulty is the repository's real star count with fixed stated thresholds of 5,000 and 20,000 stars, and the runs are placed by star rank so the most-starred run is the black run at the left; the run width is its real fork count on the stated linear scale; every count, date and name is real and printed on the panels. The four lower panels are SKI PATROL (trail badge with the portrait, bio and four counters as rows of cells), TRAIL KEY (one winding slope blaze per language, its real share in twenty cells), SNOW RIDGE (26 weeks as a jagged ridge with the peak week flagged) and TRAILHEAD (handle, last push, counters and a signpost). Cards: each pinned repository is a run card with a miniature slope, its run in the grade colour, the grade mark, its description, real stars, forks, last push and a twelve-cell difficulty scale on a stated 50,000-star full bar. Static: a printed trail map does not move. Square corners, hairline rules, flat fills, no gradients and no glow."
+}

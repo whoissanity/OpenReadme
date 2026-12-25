@@ -1,0 +1,21 @@
+{
+  "id": "splash",
+  "genre": "splash",
+  "label": "Splash Page",
+  "kicker": "three panels, three repos",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "An action page: one splash panel for the profile, then one speed-lined panel per most-starred repository.",
+  "tagline": "no quiet panels",
+  "images": [
+    "image 1: a comic layout guide on a striped teal and orange ground, white cards for PANEL, SPLASH, TIER, GUTTER and SPREAD, each with a small wireframe of boxes and a hand-drawn brown arrow",
+    "image 2: a splash illustration, a water burst at the centre with radial speed lines in teal, yellow and red, a cream word balloon reading SPLASH!, and highlights on every drop",
+    "image 3: a board titled COMIC BOOK SPLASH PAGE (SOURCE) and SCREENPLAY SCRIPT (ADAPTATION), a white-outline comic page on black with a big KRAKOOM! panel, look-out balloons and a large action figure across three tiers"
+  ],
+  "notes": "Material: the inside splash page of an action comic, printed on cream stock and laid on a black board. Not `pulp` (the newsstand cover with a masthead) and not `ballot` (a paper form): this one is the page, so its unit is the panel, the gutter and the tier. Palette from image 2: black gutters and page, cream panel stock #f6edd8, panel ink #141110, a red plate and a blue plate from the theme accent and theme second, both painting the speed lines, so the twenty-theme matrix still paints two accents. Composition from image 2 and image 3: the top two thirds are one splash panel with radial speed lines centred on the portrait, the name set large beside it, a tilted cream word balloon that says SPLASH!, and a caption strip along the panel foot; the bottom third is one tier of three action panels with thick black gutters between them, each panel with its own speed lines, a shouting repository name, its real stars and forks on the floor and its last push in small print. Data: the three panels are the three most-starred repositories, in star order, and every number on a panel is that repository's real star count, fork count and last push date. The caption strip carries the real total repositories, total stars and commits this year. Static: a printed page does not move, so nothing animates. Light print is the same page on a lighter stock #fdf6e4 over a softer board."
+}

@@ -5,10 +5,10 @@
  *
  * Built against the shared section kit (tools/section-kit). MIT.
  */
-import { tokensFor } from "../section-kit/tokens.mjs";
+import { tokensFor, contrast, luminance } from "../section-kit/tokens.mjs";
 import { escapeXml, ellipsise, formatCompact, wrapText } from "../section-kit/helpers.mjs";
 
-export { tokensFor, escapeXml, ellipsise, formatCompact, wrapText };
+export { tokensFor, contrast, luminance, escapeXml, ellipsise, formatCompact, wrapText };
 
 export const MONO = "ui-monospace, SFMono-Regular, Menlo, monospace";
 export const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
@@ -62,6 +62,23 @@ export function mix(a, b, t) {
   return `#${[ar + (br - ar) * k, ag + (bg - ag) * k, ab + (bb - ab) * k]
     .map((n) => Math.round(n).toString(16).padStart(2, "0"))
     .join("")}`;
+}
+
+/**
+ * `fg` moved toward `to` until it clears `min` on the lightest of `grounds`.
+ * Returns `fg` untouched when it already passes.
+ */
+export function legible(fg, grounds, to, min) {
+  const ground = grounds.reduce((a, b) => (luminance(a) >= luminance(b) ? a : b));
+  if (contrast(fg, ground) >= min) return fg;
+  let lo = 0;
+  let hi = 1;
+  for (let i = 0; i < 12; i += 1) {
+    const mid = (lo + hi) / 2;
+    if (contrast(mix(fg, to, mid), ground) >= min) hi = mid;
+    else lo = mid;
+  }
+  return mix(fg, to, hi);
 }
 
 export const alpha = (hex, a) =>

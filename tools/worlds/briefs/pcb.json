@@ -1,0 +1,21 @@
+{
+  "id": "pcb",
+  "genre": "pcb",
+  "label": "PCB Schematic",
+  "kicker": "copper traces, real numbers",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A circuit board: every pinned repository is a component wired to the profile chip by a copper trace as wide as its real stars.",
+  "tagline": "every trace is real",
+  "images": [
+    "image 1: a square artwork of black PCB traces on a light grey ground, long 45 and 90 degree runs ending in round pads and vias, mixed line weights from hairline to thick, a few filled grey pads",
+    "image 2: a corner of a light grey sheet with parallel diagonal black and grey traces, round pads with dark centres, and small vias clustered along the runs",
+    "image 3: a single IC chip silhouette at the bottom with its pins fanning out into black copper traces that rise and branch like a tree on a pale ground"
+  ],
+  "notes": "Material: a printed circuit board artwork, copper traces on an insulating ground. Not `community-cyberpunk-purple-mlgp` (the single-canvas Night Circuit diagram drawn in one accent) and not `sonar` (a scope screen) and not `night-line` (a route map): this is a fabricated board layout, so its unit is the component package, the plated pad and the 45-degree copper trace. Palette from the three references: a light artwork positive on drafting grey with black ink traces, and the dark variant is the same board as a solder mask, near-black green ground with mint silkscreen ink; the theme accent is the tinned copper and the theme second is gold-plated pins, vias and mounting-hole rings, so all twenty themes paint two accents. Composition from image 3 and image 1: on the left the profile as a square IC package labelled U0 with eight gold pins per side, the baked avatar portrait in a square die window (initials when it is missing), the handle and PROFILE inside the package, and a trace key above the board on the right; four component packages U01 to U04 sit 2x2 on the right, pinned on both sides, each reached by one copper trace that leaves a different profile pin and bends at 45 degrees into its second or third pin, with a gold via at the bend and a plated pad at the component pin. Each component prints the repository name, language, real stars, real forks and the last push date. A drawing frame with mounting holes and a title block at the foot carries the real total stars, commits this year, followers, repositories and last push date, and a fab note states that every trace is one pinned repository. Data: trace width is the repository's real star count on a linear scale from 1.2 to 5.0 against the most-starred pinned repository, which is drawn in the accent colour; the trace key prints the real thinnest and widest star counts. Dependencies are not available from a GitHub profile, so stars are the honest activity weight and the key says so; the four lower panels draw the real bio and counts, the six languages as a bill of materials where one solder pad is five percent of your code, the last 26 weeks as a square-wave signal trace with the busiest week tinned in accent (26 pulses, streak, best streak, days worked and year total), and the edge connector as a title block with the address and counts. Nothing is invented. Static: a fabricated board does not move, so nothing animates. Light print is the artwork positive on grey drafting stock #e7eaeb; dark is the solder-mask board #07130f."
+}

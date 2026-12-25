@@ -1,0 +1,15 @@
+{
+  "id": "your-world",
+  "genre": "cyberpunk",
+  "label": "Your World",
+  "kicker": "after dark",
+  "name": "Mara Voss",
+  "handle": "maravoss",
+  "bio": "Builds small, fast tools and ships them in public.",
+  "company": "independent",
+  "location": "Osaka, Japan",
+  "caption": "A skyline that changes height with the week, drawn from the same numbers the profile already carries.",
+  "tagline": "the grid is the year",
+  "images": [],
+  "notes": "Copy this file, rename it to <id>.json, change the fields, run: node tools/worlds/press.mjs new tools/worlds/briefs/<id>.json"
+}

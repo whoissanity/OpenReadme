@@ -1,0 +1,19 @@
+{
+  "id": "hive-frame",
+  "genre": "hive",
+  "label": "Beekeeping Hive Frame",
+  "kicker": "wooden frame · comb of commits",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A beekeeper's hive frame: every hex cell is one day of commits, filled cells show real activity density, and each pinned repository is a frame with its own comb.",
+  "tagline": "every cell is a day",
+  "images": [
+    "no reference image supplied: the brief describes a wooden-framed honeycomb slab where each hex cell is a commit and filled cells show activity density"
+  ],
+  "notes": "Material: a wooden beekeeper's hive frame lifted out of a hive, a warm wooden rail around a comb of flat-top hex cells, a cream comb ground, a honey-amber accent and a small landing board. No reference image was supplied, so the brief's own description (a wooden-framed honeycomb slab, each hex cell a commit, filled cells = activity density) is the only source. Not `botanical` (a bed of cells seen from above) and not `knit` (a stitch chart read bottom up): this is a wooden frame you lift out of a hive, with a comb of 26 weeks by 7 days. Palette: light variant has a warm cream ground #f3e9d2 with a lighter sheet #fbf5e6 and dark brown ink #2a1f12; dark variant has a hive-night ground #17120c with a lifted panel #221a11 and cream ink #f4ead4; the wooden rails are #9a6a34 light and #7a5226 dark with a darker grain #6f4a22 light, #553818 dark, and the comb ground is the panel colour. The theme accent and second are the two comb print colours: accent paints the filled hex cells, the language badges, the meter fill and the handle line; second paints the peak-day cell, the frame corner brackets, the alternate language badges and the landing-board rosette, so every one of the twenty themes paints two colours. Composition: the hero carries the profile name, handle and bio at the top left and a keeper box at the top right with the baked avatar portrait in a hex medallion; below is the hive frame, a wooden rail with four second-colour corner brackets around a comb of 26 columns by 7 rows of flat-top hex cells, one column per week and one cell per day; a cell is empty when that day has no commits, filled in the accent when it has commits, and the fill level is the real commit count for that day; the busiest day is marked in the second colour; the bottom rail carries the frame label and the active-day count; the floor is a title block with real total stars, commits this year, followers, repositories and last push. Lower panels: about is the keeper's notes sheet with a hex portrait medallion and four real meters; card is one pinned repository as a frame with a pocket comb of 20 hex cells filled in proportion to real stars (full = 50,000 stars), real stars, forks and last push, and a meter where a full bar is 50,000 stars; skills is the nectar sources list, one hex badge and a 20-cell hex bar per language with one cell per 5 percent of real code share; activity is the comb log, the same 26 by 7 comb at a larger cell size with week labels, a fill key, the peak day marked in the second colour, and real streak, best streak, active days and yearly commits; connect is the landing board with the handle, address, totals and a small wooden frame holding a seven-cell comb rosette. Data mapping: one hex cell is one day from the 26-week activity log, the fill level is that day's real commit level, the active-day count is the number of cells with a real commit, the peak day is the first cell at the highest real level, and the stars, forks, languages, shares, streak, best streak and yearly commits are all real profile values. The fixed rosette and frame brackets carry no personal data. Aria labels carry the same real numbers."
+}

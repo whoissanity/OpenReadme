@@ -1,0 +1,21 @@
+{
+  "id": "arcade-scores",
+  "genre": "arcade",
+  "label": "Arcade Leaderboard",
+  "kicker": "insert coin",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "A CRT arcade screen: your repositories ranked by real stars, your streak blinking in the corner.",
+  "tagline": "no continues, all real",
+  "images": [
+    "image 1: a small CRT photo of a HIGH SCORES table — orange pixel title, blue rank rows, a yellow credit line, black tube with visible scanlines",
+    "image 2: a flat CRT screen with scanlines, a cyan HIGH SCORE header, a white score, and a big orange START GAME title over yellow menu lines",
+    "image 3: a close photo of an arcade cabinet screen, red and blue rank rows in two columns, a green player name, a scratched glass front"
+  ],
+  "notes": "Material: a CRT arcade screen, seen straight on. Not the `retro` genre (that one is the cabinet: marquee, cartridges, credits) and not `terminal` (a shell session): this is a game's attract screen, and the only content is a ranked table of repositories. The title says what it is in plain words, TOP REPOS, with RANKED BY STARS under it; no arcade jargon in the headings. Palette from image 1 and 2: tube black #05060a, screen #0a0c14, phosphor white #e9f1ff, cyan #4fd2e8, orange title #ff7a1a with a red plate #c8301a under it, yellow scores #ffd23a, dim blue-grey #5a6a8a. Composition from image 1 and 3: a top bar with TOTAL STARS, THIS YEAR and CREDIT, a marquee strip of blocks, a big pixel title, a ranked table with a leader line from each name to its score, a player card, and a bottom line with a coin, INSERT COIN and PRESS START. Data: the ten pinned repos ranked by real stars, the total stars in the top bar, the year total beside it, the current streak as the blinking block cursor. Type is mono caps with wide tracking, the title drawn three times for a shadow and a red plate. Static: a screen holds one frame, so the blink is drawn as a solid block. Light print is the same screen printed on paper: pale paper #f7f2e5 on a #e7e1d3 wall, dark ink #14161c, deep teal #0d7d94, burnt orange #c9411a, dark amber #9a6b12, and scanlines at 6% instead of 28%."
+}

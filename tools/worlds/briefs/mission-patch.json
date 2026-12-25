@@ -1,0 +1,22 @@
+{
+  "id": "mission-patch",
+  "genre": "patch",
+  "label": "Space Mission Patch",
+  "kicker": "embroidered, not printed",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "sample": true,
+  "portrait": "pixel-portrait.json",
+  "bio": "Builds open-source tools for people who read the source before they run it.",
+  "company": "independent",
+  "location": "Gifu, Japan",
+  "caption": "An embroidered mission patch: the profile is the crew patch, every pinned repository is a mission with its own patch design, and the GitHub join date is the launch date.",
+  "tagline": "one patch, one mission",
+  "profile": { "joinedAt": "2015-02-28" },
+  "images": [
+    "image 1: an embroidered Apollo 11 mission patch on black cloth, a gold merrowed border, gold arc lettering APOLLO 11 at the top, an embroidered eagle in cream, rust and turquoise landing on a white cratered lunar surface with a small crescent earth behind it",
+    "image 2: a collector's card holding an Apollo 16 embroidered patch, a navy ring of white embroidered stars inside a gold border, an eagle over a red and white striped shield, a gold banner reading APOLLO 16, and the crew names YOUNG MATTINGLY DUKE stitched around the bottom arc",
+    "image 3: four embroidered space shuttle crew patches on a table, a red and blue Columbia patch with the orbiter and a red swoosh, a round navy Spacelab D1 patch ringed with crew names, a gold and blue Discovery patch with the crew names in a band, and a black and gold patch with a launch trail and stars"
+  ],
+  "notes": "Material: an embroidered cloth mission patch, the kind sewn onto a flight jacket. Not `observatory` (an engraved star plate) and not `space` (satellite orbits and telemetry) and not `battle-jacket` (a denim vest carrying many small patches): this is one round insignia in satin stitch, with a merrowed border, cloth weave, arc lettering and a lunar ground. Palette read off images 1 to 3: navy cloth #12233f for every patch body in both variants, cream thread #f2ead6, a diagonal twill weave over a mat that is dark navy #0b1322 in the dark variant and natural canvas #e9e0ca in the light variant, dark navy ink #152036 on the light mat and cream ink #f1ead8 on the dark mat; the theme accent is the merrowed border thread and the theme second is the star and inner ring thread, so every one of the twenty themes paints two accents. Composition from image 1 and image 2: the hero is the crew patch, a large circle at the left with a gold merrowed border, the profile name on the top arc and the handle on the bottom arc, a lunar ground of cream hills and craters at the foot of the inner circle, one star per pinned repository on the inner arc, and the baked avatar portrait in a round medallion (initials when it is missing); at the top right a launch box prints the real GitHub join date as LAUNCH DATE on one side and the last real push as LATEST LAUNCH on the other; below it a mission manifest lists up to four pinned repositories, each with its own small circular patch, name, description, mission number, language and last push, and its real stars and forks; a title block at the foot carries real total stars, commits this year, followers, repositories and last push. Data: each repository's patch design is its own emblem drawn from a six-emblem table (rocket, capsule, ringed planet, satellite, star cluster, lander) picked deterministically from the repository name, with the theme accent or second as its border thread; the star count on the inner arc is the real number of pinned repositories; the launch date is the real GitHub join date from the profile's joinedAt field and prints NOT ON FILE when the profile carries no join date; every count on every panel is a real profile count and every date is a real date; the four lower panels are CREW RECORD (portrait patch, bio, four counters as cross-stitch rows), THREAD INVENTORY (one thread spool per language, its real share of code in twenty stitches), FLIGHT LOG (26 weeks as satin stitches, peak week in the accent with a star) and SIGNAL CARD (handle, join date, last push, counters, top mission patch). Static: a sewn patch does not move. The rule is square corners, hairline rules, no gradients and no glow."
+}

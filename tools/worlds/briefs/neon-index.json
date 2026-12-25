@@ -1,0 +1,82 @@
+{
+  "id": "neon-index",
+  "genre": "cyber",
+  "label": "Neon Index",
+  "kicker": "night drive",
+  "name": "Anthony Fu",
+  "handle": "antfu",
+  "bio": "A ship in harbor is safe, but that is not what ships are built for.",
+  "company": "@vercel | @nuxt",
+  "location": "Gifu, Japan",
+  "caption": "A window onto the profile: one screen, a wireframe globe, and the year drawn as a grid.",
+  "tagline": "the signal never sleeps",
+  "theme": "neon",
+  "paper": "#070a10",
+  "motif": "globe",
+  "images": [
+    "cyber collage 1: Y2K blue, repeating PLAY, white cursor, blueprint grid, iridescent chrome",
+    "cyber collage 2: purple glitch, wireframe globe, CD, skeleton hand, error dialogs, vertical JP"
+  ],
+  "profile": {
+    "name": "Anthony Fu",
+    "handle": "antfu",
+    "bio": "A ship in harbor is safe, but that is not what ships are built for.",
+    "company": "@vercel | @nuxt",
+    "location": "Gifu, Japan",
+    "followers": 40817,
+    "following": 391,
+    "totalRepos": 242,
+    "totalStars": 62958,
+    "languages": [
+      { "name": "TypeScript", "color": "#3178c6", "percentage": 41 },
+      { "name": "JavaScript", "color": "#f1e05a", "percentage": 29 },
+      { "name": "Vue", "color": "#41b883", "percentage": 18 },
+      { "name": "Markdown", "color": "#083fa1", "percentage": 6 },
+      { "name": "HTML", "color": "#e34c26", "percentage": 3 },
+      { "name": "CSS", "color": "#663399", "percentage": 2 }
+    ],
+    "pinnedRepos": [
+      {
+        "name": "vitest",
+        "description": "Next generation testing framework powered by Vite.",
+        "stars": 17448,
+        "forks": 2287,
+        "language": "TypeScript",
+        "url": "https://github.com/vitest-dev/vitest",
+        "homepage": "https://vitest.dev",
+        "pushedAt": "2026-11-25T11:43:43Z"
+      },
+      {
+        "name": "slidev",
+        "description": "Presentation Slides for Developers",
+        "stars": 49630,
+        "forks": 2285,
+        "language": "TypeScript",
+        "url": "https://github.com/slidevjs/slidev",
+        "homepage": "https://sli.dev",
+        "pushedAt": "2026-11-05T06:29:21Z"
+      },
+      {
+        "name": "unocss",
+        "description": "The instant on-demand atomic CSS engine.",
+        "stars": 18993,
+        "forks": 1024,
+        "language": "TypeScript",
+        "url": "https://github.com/unocss/unocss",
+        "homepage": "https://unocss.dev",
+        "pushedAt": "2026-11-25T11:03:12Z"
+      },
+      {
+        "name": "devtools",
+        "description": "Unleash Nuxt Developer Experience",
+        "stars": 3316,
+        "forks": 224,
+        "language": "TypeScript",
+        "url": "https://github.com/nuxt/devtools",
+        "homepage": "https://nuxt.com/modules/devtools",
+        "pushedAt": "2026-11-24T23:30:45Z"
+      }
+    ]
+  },
+  "notes": "Real sample profile (src/data/sample-profile.json, antfu) so the world reads like an actual README; identity, repos, stars and languages are his, the 26-week grid is the press's deterministic synthetic window and the year total is the sum of that grid."
+}
